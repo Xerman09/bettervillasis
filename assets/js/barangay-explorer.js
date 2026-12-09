@@ -1,5 +1,5 @@
 /**
- * BetterVillasis "Explore by Barangay" Interactive 37-Barangay SVG Map
+ * BetterVillasis "Explore by Barangay" Interactive 21-Barangay SVG Map
  * Renders clipped Voronoi barangay polygons from data/villasis-barangays-map.json
  * and links each barangay to its verified OSM destinations, schools, clinics & halls.
  */
@@ -48,8 +48,7 @@
 
     const cellNodes = new Map();
     const activeBrgy =
-      barangays.find((b) => /Poblacion west/i.test(b.name)) ||
-      barangays.find((b) => /Poblacion east/i.test(b.name)) ||
+      barangays.find((b) => /^Zone I\b/i.test(b.name)) ||
       barangays[0];
 
     function selectDestination(brgy, idx) {
@@ -77,10 +76,10 @@
       titleEl.textContent = brgy.name.toUpperCase();
 
       if (brgy.image) {
-        bannerEl.style.backgroundImage = `linear-gradient(180deg, rgba(6,24,68,0.28) 0%, rgba(6,24,68,0.82) 100%), url("${brgy.image}")`;
+        bannerEl.style.backgroundImage = `linear-gradient(180deg, rgba(8,42,25,0.28) 0%, rgba(8,42,25,0.82) 100%), url("${brgy.image}")`;
       } else {
         bannerEl.style.backgroundImage =
-          'linear-gradient(135deg, #061844 0%, #146c43 65%, #1d4ed8 100%)';
+          'linear-gradient(135deg, #082a19 0%, #146c43 65%, #0b3d24 100%)';
       }
 
       listEl.textContent = '';

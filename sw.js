@@ -25,6 +25,7 @@ var PRECACHE_URLS = [
   '/assets/js/translations.js',
   '/assets/js/info-bar.js',
   '/data/villasis-gis.json',
+  '/data/villasis-barangays-map.json',
   '/assets/images/logo/better-villasis-logo.svg',
   '/assets/images/logo/better-villasis-logo-white.svg',
   '/assets/images/logo/favicon.svg',

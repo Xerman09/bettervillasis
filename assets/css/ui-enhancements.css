@@ -7170,8 +7170,8 @@ body.gis-fs-lock {
   display: inline-block;
   padding: 2px 8px;
   border-radius: 999px;
-  background: #fee2e2;
-  color: #b91c1c;
+  background: #e9f5ee;
+  color: #146c43;
   font-size: 0.68rem;
   font-weight: 800;
   text-transform: uppercase;
@@ -7207,7 +7207,7 @@ body.gis-fs-lock {
   font-weight: 800;
   letter-spacing: 0.05em;
   text-transform: uppercase;
-  color: #dc2626;
+  color: #146c43;
   text-decoration: none;
 }
 
@@ -7261,9 +7261,9 @@ body.gis-fs-lock {
 }
 
 .brgy-dest-row.is-active {
-  background: #fef2f2;
-  border-color: #fecaca;
-  color: #b91c1c;
+  background: #e9f5ee;
+  border-color: #a7f3d0;
+  color: #0b3d24;
   font-weight: 700;
 }
 
@@ -7276,7 +7276,7 @@ body.gis-fs-lock {
 }
 
 .brgy-dest-row.is-active .brgy-dest-dot {
-  background: #dc2626;
+  background: #146c43;
 }
 
 .brgy-exp-footer {
@@ -7291,19 +7291,19 @@ body.gis-fs-lock {
   width: 100%;
   padding: 11px 16px;
   border-radius: 999px;
-  background: #e11d48;
+  background: #146c43;
   color: #ffffff !important;
   font-size: 0.78rem;
   font-weight: 800;
   letter-spacing: 0.04em;
   text-transform: uppercase;
   text-decoration: none;
-  box-shadow: 0 6px 16px rgba(225, 29, 72, 0.28);
+  box-shadow: 0 6px 16px rgba(20, 108, 67, 0.28);
   transition: background-color 0.15s ease, transform 0.15s ease;
 }
 
 .brgy-all-btn:hover {
-  background: #be123c;
+  background: #0b3d24;
   transform: translateY(-1px);
 }
 
@@ -7335,7 +7335,7 @@ body.gis-fs-lock {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  color: #e11d48;
+  color: #146c43;
   font-weight: 800;
 }
 
@@ -7344,7 +7344,7 @@ body.gis-fs-lock {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: #e11d48;
+  background: #146c43;
 }
 
 .brgy-svg-map {
@@ -7369,11 +7369,11 @@ body.gis-fs-lock {
 }
 
 .brgy-svg-cell:hover path {
-  fill: #fca5a5;
+  fill: #86efac;
 }
 
 .brgy-svg-cell.is-active path {
-  fill: #e11d48;
+  fill: #146c43;
 }
 
 .brgy-svg-labels {
