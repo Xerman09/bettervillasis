@@ -7,7 +7,7 @@
     "url": "https://github.com/Xerman09/bettervillasis.git"
   },
   "scripts": {
-    "dev": "python3 -m http.server 8000",
+    "dev": "python3 -m http.server 8001",
     "build": "bash build.sh",
     "build:major": "bash scripts/version.sh major && bash build.sh --no-bump",
     "build:minor": "bash scripts/version.sh minor && bash build.sh --no-bump",
