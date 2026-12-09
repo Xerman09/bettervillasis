@@ -1,0 +1,12 @@
+# BetterRosales — Robots.txt
+# Citizen-first civic portal for LGU Rosales, Pangasinan
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /offline.html
+Disallow: /403.html
+Disallow: /404.html
+Disallow: /500.html
+
+Sitemap: https://betterrosales.org/sitemap.xml

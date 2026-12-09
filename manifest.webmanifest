@@ -1,0 +1,70 @@
+{
+  "id": "/",
+  "name": "BetterRosales.org — Rosales, Pangasinan Civic Portal",
+  "short_name": "BetterRosales",
+  "description": "Access municipal services, emergency hotlines, ordinances, budget transparency, and barangay information for Rosales, Pangasinan.",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#0032a0",
+  "lang": "en-PH",
+  "dir": "ltr",
+  "categories": ["government", "utilities", "public-services"],
+  "icons": [
+    {
+      "src": "/assets/images/logo/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/images/logo/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/assets/images/logo/favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/assets/images/banners/opengraph.png",
+      "sizes": "1200x630",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "BetterRosales.org Home Portal"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Services",
+      "short_name": "Services",
+      "url": "/services/?source=pwa",
+      "icons": [{ "src": "/assets/images/logo/favicon.svg", "sizes": "any" }]
+    },
+    {
+      "name": "Contact & Hotlines",
+      "short_name": "Contact",
+      "url": "/contact/?source=pwa",
+      "icons": [{ "src": "/assets/images/logo/favicon.svg", "sizes": "any" }]
+    },
+    {
+      "name": "Government",
+      "short_name": "Government",
+      "url": "/government/?source=pwa",
+      "icons": [{ "src": "/assets/images/logo/favicon.svg", "sizes": "any" }]
+    },
+    {
+      "name": "Transparency",
+      "short_name": "Budget",
+      "url": "/budget/?source=pwa",
+      "icons": [{ "src": "/assets/images/logo/favicon.svg", "sizes": "any" }]
+    }
+  ],
+  "prefer_related_applications": false
+}

@@ -1,0 +1,12 @@
+# BetterRosales.org Code Owners
+# Every Pull Request targeting `main` requires review and approval from the repository owner
+# when "Require review from Code Owners" is enabled in GitHub Branch Rulesets.
+
+*                       @Xerman09
+/.github/               @Xerman09
+/CNAME                  @Xerman09
+/sw.js                  @Xerman09
+/vercel.json            @Xerman09
+/react-app/vercel.json  @Xerman09
+/data/                  @Xerman09
+/scripts/               @Xerman09

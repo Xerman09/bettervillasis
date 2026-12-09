@@ -1,0 +1,27 @@
+{
+  "advisories": [
+    {
+      "id": "rosales-agno-weather-2026-12",
+      "active": false,
+      "level": "info",
+      "badge": "ADVISORY",
+      "title": "Agno River Basin & Weather Monitoring: Non-Flood Watch (Rosales, Pangasinan)",
+      "summary": "DOST-PAGASA currently lists the Agno River Basin—which borders Rosales along Carmen Bridge and the Lagasit River plains—under Non-Flood Watch status, with routine monitoring for localized thunderstorms and San Roque Dam releases.",
+      "updates": [
+        "PAGASA Agno River Basin Status (Dec 2026): Non-Flood Watch; only routine localized weather advisories are active across Pangasinan.",
+        "PDRRMO Pangasinan (0918-934-5754) and Rosales Municipal Hall / MDRRMO ((075) 582-4920) maintain 24/7 coordination across all 37 barangays.",
+        "Live Wind & Rain Radar (Windy / ECMWF) and PAGASA / UP Project NOAH links are available on the Rosales Typhoon & Emergency Hub."
+      ],
+      "guidance": [
+        "Check live Windy radar and official DOST-PAGASA bulletins before traveling across Carmen Bridge during heavy afternoon rain.",
+        "Save verified Rosales dispatch numbers: PNP (0998-598-5140), BFP ((075) 582-0995), CFERMTC Hospital ((075) 529-6863), and 911.",
+        "Prepare or review your 72-Hour Family Go-Bag checklist on the Emergency Hub, especially for riverine barangays."
+      ],
+      "sourceLabel": "DOST-PAGASA / PDRRMO Pangasinan",
+      "sourceUrl": "https://bagong.pagasa.dost.gov.ph/",
+      "actionLabel": "Open Rosales Emergency Hub",
+      "actionUrl": "services/emergency-guide.html",
+      "updatedAt": "Dec 5, 2026"
+    }
+  ]
+}
