@@ -1,7 +1,7 @@
 /**
- * BetterRosales Global Site-Wide Search Modal (Ctrl+K)
- * Searches Pages, Services, Municipal Offices, Elected Officials,
- * Verified Emergency Hotlines, 37 Barangays, and Municipal Ordinances.
+ * BetterVillasis Global Site-Wide Search Modal (Ctrl+K)
+ * Searches Pages, Services, 17 Municipal Offices, 13 Elected Officials,
+ * Verified Emergency Hotlines, 21 Barangays, and Municipal Ordinances.
  */
 (function () {
   'use strict';
@@ -22,78 +22,72 @@
 
   const STATIC_ITEMS = [
     // Core Pages
-    { cat: 'pages', title: 'Home — LGU Rosales Civic Portal', sub: 'Services, transparency, weather, landmarks & hotlines', url: '' },
-    { cat: 'pages', title: 'About Rosales, Pangasinan', sub: 'History (1852), geography, F. Sionil José, 37 barangays & landmarks', url: 'about/' },
-    { cat: 'pages', title: 'Tourism in Rosales, Pangasinan', sub: 'Resorts, Carmen tupig & dining, lodging, heritage sites & recreation', url: 'tourism/' },
-    { cat: 'pages', title: 'Rosales Heritage Quiz', sub: 'Interactive 10-question quiz on Rosales history, F. Sionil José & landmarks', url: 'quiz/' },
-    { cat: 'pages', title: 'Services Directory (50+ Municipal Services)', sub: 'Search certificates, permits, tax, MSWDO & health guides', url: 'services/' },
+    { cat: 'pages', title: 'Home — LGU Villasis Civic Portal', sub: 'Services, transparency, weather, landmarks & hotlines', url: '' },
+    { cat: 'pages', title: 'About Villasis, Pangasinan', sub: 'History (March 4, 1748), Vegetable Bowl, 21 barangays & landmarks', url: 'about/' },
+    { cat: 'pages', title: 'Tourism in Villasis, Pangasinan', sub: 'Villasis Bagsakan Market, Talong Festival, St. Anthony Abbot Parish & Agno River', url: 'tourism/' },
+    { cat: 'pages', title: 'Villasis Heritage Quiz', sub: 'Interactive civic quiz on Villasis history, barangays & landmarks', url: 'quiz/' },
+    { cat: 'pages', title: 'Services Directory (Municipal Services)', sub: 'Search certificates, permits, tax, MSWDO & health guides', url: 'services/' },
     { cat: 'pages', title: 'Business Tax Estimator (RA 7160)', sub: 'Estimate annual & quarterly Local Business Tax brackets', url: 'services/business-tax-estimator.html' },
     { cat: 'pages', title: 'Real Property Tax (Amilyar) & Cedula Estimator', sub: 'Estimate annual/quarterly RPT & Community Tax Certificate fees', url: 'services/rpt-estimator.html' },
     { cat: 'pages', title: 'Official Forms & National Portals Hub', sub: 'Verified PSA, DTI BNRS, BIR, PhilHealth, Pag-IBIG, SSS & FOI links', url: 'services/forms.html' },
-    { cat: 'pages', title: 'Rosales Typhoon, Flood & Emergency Hub', sub: 'Agno River flood alerts, PAGASA signals, Go-Bag checklist & 24/7 hotlines', url: 'services/emergency-guide.html' },
-    { cat: 'pages', title: 'Senior Citizen, PWD & Solo Parent Benefits Calculator', sub: 'RA 9994 / RA 10754 20% discount + 12% VAT exemption & Rosales MSWDO IDs', url: 'services/benefits-guide.html' },
-    { cat: 'pages', title: 'Explore Rosales, Pangasinan — GIS Map Directory', sub: 'Interactive map of 117 barangays, halls, schools, clinics & landmarks', url: '#gis-directory' },
-    { cat: 'pages', title: 'Explore by Barangay (37 Barangays Map)', sub: 'Click any Rosales barangay polygon to explore local landmarks & facilities', url: '#explore-by-barangay' },
-    { cat: 'pages', title: 'Government Structure & Officials', sub: 'Executive Branch, Sangguniang Bayan, 17 Offices & 37 Barangays', url: 'government/' },
-    { cat: 'pages', title: 'Budget & Financial Transparency', sub: 'FY 2026 appropriations (₱394.28M), COA & DPWH records', url: 'budget/' },
-    { cat: 'pages', title: 'Municipal Ordinances & Resolutions', sub: 'Verified 2023–2026 Sangguniang Bayan legislation', url: 'legislative/' },
-    { cat: 'pages', title: 'Municipal Statistics & Demographics', sub: 'PSA 2020 Census (66,711), 37 barangays, 66.39 km², 1st Class', url: 'statistics/' },
-    { cat: 'pages', title: 'Contact, Office Hours & Citizen Feedback', sub: 'The Presidencia (Mon–Fri 8AM–5PM), hotlines & correction form', url: 'contact/' },
+    { cat: 'pages', title: 'Villasis Typhoon, Flood & Emergency Hub', sub: 'Agno River flood alerts, PAGASA signals, Go-Bag checklist & 24/7 hotlines', url: 'services/emergency-guide.html' },
+    { cat: 'pages', title: 'Senior Citizen, PWD & Solo Parent Benefits Calculator', sub: 'RA 9994 / RA 10754 20% discount + 12% VAT exemption & Villasis MSWDO IDs', url: 'services/benefits-guide.html' },
+    { cat: 'pages', title: 'Explore Villasis, Pangasinan — GIS Map Directory', sub: 'Interactive map of 21 barangays, municipal hall, schools, RHU & landmarks', url: '#gis-directory' },
+    { cat: 'pages', title: 'Government Structure & Officials', sub: 'Executive Branch, Sangguniang Bayan, 17 Offices & 21 Barangays', url: 'government/' },
+    { cat: 'pages', title: 'Budget & Financial Transparency', sub: 'CY 2026 Budget (₱383.24M), 2024 BLGF Outturn, COA & DPWH 3rd DEO records', url: 'budget/' },
+    { cat: 'pages', title: 'Municipal Ordinances & Resolutions', sub: 'Verified Sangguniang Bayan ordinances & Pangasinan SP review resolutions', url: 'legislative/' },
+    { cat: 'pages', title: 'Municipal Statistics & Demographics', sub: 'PSA 2024 Census (65,086), 21 barangays, 75.83 km², 1st Class', url: 'statistics/' },
+    { cat: 'pages', title: 'Contact, Office Hours & Citizen Feedback', sub: 'Villasis Municipal Hall (Mon–Fri 8AM–5PM), (075) 632-2152 & feedback form', url: 'contact/' },
     { cat: 'pages', title: 'Frequently Asked Questions (FAQ)', sub: 'Common questions on permits, civil registry & senior IDs', url: 'faq/' },
-    { cat: 'pages', title: 'News & Official LGU Announcements', sub: 'Live official LGU Rosales updates and advisories', url: 'news/' },
+    { cat: 'pages', title: 'News & Official LGU Announcements', sub: 'Official LGU Villasis updates and advisories', url: 'news/' },
 
-    // Elected Officials
-    { cat: 'officials', title: 'Hon. William S. Cezar', sub: 'Municipal Mayor · Executive Branch, The Presidencia', url: 'government/#executive' },
-    { cat: 'officials', title: 'Hon. John Isaac Kho', sub: 'Municipal Vice Mayor · Presiding Officer, Sangguniang Bayan', url: 'government/#executive' },
-    { cat: 'officials', title: 'Hon. Patrick V. Revita', sub: 'Sangguniang Bayan Member (Regular Councilor)', url: 'government/#sangguniang-bayan' },
-    { cat: 'officials', title: 'Hon. Anafeil Marie C. Cruiz-Lauraya', sub: 'Sangguniang Bayan Member (Regular Councilor)', url: 'government/#sangguniang-bayan' },
-    { cat: 'officials', title: 'Hon. Emwil P. Monje', sub: 'Sangguniang Bayan Member (Regular Councilor)', url: 'government/#sangguniang-bayan' },
-    { cat: 'officials', title: 'Hon. Alvin P. Bince', sub: 'Sangguniang Bayan Member (Regular Councilor)', url: 'government/#sangguniang-bayan' },
-    { cat: 'officials', title: 'Hon. Christopher Conrad C. Coloma', sub: 'Sangguniang Bayan Member (Regular Councilor)', url: 'government/#sangguniang-bayan' },
-    { cat: 'officials', title: 'Hon. Enrique U. Consue Jr.', sub: 'Sangguniang Bayan Member (Regular Councilor)', url: 'government/#sangguniang-bayan' },
-    { cat: 'officials', title: 'Hon. Romulo E. Tagalicud', sub: 'Sangguniang Bayan Member (Regular Councilor)', url: 'government/#sangguniang-bayan' },
-    { cat: 'officials', title: 'Hon. Joselito A. Cariño', sub: 'Sangguniang Bayan Member (Regular Councilor)', url: 'government/#sangguniang-bayan' },
-    { cat: 'officials', title: 'Hon. Crisanto S. Coloma Jr.', sub: 'ABC President · Ex-Officio SB Member', url: 'government/#sangguniang-bayan' },
-    { cat: 'officials', title: 'Hon. Rossa Mirah D. Ganotice', sub: 'SK Federation President · Ex-Officio SB Member', url: 'government/#sangguniang-bayan' },
+    // Elected Officials (2025–2028)
+    { cat: 'officials', title: 'Hon. Libradita "Dita" G. Abrenica', sub: 'Municipal Mayor · Executive Branch, Villasis Municipal Hall', url: 'government/#executive' },
+    { cat: 'officials', title: 'Hon. Cheryll Z. Tan', sub: 'Municipal Vice Mayor · Presiding Officer, Sangguniang Bayan (6th Term)', url: 'government/#executive' },
+    { cat: 'officials', title: 'Hon. Ramon N. Guico Jr.', sub: '5th Congressional District Representative · Pangasinan', url: 'government/#executive' },
+    { cat: 'officials', title: 'Hon. Paz S. Rafanan', sub: 'Sangguniang Bayan Member · Seat 01 (27,488 votes)', url: 'government/#sangguniang-bayan' },
+    { cat: 'officials', title: 'Hon. Nicumar Leo "Nico" D. Blanco', sub: 'Sangguniang Bayan Member · Seat 02 (25,516 votes)', url: 'government/#sangguniang-bayan' },
+    { cat: 'officials', title: 'Hon. Domingo R. Rafanan', sub: 'Sangguniang Bayan Member · Seat 03 (23,710 votes)', url: 'government/#sangguniang-bayan' },
+    { cat: 'officials', title: 'Hon. Nydia V. Cacapit', sub: 'Sangguniang Bayan Member · Seat 04 (23,569 votes)', url: 'government/#sangguniang-bayan' },
+    { cat: 'officials', title: 'Hon. Judith M. Morden', sub: 'Sangguniang Bayan Member · Seat 05 (22,953 votes)', url: 'government/#sangguniang-bayan' },
+    { cat: 'officials', title: 'Hon. Chrisanto Asenafe "Chris" D. Balila', sub: 'Sangguniang Bayan Member · Seat 06 (21,728 votes)', url: 'government/#sangguniang-bayan' },
+    { cat: 'officials', title: 'Hon. Rolando "Rolly" B. Morden', sub: 'Sangguniang Bayan Member · Seat 07 (20,775 votes)', url: 'government/#sangguniang-bayan' },
+    { cat: 'officials', title: 'Hon. Jamille R. Sison', sub: 'Sangguniang Bayan Member · Seat 08 (20,690 votes)', url: 'government/#sangguniang-bayan' },
+    { cat: 'officials', title: 'ABC President (Ex-Officio)', sub: 'Liga ng mga Barangay · Seat 09, Sangguniang Bayan', url: 'government/#sangguniang-bayan' },
+    { cat: 'officials', title: 'SK Federation President (Ex-Officio)', sub: 'Sangguniang Kabataan · Seat 10, Sangguniang Bayan', url: 'government/#sangguniang-bayan' },
 
     // 17 Municipal Offices
-    { cat: 'offices', title: 'Public Employment Service Office (PESO)', sub: 'Mr. Roel Sabado · Job placement & local recruitment', url: 'government/#offices' },
-    { cat: 'offices', title: 'Municipal Engineering Office (MEO)', sub: 'Engr. Jonathan B. Ramos · Building permits & public works', url: 'service-details/municipal-engineering.html' },
-    { cat: 'offices', title: 'Municipal Disaster Risk Reduction & Management Office (MDRRMO)', sub: 'Emergency response & rescue · (075) 582-4920 / 911', url: 'government/#offices' },
-    { cat: 'offices', title: 'Municipal Health Office (MHO / RHU)', sub: 'Primary care, immunization & sanitation · (075) 582-7114', url: 'services/health.html' },
-    { cat: 'offices', title: 'Municipal Planning & Development Office (MPDO)', sub: 'Zoning clearances, CLUP & development planning', url: 'service-details/municipal-planning.html' },
-    { cat: 'offices', title: 'Local Civil Registry Office (LCRO)', sub: 'Birth, marriage & death certificates and corrections', url: 'service-details/municipal-civil-registrar.html' },
-    { cat: 'offices', title: 'Municipal Social Welfare & Development Office (MSWDO)', sub: 'AICS, Senior Citizen ID, PWD & Solo Parent services', url: 'service-details/mswdo-services.html' },
-    { cat: 'offices', title: "Municipal Assessor's Office", sub: 'Real property appraisal & tax declarations', url: 'service-details/municipal-assessor.html' },
-    { cat: 'offices', title: "Municipal Treasurer's Office (MTO)", sub: 'Real property tax, business tax & cedula payments', url: 'service-details/municipal-treasurer.html' },
-    { cat: 'offices', title: 'Business Permits & Licensing Office (BPLO)', sub: 'New business permits, BPLS renewals & tricycle franchises', url: 'service-details/business-permits-licensing.html' },
+    { cat: 'offices', title: "Office of the Municipal Mayor", sub: 'Executive supervision & citizen assistance · (075) 632-2152', url: 'government/#offices' },
+    { cat: 'offices', title: "Office of the Vice Mayor & SB Secretariat", sub: 'Legislative records, ordinances & resolutions · (075) 632-2152', url: 'legislative/' },
+    { cat: 'offices', title: 'Municipal Planning & Development Office (MPDC)', sub: 'Zoning clearances, CLUP & development planning', url: 'service-details/municipal-planning.html' },
     { cat: 'offices', title: 'Municipal Budget Office (MBO)', sub: 'Annual budget preparation & barangay budget review', url: 'service-details/municipal-budget.html' },
     { cat: 'offices', title: 'Municipal Accounting Office (MACCO)', sub: 'Financial statements, pre-audit & COA compliance', url: 'service-details/municipal-accounting.html' },
-    { cat: 'offices', title: 'Human Resource Management Office (HRMO)', sub: 'Civil service recruitment & personnel records', url: 'service-details/human-resource-management.html' },
-    { cat: 'offices', title: 'Municipal Agriculture Office (MAO)', sub: 'RSBSA farmer registration, seeds & livestock support', url: 'service-details/municipal-agriculture.html' },
-    { cat: 'offices', title: 'Municipal General Services Office (MGSO)', sub: 'Public facility bookings, supplies & asset custody', url: 'service-details/municipal-general-services.html' },
-    { cat: 'offices', title: 'Rosales Public Market Office', sub: 'Stall clearances, vendor permits & cash tickets', url: 'service-details/seedo-public-market.html' },
-    { cat: 'offices', title: 'Rosales Slaughterhouse Office', sub: 'Meat inspection & slaughterhouse clearances', url: 'service-details/seedo-slaughterhouse.html' },
+    { cat: 'offices', title: "Municipal Treasurer's Office (MTO)", sub: 'Real property tax, business tax & cedula payments · (075) 632-2152', url: 'service-details/municipal-treasurer.html' },
+    { cat: 'offices', title: "Municipal Assessor's Office", sub: 'Real property appraisal & tax declarations', url: 'service-details/municipal-assessor.html' },
+    { cat: 'offices', title: 'Municipal Engineering Office (MEO)', sub: 'Building permits & municipal public works', url: 'service-details/municipal-engineering.html' },
+    { cat: 'offices', title: 'Municipal Social Welfare & Development Office (MSWDO)', sub: 'AICS, Senior Citizen ID, PWD & Solo Parent services', url: 'service-details/mswdo-services.html' },
+    { cat: 'offices', title: 'Municipal Health Office / Villasis RHU', sub: 'Primary care, immunization & sanitation · (075) 632-2099', url: 'services/health.html' },
+    { cat: 'offices', title: 'Municipal Agriculture Office (MAO)', sub: 'RSBSA farmer registration, seeds & vegetable farming support', url: 'service-details/municipal-agriculture.html' },
+    { cat: 'offices', title: 'Municipal Civil Registrar (MCR / LCRO)', sub: 'Birth, marriage & death certificates and corrections', url: 'service-details/municipal-civil-registrar.html' },
+    { cat: 'offices', title: 'Business Permits & Licensing Office (BPLO)', sub: 'New business permits, renewals & clearances · (075) 632-2152', url: 'service-details/business-permits-licensing.html' },
+    { cat: 'offices', title: 'Municipal Disaster Risk Reduction & Management Office (MDRRMO)', sub: 'Agno River flood monitoring & emergency response · 911', url: 'services/emergency-guide.html' },
+    { cat: 'offices', title: 'Municipal Environment & Natural Resources Office (MENRO)', sub: 'Solid waste management & environmental compliance', url: 'services/environment.html' },
+    { cat: 'offices', title: 'Public Employment Service Office (PESO)', sub: 'Job placement, local recruitment & livelihood facilitation', url: 'government/#offices' },
+    { cat: 'offices', title: 'Villasis Bagsakan & Public Market Management Office', sub: 'Market operations & stall clearances (Mun. Ord. 168-050922)', url: 'service-details/seedo-public-market.html' },
 
     // Verified Emergency & Utility Hotlines
-    { cat: 'hotlines', title: 'PNP Rosales Police Station — 0998-598-5140', sub: '24/7 Police Dispatch · Landline: (075) 632-1332', url: 'tel:09985985140', badge: 'Call' },
-    { cat: 'hotlines', title: 'BFP Rosales Fire Station — (075) 582-0995', sub: 'Fire & Rescue · Mobile: 0917-187-1611 (Zone IV)', url: 'tel:0755820995', badge: 'Call' },
-    { cat: 'hotlines', title: 'Rosales Municipal Hall Trunkline — (075) 582-4920', sub: 'The Presidencia · Mon–Fri 8:00 AM – 5:00 PM', url: 'tel:0755824920', badge: 'Call' },
-    { cat: 'hotlines', title: 'CFERMTC Regional Hospital — (075) 529-6863', sub: 'DOH Level III Trauma Center · Brgy. Carmay East', url: 'tel:0755296863', badge: 'Call' },
-    { cat: 'hotlines', title: 'Rosales Rural Health Unit (RHU) — (075) 582-7114', sub: 'Municipal Health Office & Primary Care', url: 'tel:0755827114', badge: 'Call' },
-    { cat: 'hotlines', title: 'PDRRMO Pangasinan — 0918-934-5754', sub: '24/7 Provincial Disaster Response & Rescue', url: 'tel:09189345754', badge: 'Call' },
-    { cat: 'hotlines', title: 'Rosales Water District (ROSALWD) — (075) 582-2642', sub: 'Water Supply · Technical: (075) 632-1632', url: 'tel:0755822642', badge: 'Call' },
-    { cat: 'hotlines', title: 'PANELCO III Tomana Substation — 0943-700-9419', sub: 'Power Outages · Carmen Substation: 0968-702-6826', url: 'tel:09437009419', badge: 'Call' },
+    { cat: 'hotlines', title: 'PNP Villasis Police Station — (075) 632-7566', sub: '24/7 Police Dispatch & Peace and Order', url: 'tel:0756327566', badge: 'Call' },
+    { cat: 'hotlines', title: 'BFP Villasis Fire Station — (075) 632-2105', sub: 'Fire Suppression & Rescue Operations', url: 'tel:0756322105', badge: 'Call' },
+    { cat: 'hotlines', title: 'Villasis Rural Health Unit (RHU) — (075) 632-2099', sub: 'Municipal Health Office & Primary Medical Care', url: 'tel:0756322099', badge: 'Call' },
+    { cat: 'hotlines', title: "Mayor's Office / Villasis Municipal Hall — (075) 632-2152", sub: 'Zone I, Poblacion · Mon–Fri 8:00 AM – 5:00 PM', url: 'tel:0756322152', badge: 'Call' },
+    { cat: 'hotlines', title: 'PANELCO III Electric Cooperative', sub: 'Power Supply & Outage Advisories for Villasis', url: 'https://panelcoiii.com/', badge: 'Portal' },
     { cat: 'hotlines', title: 'National Emergency Hotline — 911', sub: 'Nationwide 24/7 Emergency Dispatch', url: 'tel:911', badge: 'Call 911' },
   ];
 
   const BARANGAYS = [
-    'Acop', 'Bakit-Bakit', 'Balincanaway', 'Cabalaoangan Norte', 'Cabalaoangan Sur',
-    'Calanutan (Don Felix Coloma)', 'Camangaan', 'Capitan Tomas', 'Carmay East', 'Carmay West',
-    'Carmen East', 'Carmen West', 'Casanicolasan', 'Coliling', 'Don Antonio Village',
-    'Guiling', 'Palakipak', 'Pangaoan', 'Rabago', 'Rizal', 'Salvacion', 'San Angel',
-    'San Antonio', 'San Bartolome', 'San Isidro', 'San Luis', 'San Pedro East',
-    'San Pedro West', 'San Vicente', 'Station District', 'Tumana East', 'Tumana West',
+    'Amamperez', 'Bacag', 'Barangobong', 'Barraca', 'Capulaan', 'Caramutan',
+    'La Paz', 'Labit', 'Lipay', 'Lomboy', 'Piaz (Poblacion)', 'Puelay',
+    'San Blas', 'San Nicolas', 'Tombod', 'Unzad',
     'Zone I (Poblacion)', 'Zone II (Poblacion)', 'Zone III (Poblacion)',
     'Zone IV (Poblacion)', 'Zone V (Poblacion)',
   ];
@@ -102,7 +96,7 @@
     STATIC_ITEMS.push({
       cat: 'barangays',
       title: `Barangay ${b}`,
-      sub: 'Rosales, Pangasinan 2441 · Official DILG Sub-Unit',
+      sub: 'Villasis, Pangasinan 2427 · PSGC 0105547000',
       url: 'government/#barangays',
     });
   });
@@ -311,7 +305,7 @@
     modalEl.className = 'gs-overlay';
     modalEl.setAttribute('role', 'dialog');
     modalEl.setAttribute('aria-modal', 'true');
-    modalEl.setAttribute('aria-label', 'Search BetterRosales');
+    modalEl.setAttribute('aria-label', 'Search BetterVillasis');
     modalEl.hidden = true;
 
     const dialog = document.createElement('div');
@@ -454,7 +448,7 @@
     });
   }
 
-  window.BetterRosalesGlobalSearch = { open: openModal, close: closeModal };
+  window.BetterVillasisGlobalSearch = { open: openModal, close: closeModal };
 
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', initGlobalSearch);
