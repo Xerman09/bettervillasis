@@ -1,24 +1,26 @@
 /* ==========================================================================
-   BetterRosales - Modern UI & Aesthetic Enhancements
+   BetterVillasis - Modern UI & Aesthetic Enhancements
    Rich, state-of-the-art styling: Glassmorphism, modern gradients,
    elevated cards, micro-animations, and refined typography.
    ========================================================================== */
 
 :root {
-  --color-primary: #0032a0;
-  --color-primary-dark: #002170;
-  --color-primary-light: #2563eb;
-  --color-primary-surface: rgba(0, 50, 160, 0.05);
+  --color-primary: #146c43;
+  --color-primary-dark: #0b3d24;
+  --color-primary-light: #1e8755;
+  --color-primary-surface: rgba(20, 108, 67, 0.05);
   --color-accent-gold: #f2c91d;
-  --color-accent-amber: #f59e0b;
+  --color-accent-amber: #d9a406;
+  --color-accent-tint: #fef9e6;
+  --color-primary-tint: #e9f5ee;
   --color-emerald: #10b981;
-  --color-midnight: #061630;
-  --color-midnight-light: #0c2340;
+  --color-midnight: #082a19;
+  --color-midnight-light: #0d3b24;
 
   --shadow-subtle: 0 1px 3px rgba(0, 0, 0, 0.05), 0 1px 2px rgba(0, 0, 0, 0.03);
-  --shadow-card: 0 4px 16px -2px rgba(0, 50, 160, 0.06), 0 2px 6px -1px rgba(0, 0, 0, 0.04);
-  --shadow-card-hover: 0 16px 36px -4px rgba(0, 50, 160, 0.12), 0 6px 12px -2px rgba(0, 0, 0, 0.06);
-  --shadow-elevated: 0 24px 48px -12px rgba(6, 22, 48, 0.25);
+  --shadow-card: 0 4px 16px -2px rgba(20, 108, 67, 0.06), 0 2px 6px -1px rgba(0, 0, 0, 0.04);
+  --shadow-card-hover: 0 16px 36px -4px rgba(20, 108, 67, 0.12), 0 6px 12px -2px rgba(0, 0, 0, 0.06);
+  --shadow-elevated: 0 24px 48px -12px rgba(8, 42, 25, 0.25);
 
   --transition-smooth: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
   --border-radius-card: 16px;
@@ -201,8 +203,8 @@
   background: rgba(255, 255, 255, 0.94) !important;
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border-bottom: 1px solid rgba(0, 50, 160, 0.08) !important;
-  box-shadow: 0 4px 20px -2px rgba(0, 50, 160, 0.04) !important;
+  border-bottom: 1px solid rgba(20, 108, 67, 0.08) !important;
+  box-shadow: 0 4px 20px -2px rgba(20, 108, 67, 0.04) !important;
   transition: var(--transition-smooth);
 }
 
@@ -356,7 +358,7 @@
 
 .main-nav a.active {
   color: var(--color-primary) !important;
-  background: rgba(0, 50, 160, 0.08);
+  background: rgba(20, 108, 67, 0.08);
 }
 
 /* Language Switcher Buttons */
@@ -371,7 +373,7 @@
 .lang-selector-btn.active {
   background: var(--color-primary) !important;
   color: #ffffff !important;
-  box-shadow: 0 2px 8px rgba(0, 50, 160, 0.3) !important;
+  box-shadow: 0 2px 8px rgba(20, 108, 67, 0.3) !important;
 }
 
 /* --------------------------------------------------------------------------
@@ -433,7 +435,7 @@
    -------------------------------------------------------------------------- */
 .home-hero-v2 {
   position: relative;
-  background: linear-gradient(135deg, #07193b 0%, #0032a0 55%, #0047cc 100%) !important;
+  background: linear-gradient(135deg, #07193b 0%, #146c43 55%, #0047cc 100%) !important;
   padding: 96px 0 108px 0 !important;
   overflow: hidden;
 }
@@ -538,12 +540,12 @@
   border-radius: 20px !important;
   padding: 32px !important;
   box-shadow: var(--shadow-elevated), 0 0 0 1px rgba(255, 255, 255, 0.2) !important;
-  border: 1px solid rgba(0, 50, 160, 0.08) !important;
+  border: 1px solid rgba(20, 108, 67, 0.08) !important;
   transition: var(--transition-smooth) !important;
 }
 
 .home-search-box:focus-within {
-  box-shadow: 0 28px 56px -12px rgba(6, 22, 48, 0.35), 0 0 0 2px rgba(0, 50, 160, 0.2) !important;
+  box-shadow: 0 28px 56px -12px rgba(8, 42, 25, 0.35), 0 0 0 2px rgba(20, 108, 67, 0.2) !important;
   transform: translateY(-2px);
 }
 
@@ -575,7 +577,7 @@
 .home-search-box .service-search-input:focus {
   background: #ffffff !important;
   border-color: var(--color-primary) !important;
-  box-shadow: 0 0 0 4px rgba(0, 50, 160, 0.12) !important;
+  box-shadow: 0 0 0 4px rgba(20, 108, 67, 0.12) !important;
 }
 
 .search-submit-btn {
@@ -583,14 +585,14 @@
   height: 52px !important;
   border-radius: 12px !important;
   background: linear-gradient(135deg, var(--color-primary) 0%, #0044cc 100%) !important;
-  box-shadow: 0 4px 14px rgba(0, 50, 160, 0.35) !important;
+  box-shadow: 0 4px 14px rgba(20, 108, 67, 0.35) !important;
   transition: var(--transition-smooth) !important;
 }
 
 .search-submit-btn:hover {
   background: linear-gradient(135deg, var(--color-primary-dark) 0%, #003399 100%) !important;
   transform: translateY(-2px) !important;
-  box-shadow: 0 8px 20px rgba(0, 50, 160, 0.45) !important;
+  box-shadow: 0 8px 20px rgba(20, 108, 67, 0.45) !important;
 }
 
 .search-submit-btn i {
@@ -612,12 +614,12 @@
 }
 
 .home-search-tags a {
-  background: rgba(0, 50, 160, 0.06) !important;
+  background: rgba(20, 108, 67, 0.06) !important;
   color: var(--color-primary) !important;
   font-weight: 600 !important;
   padding: 6px 14px !important;
   border-radius: var(--border-radius-pill) !important;
-  border: 1px solid rgba(0, 50, 160, 0.1) !important;
+  border: 1px solid rgba(20, 108, 67, 0.1) !important;
   transition: var(--transition-smooth) !important;
 }
 
@@ -625,14 +627,14 @@
   background: var(--color-primary) !important;
   color: #ffffff !important;
   transform: translateY(-1.5px) !important;
-  box-shadow: 0 4px 10px rgba(0, 50, 160, 0.25) !important;
+  box-shadow: 0 4px 10px rgba(20, 108, 67, 0.25) !important;
 }
 
 /* --------------------------------------------------------------------------
    6. Appointment CTA Section
    -------------------------------------------------------------------------- */
 .appointment-cta-section {
-  background: radial-gradient(circle at 10% 20%, rgba(0, 50, 160, 0.04) 0%, transparent 40%),
+  background: radial-gradient(circle at 10% 20%, rgba(20, 108, 67, 0.04) 0%, transparent 40%),
     radial-gradient(circle at 90% 80%, rgba(242, 201, 29, 0.05) 0%, transparent 40%),
     #f8fafc !important;
   border-bottom: 1px solid #e2e8f0;
@@ -641,7 +643,7 @@
 
 .appointment-cta-inner {
   background: #ffffff;
-  border: 1px solid rgba(0, 50, 160, 0.08);
+  border: 1px solid rgba(20, 108, 67, 0.08);
   border-radius: 24px;
   padding: 44px 52px;
   box-shadow: var(--shadow-card);
@@ -660,13 +662,13 @@
   border-radius: 10px !important;
   padding: 14px 26px !important;
   font-weight: 700 !important;
-  box-shadow: 0 4px 16px rgba(0, 50, 160, 0.25) !important;
+  box-shadow: 0 4px 16px rgba(20, 108, 67, 0.25) !important;
   transition: var(--transition-smooth) !important;
 }
 
 .appointment-cta-btn--primary:hover {
   transform: translateY(-2px) !important;
-  box-shadow: 0 8px 24px rgba(0, 50, 160, 0.35) !important;
+  box-shadow: 0 8px 24px rgba(20, 108, 67, 0.35) !important;
 }
 
 .appointment-cta-btn--outline {
@@ -727,7 +729,7 @@
 
 .home-service-card:hover {
   transform: translateY(-5px) !important;
-  border-color: rgba(0, 50, 160, 0.25) !important;
+  border-color: rgba(20, 108, 67, 0.25) !important;
   box-shadow: var(--shadow-card-hover) !important;
 }
 
@@ -739,7 +741,7 @@
   width: 52px !important;
   height: 52px !important;
   border-radius: 14px !important;
-  background: linear-gradient(135deg, rgba(0, 50, 160, 0.1) 0%, rgba(37, 99, 235, 0.15) 100%) !important;
+  background: linear-gradient(135deg, rgba(20, 108, 67, 0.1) 0%, rgba(37, 99, 235, 0.15) 100%) !important;
   color: var(--color-primary) !important;
   display: flex !important;
   align-items: center !important;
@@ -821,14 +823,14 @@
 .home-stat-card:hover {
   transform: translateY(-3px) !important;
   box-shadow: var(--shadow-card-hover) !important;
-  border-color: rgba(0, 50, 160, 0.28) !important;
+  border-color: rgba(20, 108, 67, 0.28) !important;
 }
 
 .home-stat-card-icon {
   width: 44px !important;
   height: 44px !important;
   border-radius: 10px !important;
-  background: rgba(0, 50, 160, 0.08) !important;
+  background: rgba(20, 108, 67, 0.08) !important;
   color: var(--color-primary) !important;
   display: flex !important;
   align-items: center !important;
@@ -1134,7 +1136,7 @@
 }
 
 .map-attribution i {
-  color: #0032a0 !important;
+  color: #146c43 !important;
   margin-right: 6px;
 }
 
@@ -1190,13 +1192,13 @@
 
 .timeline-content:hover {
   transform: translateX(4px);
-  border-color: rgba(0, 50, 160, 0.2);
+  border-color: rgba(20, 108, 67, 0.2);
   box-shadow: var(--shadow-card);
 }
 
 .timeline-year {
   display: inline-block;
-  background: rgba(0, 50, 160, 0.08);
+  background: rgba(20, 108, 67, 0.08);
   color: var(--color-primary);
   font-weight: 800;
   font-size: 0.875rem;
@@ -1224,7 +1226,7 @@
   width: 44px;
   height: 44px;
   border-radius: 10px;
-  background: rgba(0, 50, 160, 0.08);
+  background: rgba(20, 108, 67, 0.08);
   color: var(--color-primary);
   display: flex;
   align-items: center;
@@ -1270,8 +1272,8 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: #0032a0;
-  background: rgba(0, 50, 160, 0.08);
+  color: #146c43;
+  background: rgba(20, 108, 67, 0.08);
   padding: 6px 14px;
   border-radius: var(--border-radius-pill);
   margin-bottom: 14px;
@@ -1309,12 +1311,12 @@
 
 .about-highlight-card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 10px 24px rgba(0, 50, 160, 0.08);
-  border-color: rgba(0, 50, 160, 0.25);
+  box-shadow: 0 10px 24px rgba(20, 108, 67, 0.08);
+  border-color: rgba(20, 108, 67, 0.25);
 }
 
 .about-highlight-card--primary {
-  background: linear-gradient(135deg, #0032a0 0%, #00216e 100%);
+  background: linear-gradient(135deg, #146c43 0%, #00216e 100%);
   border-color: transparent;
   color: #ffffff;
 }
@@ -1332,8 +1334,8 @@
   align-items: center;
   justify-content: center;
   font-size: 1rem;
-  background: rgba(0, 50, 160, 0.08);
-  color: #0032a0;
+  background: rgba(20, 108, 67, 0.08);
+  color: #146c43;
   margin-bottom: 10px;
 }
 
@@ -1558,7 +1560,7 @@
 
 .td-seg-btn.is-active {
   background: #ffffff;
-  color: #0032a0;
+  color: #146c43;
   box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
 }
 
@@ -1587,8 +1589,8 @@
 }
 
 .td-pill.is-active {
-  background: #0032a0;
-  border-color: #0032a0;
+  background: #146c43;
+  border-color: #146c43;
   color: #ffffff;
 }
 
@@ -1662,7 +1664,7 @@
   border-radius: 9px;
   background: #eff6ff;
   border: 1px solid #dbeafe;
-  color: #0032a0;
+  color: #146c43;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -1720,7 +1722,7 @@
 }
 
 .legend-dot--q1 {
-  background: #0032a0;
+  background: #146c43;
 }
 
 .legend-dot--q3 {
@@ -1732,7 +1734,7 @@
 }
 
 .legend-dot--active {
-  background: #0032a0;
+  background: #146c43;
 }
 
 .legend-dot--bid {
@@ -1768,7 +1770,7 @@
 
 .transparency-callout {
   background: #f8fafc;
-  border-left: 3px solid #0032a0;
+  border-left: 3px solid #146c43;
   padding: 10px 12px;
   border-radius: 0 8px 8px 0;
   font-size: 0.8125rem;
@@ -1844,7 +1846,7 @@
   font-size: 0.6875rem;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
-  color: #0032a0;
+  color: #146c43;
   background: #dbeafe;
   padding: 2px 6px;
   border-radius: 5px;
@@ -1876,7 +1878,7 @@
 
 .awardee-bar-fill {
   height: 100%;
-  background: #0032a0;
+  background: #146c43;
   border-radius: 999px;
 }
 
@@ -2005,7 +2007,7 @@
   gap: 6px;
   font-size: 0.8125rem;
   font-weight: 600;
-  color: #0032a0;
+  color: #146c43;
   text-decoration: none;
 }
 
@@ -2036,7 +2038,7 @@
   font-size: 1rem;
   font-weight: 800;
   font-variant-numeric: tabular-nums;
-  color: #0032a0;
+  color: #146c43;
 }
 
 .coa-cov-item span {
@@ -2098,7 +2100,7 @@
   font-size: 0.6875rem;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
-  color: #0032a0;
+  color: #146c43;
   background: #eff6ff;
   border: 1px solid #dbeafe;
   padding: 3px 9px;
@@ -2143,7 +2145,7 @@
 .dpwh-project-card.is-selected {
   background: #eff6ff;
   border-color: #bfdbfe;
-  border-left-color: #0032a0;
+  border-left-color: #146c43;
 }
 
 .dpwh-proj-top {
@@ -2460,7 +2462,7 @@
 }
 
 .leadership-dir-left i {
-  color: #0032a0;
+  color: #146c43;
   font-size: 1.05rem;
 }
 
@@ -2470,7 +2472,7 @@
   gap: 6px;
   font-size: 0.8125rem;
   font-weight: 700;
-  color: #0032a0;
+  color: #146c43;
   white-space: nowrap;
 }
 
@@ -2599,8 +2601,8 @@
 }
 
 .hotline-num-pill:hover {
-  background: #0032a0;
-  border-color: #0032a0;
+  background: #146c43;
+  border-color: #146c43;
   color: #ffffff;
 }
 
@@ -2637,7 +2639,7 @@
   gap: 6px;
   font-size: 0.8125rem;
   font-weight: 700;
-  color: #0032a0;
+  color: #146c43;
   background: #eff6ff;
   border: 1px solid #dbeafe;
   padding: 4px 10px;
@@ -2695,8 +2697,8 @@
 }
 
 .sb-search-input:focus {
-  border-color: #0032a0;
-  box-shadow: 0 0 0 3px rgba(0, 50, 160, 0.1);
+  border-color: #146c43;
+  box-shadow: 0 0 0 3px rgba(20, 108, 67, 0.1);
 }
 
 .sb-council-grid {
@@ -2713,7 +2715,7 @@
   padding: 20px;
   background: #ffffff;
   border: 1px solid #e2e8f0;
-  border-left: 4px solid #0032a0;
+  border-left: 4px solid #146c43;
   border-radius: 14px;
   box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
   transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
@@ -2731,9 +2733,9 @@
 
 .sb-member-card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 20px rgba(0, 50, 160, 0.07);
+  box-shadow: 0 8px 20px rgba(20, 108, 67, 0.07);
   border-color: #cbd5e1;
-  border-left-color: #0032a0;
+  border-left-color: #146c43;
 }
 
 .sb-member-card--exofficio {
@@ -2778,7 +2780,7 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.04em;
-  color: #0032a0;
+  color: #146c43;
   background: #eff6ff;
   border: 1px solid #dbeafe;
   padding: 2px 9px;
@@ -2822,7 +2824,7 @@
   gap: 4px;
   font-size: 0.75rem;
   font-weight: 600;
-  color: #0032a0;
+  color: #146c43;
   text-decoration: none;
 }
 
@@ -2859,7 +2861,7 @@
 
 .office-dir-card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 10px 24px rgba(0, 50, 160, 0.07);
+  box-shadow: 0 10px 24px rgba(20, 108, 67, 0.07);
   border-color: #cbd5e1;
 }
 
@@ -2900,7 +2902,7 @@
   font-size: 0.6875rem;
   font-weight: 700;
   letter-spacing: 0.05em;
-  color: #0032a0;
+  color: #146c43;
   background: #eff6ff;
   border: 1px solid #dbeafe;
   padding: 2px 8px;
@@ -2941,7 +2943,7 @@
 }
 
 .office-head-row i {
-  color: #0032a0;
+  color: #146c43;
   flex-shrink: 0;
 }
 
@@ -2984,7 +2986,7 @@
 }
 
 .office-meta-link:hover {
-  color: #0032a0;
+  color: #146c43;
 }
 
 .office-service-link {
@@ -2993,7 +2995,7 @@
   gap: 4px;
   font-size: 0.8125rem;
   font-weight: 700;
-  color: #0032a0;
+  color: #146c43;
   text-decoration: none;
   margin-left: auto;
 }
@@ -3054,7 +3056,7 @@
 }
 
 .brgy-notice-pill i {
-  color: #0032a0;
+  color: #146c43;
   font-size: 1rem;
   flex-shrink: 0;
 }
@@ -3079,17 +3081,17 @@
 }
 
 .brgy-dir-card--pob {
-  border-top-color: #0032a0;
+  border-top-color: #146c43;
 }
 
 .brgy-dir-card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 20px rgba(0, 50, 160, 0.07);
+  box-shadow: 0 8px 20px rgba(20, 108, 67, 0.07);
   border-color: #cbd5e1;
 }
 
 .brgy-dir-card--pob:hover {
-  border-top-color: #0032a0;
+  border-top-color: #146c43;
 }
 
 .brgy-card-top {
@@ -3113,7 +3115,7 @@
 
 .brgy-icon-badge--pob {
   background: #eff6ff;
-  color: #0032a0;
+  color: #146c43;
 }
 
 .brgy-top-right {
@@ -3142,7 +3144,7 @@
 }
 
 .brgy-tag--pob {
-  color: #0032a0;
+  color: #146c43;
   background: #eff6ff;
   border-color: #dbeafe;
 }
@@ -3189,7 +3191,7 @@
   gap: 4px;
   font-size: 0.78125rem;
   font-weight: 700;
-  color: #0032a0;
+  color: #146c43;
   text-decoration: none;
 }
 
@@ -3248,7 +3250,7 @@
 }
 
 .brgy-alpha-btn.is-active {
-  background: #0032a0;
+  background: #146c43;
   color: #ffffff;
 }
 
@@ -3404,7 +3406,7 @@
 }
 
 .fb-checklist i {
-  color: #0032a0;
+  color: #146c43;
   font-size: 1rem;
   flex-shrink: 0;
 }
@@ -3461,8 +3463,8 @@
 }
 
 .fb-input:focus {
-  border-color: #0032a0;
-  box-shadow: 0 0 0 3px rgba(0, 50, 160, 0.1);
+  border-color: #146c43;
+  box-shadow: 0 0 0 3px rgba(20, 108, 67, 0.1);
 }
 
 .fb-textarea {
@@ -3615,8 +3617,8 @@
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: var(--color-primary);
-  background: rgba(0, 50, 160, 0.06);
-  border: 1px solid rgba(0, 50, 160, 0.14);
+  background: rgba(20, 108, 67, 0.06);
+  border: 1px solid rgba(20, 108, 67, 0.14);
   padding: 5px 12px;
   border-radius: 999px;
   margin-bottom: 18px;
@@ -3637,7 +3639,7 @@
   top: 10px;
   bottom: 10px;
   width: 2px;
-  background: linear-gradient(180deg, var(--color-primary) 0%, rgba(0, 50, 160, 0.2) 100%);
+  background: linear-gradient(180deg, var(--color-primary) 0%, rgba(20, 108, 67, 0.2) 100%);
 }
 
 .mayor-tl-card {
@@ -3667,11 +3669,11 @@
 
 .mayor-tl-card--current::before {
   background: var(--color-primary);
-  box-shadow: 0 0 0 4px rgba(0, 50, 160, 0.14);
+  box-shadow: 0 0 0 4px rgba(20, 108, 67, 0.14);
 }
 
 .mayor-tl-card:hover {
-  border-color: rgba(0, 50, 160, 0.28);
+  border-color: rgba(20, 108, 67, 0.28);
   box-shadow: var(--shadow-subtle);
   transform: translateX(3px);
 }
@@ -3692,7 +3694,7 @@
   align-items: center;
   padding: 3px 10px;
   border-radius: 6px;
-  background: rgba(0, 50, 160, 0.08);
+  background: rgba(20, 108, 67, 0.08);
   font-size: 0.75rem;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
@@ -3799,7 +3801,7 @@
 }
 
 .landmark-card:hover {
-  border-color: rgba(0, 50, 160, 0.3);
+  border-color: rgba(20, 108, 67, 0.3);
   box-shadow: 0 16px 36px rgba(15, 23, 42, 0.1);
   transform: translateY(-4px);
 }
@@ -4093,13 +4095,13 @@
 }
 
 .budget-kpi-card:hover {
-  border-color: rgba(0, 50, 160, 0.28);
+  border-color: rgba(20, 108, 67, 0.28);
   box-shadow: var(--shadow-subtle);
   transform: translateY(-2px);
 }
 
 .budget-kpi-card--primary {
-  background: linear-gradient(135deg, #001a5c 0%, #0032a0 100%);
+  background: linear-gradient(135deg, #001a5c 0%, #146c43 100%);
   border-color: transparent;
   color: #ffffff;
 }
@@ -4115,7 +4117,7 @@
   width: 38px;
   height: 38px;
   border-radius: 10px;
-  background: rgba(0, 50, 160, 0.08);
+  background: rgba(20, 108, 67, 0.08);
   color: var(--color-primary);
   display: inline-flex;
   align-items: center;
@@ -4248,7 +4250,7 @@
 }
 
 .budget-bar-fill--2026 {
-  background: linear-gradient(90deg, #0032a0 0%, #2563eb 100%);
+  background: linear-gradient(90deg, #146c43 0%, #2563eb 100%);
 }
 
 .budget-bar-fill--2020 {
@@ -4339,7 +4341,7 @@
   align-items: center;
   padding: 4px 10px;
   border-radius: 999px;
-  background: rgba(0, 50, 160, 0.08);
+  background: rgba(20, 108, 67, 0.08);
   color: var(--color-primary);
   font-size: 0.75rem;
   font-weight: 700;
@@ -4366,7 +4368,7 @@
 }
 
 .budget-portal-card:hover {
-  border-color: rgba(0, 50, 160, 0.3);
+  border-color: rgba(20, 108, 67, 0.3);
   box-shadow: var(--shadow-card-hover);
   transform: translateY(-3px);
   text-decoration: none;
@@ -4376,7 +4378,7 @@
   width: 42px;
   height: 42px;
   border-radius: 10px;
-  background: rgba(0, 50, 160, 0.08);
+  background: rgba(20, 108, 67, 0.08);
   color: var(--color-primary);
   display: inline-flex;
   align-items: center;
@@ -4497,7 +4499,7 @@
 }
 
 .srp-btn--report {
-  background: #0032a0;
+  background: #146c43;
   color: #ffffff;
 }
 
@@ -4540,7 +4542,7 @@
 }
 
 .about-fact-pill i {
-  color: #0032a0;
+  color: #146c43;
   font-size: 0.85rem;
 }
 
@@ -4551,7 +4553,7 @@
   margin-top: 16px;
   font-size: 0.875rem;
   font-weight: 600;
-  color: #0032a0;
+  color: #146c43;
   text-decoration: none;
 }
 
@@ -4587,7 +4589,7 @@
 }
 
 .svc-gateway-card:hover {
-  border-color: #0032a0;
+  border-color: #146c43;
   box-shadow: 0 10px 24px rgba(15, 23, 42, 0.07);
   transform: translateY(-2px);
 }
@@ -4596,8 +4598,8 @@
   width: 42px;
   height: 42px;
   border-radius: 10px;
-  background: rgba(0, 50, 160, 0.08);
-  color: #0032a0;
+  background: rgba(20, 108, 67, 0.08);
+  color: #146c43;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -4626,7 +4628,7 @@
   gap: 6px;
   font-size: 0.825rem;
   font-weight: 600;
-  color: #0032a0;
+  color: #146c43;
 }
 
 @media (max-width: 960px) {
@@ -4718,8 +4720,8 @@
 
 .otp-link:hover,
 .otp-link.is-active {
-  background: #0032a0;
-  border-color: #0032a0;
+  background: #146c43;
+  border-color: #146c43;
   color: #ffffff;
 }
 
@@ -4747,8 +4749,8 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: rgba(0, 50, 160, 0.08);
-  color: #0032a0;
+  background: rgba(20, 108, 67, 0.08);
+  color: #146c43;
   font-size: 1.5rem;
   border-radius: 12px;
 }
@@ -4773,11 +4775,11 @@
 }
 
 .section-source-bar i {
-  color: #0032a0;
+  color: #146c43;
 }
 
 .section-source-bar a {
-  color: #0032a0;
+  color: #146c43;
   font-weight: 600;
   text-decoration: none;
 }
@@ -4807,9 +4809,9 @@
 }
 
 .gs-trigger-btn:hover {
-  border-color: #0032a0;
+  border-color: #146c43;
   background: #ffffff;
-  color: #0032a0;
+  color: #146c43;
 }
 
 .gs-trigger-kbd {
@@ -4860,7 +4862,7 @@
 }
 
 .gs-input-icon {
-  color: #0032a0;
+  color: #146c43;
   font-size: 1.05rem;
 }
 
@@ -4911,8 +4913,8 @@
 
 .gs-filter-pill.is-active,
 .gs-filter-pill:hover {
-  background: #0032a0;
-  border-color: #0032a0;
+  background: #146c43;
+  border-color: #146c43;
   color: #ffffff;
 }
 
@@ -4957,8 +4959,8 @@
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  background: rgba(0, 50, 160, 0.08);
-  color: #0032a0;
+  background: rgba(20, 108, 67, 0.08);
+  color: #146c43;
 }
 
 .gs-result-icon--hotlines {
@@ -5055,7 +5057,7 @@
 }
 
 .bte-panel--result {
-  background: linear-gradient(155deg, #061844 0%, #0032a0 100%);
+  background: linear-gradient(155deg, #061844 0%, #146c43 100%);
   color: #ffffff;
   border-color: rgba(255, 255, 255, 0.14);
 }
@@ -5087,8 +5089,8 @@
 .bte-input:focus,
 .bte-select:focus {
   outline: none;
-  border-color: #0032a0;
-  box-shadow: 0 0 0 3px rgba(0, 50, 160, 0.12);
+  border-color: #146c43;
+  box-shadow: 0 0 0 3px rgba(20, 108, 67, 0.12);
 }
 
 .bte-presets {
@@ -5111,8 +5113,8 @@
 }
 
 .bte-preset-btn:hover {
-  border-color: #0032a0;
-  color: #0032a0;
+  border-color: #146c43;
+  color: #146c43;
   background: #eff6ff;
 }
 
@@ -5388,7 +5390,7 @@
 }
 
 .scl-status i {
-  color: #0032a0;
+  color: #146c43;
   font-size: 1rem;
 }
 
@@ -5423,8 +5425,8 @@
 }
 
 .scl-btn--print {
-  border: 1px solid #0032a0;
-  background: #0032a0;
+  border: 1px solid #146c43;
+  background: #146c43;
   color: #ffffff;
 }
 
@@ -5442,7 +5444,7 @@
 .scl-progress-fill {
   height: 100%;
   width: 0;
-  background: linear-gradient(90deg, #0032a0 0%, #059669 100%);
+  background: linear-gradient(90deg, #146c43 0%, #059669 100%);
   border-radius: 999px;
   transition: width 0.2s ease;
 }
@@ -5465,7 +5467,7 @@
   width: 18px;
   height: 18px;
   margin-top: 2px;
-  accent-color: #0032a0;
+  accent-color: #146c43;
   flex-shrink: 0;
   cursor: pointer;
 }
@@ -5538,8 +5540,8 @@
 }
 
 .forms-search-input:focus {
-  border-color: #0032a0;
-  box-shadow: 0 0 0 3px rgba(0, 50, 160, 0.12);
+  border-color: #146c43;
+  box-shadow: 0 0 0 3px rgba(20, 108, 67, 0.12);
 }
 
 .forms-count {
@@ -5653,9 +5655,9 @@
 }
 
 .forms-btn--primary {
-  background: #0032a0;
+  background: #146c43;
   color: #ffffff;
-  border: 1px solid #0032a0;
+  border: 1px solid #146c43;
 }
 
 .forms-btn--primary:hover {
@@ -5672,7 +5674,7 @@
 .forms-btn--ghost:hover {
   background: #eff6ff;
   border-color: #93c5fd;
-  color: #0032a0;
+  color: #146c43;
 }
 
 .forms-empty {
@@ -5792,7 +5794,7 @@
   padding: 16px 20px;
   background: #eff6ff;
   border: 1px solid #bfdbfe;
-  border-left: 4px solid #0032a0;
+  border-left: 4px solid #146c43;
   border-radius: 12px;
   margin-bottom: 22px;
   font-size: 0.9rem;
@@ -5802,7 +5804,7 @@
 
 .emg-corridor-banner i {
   font-size: 1.35rem;
-  color: #0032a0;
+  color: #146c43;
   flex-shrink: 0;
   margin-top: 2px;
 }
@@ -5829,7 +5831,7 @@
 .emg-portal-card:hover {
   transform: translateY(-2px);
   border-color: #93c5fd;
-  box-shadow: 0 8px 20px rgba(0, 50, 160, 0.08);
+  box-shadow: 0 8px 20px rgba(20, 108, 67, 0.08);
 }
 
 .emg-portal-icon {
@@ -5837,7 +5839,7 @@
   height: 42px;
   border-radius: 10px;
   background: #eff6ff;
-  color: #0032a0;
+  color: #146c43;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -6050,7 +6052,7 @@
 }
 
 .a11y-fab:hover {
-  background: #0032a0;
+  background: #146c43;
   transform: translateY(-1px);
 }
 
@@ -6079,7 +6081,7 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  color: #0032a0;
+  color: #146c43;
 }
 
 .a11y-close {
@@ -6129,8 +6131,8 @@
 
 .a11y-scale-btn.is-active,
 .a11y-toggle-btn.is-active {
-  background: #0032a0;
-  border-color: #0032a0;
+  background: #146c43;
+  border-color: #146c43;
   color: #ffffff;
 }
 
@@ -6241,7 +6243,7 @@ html.a11y-high-contrast *:focus-visible {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: #0032a0;
+  color: #146c43;
   margin-bottom: 4px;
 }
 
@@ -6280,14 +6282,14 @@ html.a11y-high-contrast *:focus-visible {
 }
 
 .wiz-pill:hover {
-  border-color: #0032a0;
-  color: #0032a0;
+  border-color: #146c43;
+  color: #146c43;
   background: #eff6ff;
 }
 
 .wiz-pill.is-active {
-  background: #0032a0;
-  border-color: #0032a0;
+  background: #146c43;
+  border-color: #146c43;
   color: #ffffff;
 }
 
@@ -6301,7 +6303,7 @@ html.a11y-high-contrast *:focus-visible {
   border-radius: 12px;
   background: #f8fafc;
   border: 1px solid #dbeafe;
-  border-left: 4px solid #0032a0;
+  border-left: 4px solid #146c43;
 }
 
 .wiz-res-meta {
@@ -6318,7 +6320,7 @@ html.a11y-high-contrast *:focus-visible {
 }
 
 .wiz-res-office i {
-  color: #0032a0;
+  color: #146c43;
 }
 
 .wiz-res-where {
@@ -6404,8 +6406,8 @@ html.a11y-high-contrast *:focus-visible {
 }
 
 .gis-full-btn:hover {
-  background: #0032a0;
-  border-color: #0032a0;
+  background: #146c43;
+  border-color: #146c43;
   transform: translateY(-1px);
 }
 
@@ -6575,8 +6577,8 @@ body.gis-fs-lock {
 }
 
 .gis-search-input:focus {
-  border-color: #0032a0;
-  box-shadow: 0 0 0 3px rgba(0, 50, 160, 0.1);
+  border-color: #146c43;
+  box-shadow: 0 0 0 3px rgba(20, 108, 67, 0.1);
 }
 
 .gis-pills {
@@ -6655,7 +6657,7 @@ body.gis-fs-lock {
 
 .gis-item:hover,
 .gis-item.is-active {
-  border-color: #0032a0;
+  border-color: #146c43;
   background: #eff6ff;
 }
 
@@ -6722,7 +6724,7 @@ body.gis-fs-lock {
 }
 
 .gis-layer-row input {
-  accent-color: #0032a0;
+  accent-color: #146c43;
   width: 16px;
   height: 16px;
 }
@@ -6775,7 +6777,7 @@ body.gis-fs-lock {
 
 .gis-ctrl-btn:hover {
   background: #eff6ff;
-  color: #0032a0;
+  color: #146c43;
 }
 
 .gis-legend-wrap {
@@ -6879,7 +6881,7 @@ body.gis-fs-lock {
   gap: 6px;
   padding: 6px 12px;
   border-radius: 8px;
-  background: #0032a0;
+  background: #146c43;
   color: #ffffff !important;
   font-size: 0.78rem;
   font-weight: 700;
@@ -6956,8 +6958,8 @@ body.gis-fs-lock {
 }
 
 .wx-mode-btn.is-active {
-  background: #0032a0;
-  border-color: #0032a0;
+  background: #146c43;
+  border-color: #146c43;
   color: #ffffff;
 }
 
@@ -7447,7 +7449,7 @@ body.gis-fs-lock {
   height: 44px;
   border-radius: 12px;
   background: #eff6ff;
-  color: #0032a0;
+  color: #146c43;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -7461,7 +7463,7 @@ body.gis-fs-lock {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: #0032a0;
+  color: #146c43;
 }
 
 .hc-head h2 {
@@ -7501,7 +7503,7 @@ body.gis-fs-lock {
 .hc-checkbox {
   width: 20px;
   height: 20px;
-  accent-color: #0032a0;
+  accent-color: #146c43;
   cursor: pointer;
 }
 
@@ -7551,8 +7553,8 @@ body.gis-fs-lock {
 
 .hc-math-input:focus {
   outline: none;
-  border-color: #0032a0;
-  box-shadow: 0 0 0 3px rgba(0, 50, 160, 0.12);
+  border-color: #146c43;
+  box-shadow: 0 0 0 3px rgba(20, 108, 67, 0.12);
 }
 
 .hc-error {
@@ -7575,7 +7577,7 @@ body.gis-fs-lock {
   padding: 11px 16px;
   border-radius: 10px;
   border: none;
-  background: #0032a0;
+  background: #146c43;
   color: #ffffff;
   font-size: 0.92rem;
   font-weight: 700;
@@ -7616,8 +7618,8 @@ body.gis-fs-lock {
 }
 
 .about-kpi-card--featured {
-  background: linear-gradient(145deg, #061844 0%, #0032a0 100%);
-  border-color: #0032a0;
+  background: linear-gradient(145deg, #061844 0%, #146c43 100%);
+  border-color: #146c43;
   color: #ffffff;
 }
 
@@ -7626,7 +7628,7 @@ body.gis-fs-lock {
   height: 34px;
   border-radius: 9px;
   background: #eff6ff;
-  color: #0032a0;
+  color: #146c43;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -7717,7 +7719,7 @@ body.gis-fs-lock {
 .about-kv-card h3 {
   font-size: 0.95rem;
   font-weight: 800;
-  color: #0032a0;
+  color: #146c43;
   text-transform: uppercase;
   letter-spacing: 0.04em;
   margin: 0 0 12px;
@@ -7865,7 +7867,7 @@ body.gis-fs-lock {
   left: 50%;
   width: 3px;
   transform: translateX(-50%);
-  background: linear-gradient(180deg, #0032a0 0%, #3b82f6 55%, #f2c91d 100%);
+  background: linear-gradient(180deg, #146c43 0%, #3b82f6 55%, #f2c91d 100%);
   border-radius: 999px;
 }
 
@@ -7893,8 +7895,8 @@ body.gis-fs-lock {
   height: 20px;
   border-radius: 50%;
   background: #ffffff;
-  border: 4px solid #0032a0;
-  box-shadow: 0 0 0 4px rgba(0, 50, 160, 0.14);
+  border: 4px solid #146c43;
+  box-shadow: 0 0 0 4px rgba(20, 108, 67, 0.14);
   z-index: 2;
 }
 
@@ -7961,8 +7963,8 @@ body.gis-fs-lock {
 }
 
 .about-tl-item:nth-child(6) .about-tl-card {
-  background: linear-gradient(135deg, #061844 0%, #0032a0 100%);
-  border-color: #0032a0;
+  background: linear-gradient(135deg, #061844 0%, #146c43 100%);
+  border-color: #146c43;
   color: #ffffff;
 }
 
@@ -7982,7 +7984,7 @@ body.gis-fs-lock {
 .about-tl-card:hover {
   transform: translateY(-2px);
   border-color: #bfdbfe;
-  box-shadow: 0 10px 24px rgba(0, 50, 160, 0.08);
+  box-shadow: 0 10px 24px rgba(20, 108, 67, 0.08);
 }
 
 .about-tl-card::after {
@@ -8007,7 +8009,7 @@ body.gis-fs-lock {
   padding: 4px 11px;
   border-radius: 999px;
   background: #eff6ff;
-  color: #0032a0;
+  color: #146c43;
   font-size: 0.78rem;
   font-weight: 800;
   font-variant-numeric: tabular-nums;
@@ -8071,7 +8073,7 @@ body.gis-fs-lock {
 }
 
 .adv-banner--advisory {
-  background: #0032a0;
+  background: #146c43;
   color: #ffffff;
 }
 
@@ -8249,7 +8251,7 @@ body.gis-fs-lock {
   height: 3px;
   margin: 0 auto 12px;
   border-radius: 999px;
-  background: linear-gradient(90deg, #f2c91d 0% 33%, #0032a0 33% 66%, #16a34a 66% 100%);
+  background: linear-gradient(90deg, #f2c91d 0% 33%, #146c43 33% 66%, #16a34a 66% 100%);
 }
 
 .gnews-header p {
@@ -8348,9 +8350,9 @@ body.gis-fs-lock {
   flex-wrap: wrap;
   padding: 34px 38px;
   border-radius: 20px;
-  background: linear-gradient(135deg, #0032a0 0%, #0952cc 100%);
+  background: linear-gradient(135deg, #146c43 0%, #0952cc 100%);
   color: #ffffff;
-  box-shadow: 0 14px 34px rgba(0, 50, 160, 0.2);
+  box-shadow: 0 14px 34px rgba(20, 108, 67, 0.2);
 }
 
 .vol-zero-copy {
@@ -8803,7 +8805,7 @@ body.gis-fs-lock {
   justify-content: center;
   gap: 10px;
   padding: 13px 26px;
-  background: #0032a0;
+  background: #146c43;
   color: #ffffff;
   font-size: 0.96rem;
   font-weight: 600;
@@ -8813,14 +8815,14 @@ body.gis-fs-lock {
   border-radius: 4px;
   cursor: pointer;
   transition: background-color 0.16s ease, transform 0.16s ease, box-shadow 0.16s ease;
-  box-shadow: 0 2px 6px rgba(0, 50, 160, 0.18);
+  box-shadow: 0 2px 6px rgba(20, 108, 67, 0.18);
 }
 
 .quiz-btn-cta:hover {
   background: #002578;
   color: #ffffff;
   transform: translateY(-1px);
-  box-shadow: 0 6px 16px rgba(0, 50, 160, 0.24);
+  box-shadow: 0 6px 16px rgba(20, 108, 67, 0.24);
 }
 
 .quiz-btn-cta:focus-visible {
@@ -8911,7 +8913,7 @@ body.gis-fs-lock {
 
 .quiz-progress-fill {
   height: 100%;
-  background: linear-gradient(90deg, #0032a0 0%, #2563eb 100%);
+  background: linear-gradient(90deg, #146c43 0%, #2563eb 100%);
   border-radius: 999px;
   transition: width 0.25s ease;
 }
@@ -8948,7 +8950,7 @@ body.gis-fs-lock {
 }
 
 .quiz-option-btn:hover:not(:disabled) {
-  border-color: #0032a0;
+  border-color: #146c43;
   background: #f8fafc;
   transform: translateY(-1px);
 }
@@ -9056,7 +9058,7 @@ body.gis-fs-lock {
   padding: 10px 18px;
   border: none;
   border-radius: 6px;
-  background: #0032a0;
+  background: #146c43;
   color: #ffffff;
   font-weight: 600;
   font-size: 0.92rem;
@@ -9363,7 +9365,7 @@ body.gis-fs-lock {
 
 .tour-cat-card.is-active {
   background: #f8fafc;
-  box-shadow: 0 0 0 2px var(--tour-accent, #0032a0);
+  box-shadow: 0 0 0 2px var(--tour-accent, #146c43);
 }
 
 .tour-cat-icon {
@@ -9371,7 +9373,7 @@ body.gis-fs-lock {
   height: 44px;
   border-radius: 10px;
   background: var(--tour-bg, #eff6ff);
-  color: var(--tour-accent, #0032a0);
+  color: var(--tour-accent, #146c43);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -9400,7 +9402,7 @@ body.gis-fs-lock {
   gap: 5px;
   font-size: 0.8rem;
   font-weight: 700;
-  color: var(--tour-accent, #0032a0);
+  color: var(--tour-accent, #146c43);
   font-variant-numeric: tabular-nums;
 }
 
@@ -9457,8 +9459,8 @@ body.gis-fs-lock {
 
 .tour-search-input:focus {
   outline: none;
-  border-color: #0032a0;
-  box-shadow: 0 0 0 3px rgba(0, 50, 160, 0.12);
+  border-color: #146c43;
+  box-shadow: 0 0 0 3px rgba(20, 108, 67, 0.12);
 }
 
 .tour-filter-tabs {
@@ -9484,8 +9486,8 @@ body.gis-fs-lock {
 }
 
 .tour-filter-pill.is-active {
-  background: #0032a0;
-  border-color: #0032a0;
+  background: #146c43;
+  border-color: #146c43;
   color: #ffffff;
 }
 
@@ -9528,7 +9530,7 @@ body.gis-fs-lock {
   width: 100%;
   height: 100%;
   background: linear-gradient(135deg, var(--tour-bg, #eff6ff) 0%, #f8fafc 100%);
-  color: var(--tour-accent, #0032a0);
+  color: var(--tour-accent, #146c43);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -9587,7 +9589,7 @@ body.gis-fs-lock {
   padding: 3px 9px;
   border-radius: 6px;
   background: var(--tour-bg, #eff6ff);
-  color: var(--tour-accent, #0032a0);
+  color: var(--tour-accent, #146c43);
   font-size: 0.74rem;
   font-weight: 700;
 }
@@ -9615,7 +9617,7 @@ body.gis-fs-lock {
   gap: 5px;
   font-size: 0.84rem;
   font-weight: 600;
-  color: #0032a0;
+  color: #146c43;
   text-decoration: none;
 }
 
@@ -9682,7 +9684,7 @@ body.gis-fs-lock {
 }
 
 .tour-place-title-link:hover {
-  color: #0032a0;
+  color: #146c43;
 }
 
 .tour-place-links {
@@ -9699,7 +9701,7 @@ body.gis-fs-lock {
   gap: 5px;
   font-size: 0.84rem;
   font-weight: 700;
-  color: #0032a0;
+  color: #146c43;
   text-decoration: none;
 }
 
@@ -9727,7 +9729,7 @@ body.gis-fs-lock {
 }
 
 .tour-back-link:hover {
-  color: #0032a0;
+  color: #146c43;
 }
 
 .tour-detail-header {
@@ -9781,7 +9783,7 @@ body.gis-fs-lock {
   width: 100%;
   height: 100%;
   background: linear-gradient(135deg, var(--tour-bg, #eff6ff) 0%, #f8fafc 100%);
-  color: var(--tour-accent, #0032a0);
+  color: var(--tour-accent, #146c43);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -9818,7 +9820,7 @@ body.gis-fs-lock {
 }
 
 .tour-detail-card h2 i {
-  color: #0032a0;
+  color: #146c43;
 }
 
 .tour-detail-card p {
@@ -9903,7 +9905,7 @@ body.gis-fs-lock {
 
 .tour-detail-notfound i {
   font-size: 2.5rem;
-  color: #0032a0;
+  color: #146c43;
 }
 
 .tour-detail-notfound h1 {
@@ -9937,7 +9939,7 @@ body.gis-fs-lock {
 .fb-robot-checkbox {
   width: 18px;
   height: 18px;
-  accent-color: #0032a0;
+  accent-color: #146c43;
   flex-shrink: 0;
 }
 

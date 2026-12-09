@@ -1,14 +1,14 @@
 {
   "id": "/",
-  "name": "BetterRosales.org — Rosales, Pangasinan Civic Portal",
-  "short_name": "BetterRosales",
-  "description": "Access municipal services, emergency hotlines, ordinances, budget transparency, and barangay information for Rosales, Pangasinan.",
+  "name": "BetterVillasis.org — Villasis, Pangasinan Civic Portal",
+  "short_name": "BetterVillasis",
+  "description": "Access municipal services, emergency hotlines, ordinances, budget transparency, and barangay information for Villasis, Pangasinan.",
   "start_url": "/?source=pwa",
   "scope": "/",
   "display": "standalone",
   "orientation": "any",
   "background_color": "#ffffff",
-  "theme_color": "#0032a0",
+  "theme_color": "#146c43",
   "lang": "en-PH",
   "dir": "ltr",
   "categories": ["government", "utilities", "public-services"],
@@ -37,7 +37,7 @@
       "sizes": "1200x630",
       "type": "image/png",
       "form_factor": "wide",
-      "label": "BetterRosales.org Home Portal"
+      "label": "BetterVillasis.org Home Portal"
     }
   ],
   "shortcuts": [
