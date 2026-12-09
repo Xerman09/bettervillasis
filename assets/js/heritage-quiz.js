@@ -1,7 +1,7 @@
 /**
  * BetterVillasis.org — Villasis Heritage Quiz
  * Interactive 10-question civic & historical quiz grounded in verified Villasis,
- * Pangasinan municipal records, PSA 2020 census data, and local landmarks.
+ * Pangasinan municipal records, PSA 2024 POPCEN data, and local landmarks.
  */
 (function () {
   'use strict';
@@ -10,385 +10,294 @@
 
   const QUESTIONS = [
     {
-      category: 'Founding & History',
-      question: 'On what date was Villasis founded as an independent municipality by Royal Decree?',
+      category: 'Origins & Etymology',
+      question: 'Before it was renamed Villasis, what was the original name of the settlement (derived from "oyocan", meaning bees)?',
       options: [
-        'November 28, 1852',
-        'June 13, 1853',
-        'July 4, 1924',
-        'January 15, 1898'
+        'Pandoyocan',
+        'Cabugawan',
+        'Binalatongan',
+        'Lingayen Norte'
       ],
       correctIndex: 0,
-      explanation: 'Villasis was established as an independent municipality on November 28, 1852 by Royal Decree, named in honor of Don Antonio Villasis.',
-      source: 'Municipality of Villasis Historical Records'
+      explanation: 'Villasis began as a forested barrio of Malasiqui called Pandoyocan, named after "oyocan" — the abundant swarms of bees that produced honey and beeswax in its forests.',
+      source: 'Province of Pangasinan / LGU Villasis Historical Records'
     },
     {
-      category: 'Provincial History',
-      question: 'Before being formally annexed to the Province of Pangasinan in 1853, which province did Villasis originally belong to?',
+      category: 'Founding & History',
+      question: 'What founding date is officially commemorated by the Municipality of Villasis?',
       options: [
-        'Tarlac',
-        'Nueva Ecija',
-        'La Union',
-        'Zambales'
+        'March 4, 1748',
+        'November 28, 1852',
+        'June 12, 1898',
+        'July 4, 1946'
+      ],
+      correctIndex: 0,
+      explanation: 'LGU Villasis commemorates March 4, 1748 as its founding date, with early town status in October 1759 and formal renaming to Villasis by decree on March 2, 1807.',
+      source: 'LGU Villasis / Province of Pangasinan'
+    },
+    {
+      category: 'Agricultural Identity',
+      question: 'Because of its massive fresh vegetable production and trading hub, Villasis is popularly known as:',
+      options: [
+        'The Bangus Capital of the North',
+        'The Vegetable Bowl of Pangasinan',
+        'The Salt Capital of Luzon',
+        'The Bamboo Craft Center'
       ],
       correctIndex: 1,
-      explanation: 'Originally part of Nueva Ecija, Villasis was transferred and formally annexed to Pangasinan in 1853 due to river trade and geographic proximity.',
-      source: 'Provincial Annexation Records (1853)'
+      explanation: 'Villasis is widely celebrated as the Vegetable Bowl (or Vegetable Basket) of Pangasinan, supplying fresh eggplant (talong) and pinakbet vegetables across Luzon.',
+      source: 'Province of Pangasinan / LGU Villasis'
     },
     {
-      category: 'Literature & Heritage',
-      question: 'Which National Artist for Literature was born in Barrio Cabugawan, Villasis in 1924 and immortalized the town in "The Villasis Saga"?',
+      category: 'Festivals & Culture',
+      question: 'In what month and year was the signature Villasis Talong (Eggplant) Festival first launched?',
       options: [
-        'Nick Joaquin',
-        'F. Sionil José',
-        'Carlos P. Romulo',
-        'Virgilio S. Almario'
+        'January 2012',
+        'May 2005',
+        'June 2018',
+        'October 1999'
       ],
-      correctIndex: 1,
-      explanation: 'Francisco Sionil José (1924–2022), National Artist for Literature, drew on his childhood in Villasis for his five-novel epic "The Villasis Saga" (Po-on, Tree, My Brother My Executioner, The Pretenders, Mass).',
-      source: 'NCCA / National Artist Registry'
+      correctIndex: 0,
+      explanation: 'The Talong Festival was launched in January 2012 alongside the opening of the Villasis Vegetable Trading Post ("Bagsakan"), featuring street dancing, Pinakbet sa Kawa, and Talong Bumbong.',
+      source: 'LGU Villasis / Province of Pangasinan'
     },
     {
-      category: 'Landmarks & Culture',
-      question: 'Which historic 1939 bridge spans the Agno River in Villasis and is also famous for charcoal-grilled tupig stalls nearby?',
+      category: 'Patron Saint & Fiesta',
+      question: 'Who is the patron saint of Villasis, whose town fiesta is celebrated every January 17?',
       options: [
-        'San Juanico Bridge',
-        'Carmen Bridge',
-        'Agno Viaduct',
-        'Buntun Bridge'
-      ],
-      correctIndex: 1,
-      explanation: 'Built in 1939 across the Agno River, Carmen Bridge connects Villasis to Villasis and Northern Luzon, while Barangay Carmen is widely known for freshly grilled tupig.',
-      source: 'Villasis Cultural & Infrastructure Profile'
-    },
-    {
-      category: 'Demographics & Geography',
-      question: 'According to the 2020 PSA Census, how many barangays make up the 1st Class Municipality of Villasis?',
-      options: [
-        '25 barangays',
-        '32 barangays',
-        '37 barangays',
-        '44 barangays'
-      ],
-      correctIndex: 2,
-      explanation: 'Villasis comprises 37 barangays across 66.39 km², with a PSA 2020 Census population of 66,711 residents.',
-      source: 'Philippine Statistics Authority (PSA 2020 Census)'
-    },
-    {
-      category: 'Civic Landmarks',
-      question: 'What is the historic name of the 1924 Villasis Municipal Hall located in Barangay Zone I (Poblacion)?',
-      options: [
-        'Casa Real',
-        'The Presidencia',
-        'Palacio de Villasis',
-        'Ayuntamiento'
-      ],
-      correctIndex: 1,
-      explanation: 'Constructed in 1924, The Presidencia serves as the historic Municipal Hall of Villasis in Poblacion and was restored during the administration of Mayor Ricardo V. Revita (2004–2013).',
-      source: 'Municipality of Villasis Heritage Inventory'
-    },
-    {
-      category: 'Feasts & Traditions',
-      question: 'Who is the patron saint of Villasis whose annual town fiesta is celebrated every June 13?',
-      options: [
-        'St. Anthony of Padua',
-        'San Isidro Labrador',
-        'St. John the Baptist',
+        'Saint Anthony the Abbot',
+        'Saint Dominic de Guzman',
+        'Saint John the Evangelist',
         'Our Lady of Manaoag'
       ],
       correctIndex: 0,
-      explanation: 'Villasis celebrates its annual Patronal Fiesta every June 13 in honor of St. Anthony of Padua, the town’s titular patron.',
-      source: 'Villasis Parish & Cultural Calendar'
+      explanation: 'Saint Anthony Abbot Parish Church in Zone I (Poblacion) honors Saint Anthony the Abbot, with the town fiesta celebrated annually every January 17.',
+      source: 'LGU Villasis / ParishPH'
     },
     {
-      category: 'Modern Gateway',
-      question: 'Which milestone opened in Barangay Carmen in 2008 as the first SM supermall in the Province of Pangasinan?',
+      category: 'Demographics (PSA 2024)',
+      question: 'According to the 2024 PSA Census (POPCEN), what is the official population of Villasis, Pangasinan?',
       options: [
-        'SM City Urdaneta Central',
-        'SM City Villasis',
-        'SM Center Dagupan',
-        'SM City Tarlac'
+        '44,707',
+        '58,210',
+        '65,086',
+        '75,830'
+      ],
+      correctIndex: 2,
+      explanation: 'The Philippine Statistics Authority (PSA 2024 POPCEN) recorded 65,086 residents across 16,612 households in Villasis (up from 65,047 in the 2020 Census).',
+      source: 'Philippine Statistics Authority (PSA 2024 POPCEN)'
+    },
+    {
+      category: 'Political Subdivisions',
+      question: 'How many official barangays make up the Municipality of Villasis (PSGC 0105547000)?',
+      options: [
+        '15 barangays',
+        '21 barangays',
+        '28 barangays',
+        '37 barangays'
       ],
       correctIndex: 1,
-      explanation: 'SM City Villasis opened in Barangay Carmen in 2008 as Pangasinan’s first SM supermall, followed by the TPLEX Villasis/Carmen Interchange in 2013.',
-      source: 'Villasis Economic Development Timeline'
+      explanation: 'Villasis is composed of 21 official barangays: 6 Poblacion zones (Zones I–V and Piaz) and 15 rural barangays (Amamperez through Unzad).',
+      source: 'PSA PSGC 0105547000 / DILG / COMELEC'
     },
     {
-      category: 'Local Governance',
-      question: 'Who made history as the first female Municipal Mayor of Villasis (serving 2001–2004)?',
+      category: 'Geography & Postal Code',
+      question: 'What is the official Philippine Postal ZIP Code of Villasis, Pangasinan?',
       options: [
-        'Hon. Maria Julieta Yu',
-        'Hon. Susan Casareno',
-        'Hon. Liam Abrenica',
-        'Hon. Rosario Perez'
+        '2427',
+        '2428',
+        '2441',
+        '2400'
       ],
       correctIndex: 0,
-      explanation: 'Hon. Maria Julieta Yu served from 2001 to 2004 as the first female Municipal Mayor of Villasis, Pangasinan.',
-      source: 'Villasis Municipal Mayors Roster'
+      explanation: 'Villasis, Pangasinan uses Postal ZIP Code 2427 and belongs to the 5th Congressional District of Pangasinan.',
+      source: 'PHLPost / PSA'
     },
     {
-      category: 'Public Healthcare',
-      question: 'Which Level III regional hospital operates in Barangay Carmay East, Villasis?',
+      category: 'Local Economy & Trade',
+      question: 'What is the popular name of the major wholesale vegetable trading post located along MacArthur Highway in Villasis?',
       options: [
-        'Region 1 Medical Center',
-        'Villasis Civic Regional Medical and Trauma Center (Villasis RHU)',
-        'Pangasinan Provincial Hospital',
-        'Eastern Pangasinan District Hospital'
+        'The Bagsakan',
+        'The Presidencia',
+        'The Carmen Strip',
+        'The Pier Market'
       ],
-      correctIndex: 1,
-      explanation: 'The Villasis Civic Regional Medical and Trauma Center (Villasis RHU) in Barangay Carmay East provides Level III tertiary and trauma care for Eastern Pangasinan and nearby provinces.',
-      source: 'Department of Health / BetterVillasis Emergency Directory'
+      correctIndex: 0,
+      explanation: 'The Villasis Vegetable Trading Post—popularly known as the "Bagsakan"—is regulated under the Updated Villasis Market Code of 2022 (Mun. Ord. 168-050922).',
+      source: 'LGU Villasis / Mun. Ord. 168-050922'
+    },
+    {
+      category: 'Eco-Tourism & Landmarks',
+      question: 'Which Villasis barangay is home to Reotutar\'s Garden and Resort and the Minuyungan Butterfly Sanctuary?',
+      options: [
+        'Brgy. Lipay',
+        'Brgy. Unzad',
+        'Brgy. Tombod',
+        'Brgy. La Paz'
+      ],
+      correctIndex: 0,
+      explanation: 'Barangay Lipay hosts Reotutar\'s Garden and Resort and the 2,000 sq. m. Minuyungan Butterfly Sanctuary, home to around 20 butterfly species.',
+      source: 'I Love Pangasinan / Local Tourism Directory'
     }
   ];
 
-  function escapeHtml(str) {
-    return String(str)
-      .replace(/&/g, '&amp;')
-      .replace(/</g, '&lt;')
-      .replace(/>/g, '&gt;')
-      .replace(/"/g, '&quot;')
-      .replace(/'/g, '&#39;');
-  }
+  let currentIndex = 0;
+  let score = 0;
+  let answered = false;
 
   function getBestScore() {
     try {
-      const raw = localStorage.getItem(STORAGE_BEST_KEY);
-      if (!raw) return null;
-      const num = parseInt(raw, 10);
-      return Number.isFinite(num) ? num : null;
-    } catch (_) {
-      return null;
+      const val = parseInt(localStorage.getItem(STORAGE_BEST_KEY) || '0', 10);
+      return Number.isNaN(val) ? 0 : val;
+    } catch {
+      return 0;
     }
   }
 
-  function saveBestScore(score) {
+  function saveBestScore(val) {
     try {
-      const prev = getBestScore();
-      if (prev === null || score > prev) {
-        localStorage.setItem(STORAGE_BEST_KEY, String(score));
-        return true;
+      if (val > getBestScore()) {
+        localStorage.setItem(STORAGE_BEST_KEY, String(val));
       }
-    } catch (_) {
-      // Ignore storage failures in private browsing
+    } catch {
+      /* ignore */
     }
-    return false;
   }
 
-  function getRank(score, total) {
-    const ratio = total > 0 ? score / total : 0;
-    if (ratio >= 0.9) {
-      return {
-        badge: 'Rosalian Heritage Master',
-        icon: 'bi-award-fill',
-        tone: 'gold',
-        summary: 'Outstanding command of Villasis history, civic landmarks, and cultural heritage.'
-      };
-    }
-    if (ratio >= 0.6) {
-      return {
-        badge: 'Town Historian',
-        icon: 'bi-journal-bookmark-fill',
-        tone: 'blue',
-        summary: 'Solid knowledge of Villasis milestones, governance, and local traditions.'
-      };
-    }
-    return {
-      badge: 'Villasis Explorer',
-      icon: 'bi-compass-fill',
-      tone: 'slate',
-      summary: 'Great start! Explore the About Villasis guide to uncover more municipal history.'
-    };
+  function getRank(s, total) {
+    const pct = (s / total) * 100;
+    if (pct === 100) return { title: 'True Villasis Historian', badge: 'Perfect Score', icon: 'bi-trophy-fill' };
+    if (pct >= 80) return { title: 'Proud Villasian', badge: 'Heritage Expert', icon: 'bi-award-fill' };
+    if (pct >= 60) return { title: 'Town Explorer', badge: 'Civic Learner', icon: 'bi-compass-fill' };
+    return { title: 'Curious Visitor', badge: 'Keep Exploring', icon: 'bi-book-fill' };
   }
 
-  function initHeritageQuiz() {
-    const root = document.getElementById('villasis-heritage-quiz');
-    if (!root) return;
+  function escapeHtml(str) {
+    return String(str || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
 
-    const state = {
-      index: 0,
-      score: 0,
-      answered: false,
-      selectedOption: null,
-      history: []
-    };
+  function renderQuestion(root) {
+    const q = QUESTIONS[currentIndex];
+    const total = QUESTIONS.length;
+    const pct = Math.round(((currentIndex) / total) * 100);
+    answered = false;
 
-    function renderQuestion() {
-      const q = QUESTIONS[state.index];
-      const total = QUESTIONS.length;
-      const pct = Math.round(((state.index + (state.answered ? 1 : 0)) / total) * 100);
-      const best = getBestScore();
+    root.innerHTML = `
+      <div class="quiz-card">
+        <div class="quiz-top-meta">
+          <span class="quiz-category-pill"><i class="bi bi-bookmark-star-fill" aria-hidden="true"></i> ${escapeHtml(q.category)}</span>
+          <span class="quiz-progress-text">Question ${currentIndex + 1} of ${total}</span>
+        </div>
+        <div class="quiz-progress-track" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100">
+          <div class="quiz-progress-fill" style="width:${pct}%"></div>
+        </div>
+        <h2 class="quiz-question">${escapeHtml(q.question)}</h2>
+        <div class="quiz-options" role="radiogroup" aria-label="Answer choices">
+          ${q.options
+            .map(
+              (opt, idx) => `
+            <button type="button" class="quiz-option-btn" data-opt-idx="${idx}">
+              <span class="quiz-opt-letter">${String.fromCharCode(65 + idx)}</span>
+              <span class="quiz-opt-text">${escapeHtml(opt)}</span>
+            </button>`
+            )
+            .join('')}
+        </div>
+        <div class="quiz-feedback" id="quiz-feedback" hidden></div>
+        <div class="quiz-footer-bar">
+          <span class="quiz-score-live">Score: <strong>${score}</strong> / ${total}</span>
+          <button type="button" class="btn btn-primary" id="quiz-next-btn" hidden>
+            ${currentIndex + 1 < total ? 'Next Question <i class="bi bi-arrow-right" aria-hidden="true"></i>' : 'View Results <i class="bi bi-trophy" aria-hidden="true"></i>'}
+          </button>
+        </div>
+      </div>
+    `;
 
-      const optionsHtml = q.options.map((opt, idx) => {
-        const letter = String.fromCharCode(65 + idx);
-        let cls = 'quiz-option-btn';
-        let statusIcon = '';
-        if (state.answered) {
-          if (idx === q.correctIndex) {
-            cls += ' is-correct';
-            statusIcon = '<i class="bi bi-check-circle-fill quiz-opt-icon" aria-hidden="true"></i>';
-          } else if (idx === state.selectedOption) {
-            cls += ' is-wrong';
-            statusIcon = '<i class="bi bi-x-circle-fill quiz-opt-icon" aria-hidden="true"></i>';
-          } else {
-            cls += ' is-muted';
-          }
-        }
-        return (
-          `<button type="button" class="${cls}" data-idx="${idx}" ${state.answered ? 'disabled' : ''}>` +
-            `<span class="quiz-option-key">${letter}</span>` +
-            `<span class="quiz-option-text">${escapeHtml(opt)}</span>` +
-            statusIcon +
-          `</button>`
-        );
-      }).join('');
+    const optBtns = root.querySelectorAll('.quiz-option-btn');
+    const feedbackEl = root.querySelector('#quiz-feedback');
+    const nextBtn = root.querySelector('#quiz-next-btn');
 
-      let feedbackHtml = '';
-      if (state.answered) {
-        const isCorrect = state.selectedOption === q.correctIndex;
-        const isLast = state.index === total - 1;
-        feedbackHtml = (
-          `<div class="quiz-feedback ${isCorrect ? 'is-correct' : 'is-wrong'}" role="status" aria-live="polite">` +
-            `<div class="quiz-feedback-head">` +
-              `<i class="bi ${isCorrect ? 'bi-check-circle-fill' : 'bi-info-circle-fill'}" aria-hidden="true"></i>` +
-              `<strong>${isCorrect ? 'Correct!' : 'Not quite — here is the verified fact:'}</strong>` +
-            `</div>` +
-            `<p class="quiz-feedback-body">${escapeHtml(q.explanation)}</p>` +
-            `<div class="quiz-feedback-source"><i class="bi bi-shield-check" aria-hidden="true"></i> Source: ${escapeHtml(q.source)}</div>` +
-            `<div class="quiz-feedback-actions">` +
-              `<button type="button" class="quiz-next-btn" id="quiz-next-btn">` +
-                `<span>${isLast ? 'See Final Score' : 'Next Question'}</span>` +
-                `<i class="bi bi-arrow-right" aria-hidden="true"></i>` +
-              `</button>` +
-            `</div>` +
-          `</div>`
-        );
-      }
+    optBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        if (answered) return;
+        answered = true;
+        const chosen = parseInt(btn.dataset.optIdx, 10);
+        const isCorrect = chosen === q.correctIndex;
+        if (isCorrect) score++;
 
-      root.innerHTML = (
-        `<div class="quiz-card">` +
-          `<div class="quiz-meta-bar">` +
-            `<span class="quiz-category-pill"><i class="bi bi-bookmark-star" aria-hidden="true"></i> ${escapeHtml(q.category)}</span>` +
-            `<div class="quiz-stats-inline">` +
-              `<span class="quiz-counter">Question <strong>${state.index + 1}</strong> of ${total}</span>` +
-              `<span class="quiz-score-pill">Score: <strong>${state.score}</strong></span>` +
-              (best !== null ? `<span class="quiz-best-pill" title="Personal best"><i class="bi bi-trophy-fill" aria-hidden="true"></i> Best: ${best}/${total}</span>` : '') +
-            `</div>` +
-          `</div>` +
-          `<div class="quiz-progress-track" aria-hidden="true">` +
-            `<div class="quiz-progress-fill" style="width:${pct}%"></div>` +
-          `</div>` +
-          `<h2 class="quiz-question-title">${escapeHtml(q.question)}</h2>` +
-          `<div class="quiz-options-grid">${optionsHtml}</div>` +
-          feedbackHtml +
-        `</div>`
-      );
-
-      if (!state.answered) {
-        root.querySelectorAll('.quiz-option-btn').forEach((btn) => {
-          btn.addEventListener('click', () => {
-            const idx = parseInt(btn.getAttribute('data-idx'), 10);
-            state.selectedOption = idx;
-            state.answered = true;
-            const correct = idx === q.correctIndex;
-            if (correct) state.score += 1;
-            state.history.push({
-              question: q.question,
-              chosen: q.options[idx],
-              correctAnswer: q.options[q.correctIndex],
-              isCorrect: correct
-            });
-            renderQuestion();
-            const nextBtn = document.getElementById('quiz-next-btn');
-            if (nextBtn) nextBtn.focus();
-          });
+        optBtns.forEach((b, i) => {
+          b.disabled = true;
+          if (i === q.correctIndex) b.classList.add('is-correct');
+          else if (i === chosen && !isCorrect) b.classList.add('is-wrong');
         });
+
+        feedbackEl.hidden = false;
+        feedbackEl.className = `quiz-feedback ${isCorrect ? 'is-correct' : 'is-wrong'}`;
+        feedbackEl.innerHTML = `
+          <div class="quiz-fb-head">
+            <i class="bi ${isCorrect ? 'bi-check-circle-fill' : 'bi-x-circle-fill'}" aria-hidden="true"></i>
+            <strong>${isCorrect ? 'Correct!' : 'Not quite right.'}</strong>
+          </div>
+          <p>${escapeHtml(q.explanation)}</p>
+          <span class="quiz-fb-source"><i class="bi bi-patch-check-fill" aria-hidden="true"></i> Source: ${escapeHtml(q.source)}</span>
+        `;
+
+        const liveScore = root.querySelector('.quiz-score-live strong');
+        if (liveScore) liveScore.textContent = String(score);
+        nextBtn.hidden = false;
+        nextBtn.focus();
+      });
+    });
+
+    nextBtn.addEventListener('click', () => {
+      currentIndex++;
+      if (currentIndex < QUESTIONS.length) {
+        renderQuestion(root);
       } else {
-        const nextBtn = document.getElementById('quiz-next-btn');
-        if (nextBtn) {
-          nextBtn.addEventListener('click', () => {
-            if (state.index < total - 1) {
-              state.index += 1;
-              state.answered = false;
-              state.selectedOption = null;
-              renderQuestion();
-            } else {
-              renderSummary();
-            }
-          });
-        }
+        saveBestScore(score);
+        renderResults(root);
       }
-    }
-
-    function renderSummary() {
-      const total = QUESTIONS.length;
-      const isNewBest = saveBestScore(state.score);
-      const best = getBestScore();
-      const rank = getRank(state.score, total);
-      const pct = Math.round((state.score / total) * 100);
-
-      const reviewRows = state.history.map((item, idx) => (
-        `<li class="quiz-review-item ${item.isCorrect ? 'is-correct' : 'is-wrong'}">` +
-          `<div class="quiz-review-icon">` +
-            `<i class="bi ${item.isCorrect ? 'bi-check-circle-fill' : 'bi-x-circle-fill'}" aria-hidden="true"></i>` +
-          `</div>` +
-          `<div class="quiz-review-text">` +
-            `<div class="quiz-review-q">${idx + 1}. ${escapeHtml(item.question)}</div>` +
-            `<div class="quiz-review-a">` +
-              (item.isCorrect
-                ? `Answered: <strong>${escapeHtml(item.chosen)}</strong>`
-                : `Your answer: <span class="quiz-wrong-label">${escapeHtml(item.chosen)}</span> &middot; Correct: <strong>${escapeHtml(item.correctAnswer)}</strong>`) +
-            `</div>` +
-          `</div>` +
-        `</li>`
-      )).join('');
-
-      root.innerHTML = (
-        `<div class="quiz-card quiz-summary-card">` +
-          `<div class="quiz-rank-badge tone-${rank.tone}">` +
-            `<i class="bi ${rank.icon}" aria-hidden="true"></i>` +
-            `<span>${escapeHtml(rank.badge)}</span>` +
-          `</div>` +
-          `<h2 class="quiz-summary-title">You scored ${state.score} out of ${total} (${pct}%)</h2>` +
-          `<p class="quiz-summary-subtitle">${escapeHtml(rank.summary)}</p>` +
-          (isNewBest && state.score > 0
-            ? `<div class="quiz-new-best"><i class="bi bi-stars" aria-hidden="true"></i> New Personal Best Saved!</div>`
-            : (best !== null ? `<div class="quiz-best-note">Personal Best: <strong>${best}/${total}</strong></div>` : '')) +
-          `<div class="quiz-summary-actions">` +
-            `<button type="button" class="quiz-btn-cta" id="quiz-restart-btn">` +
-              `<i class="bi bi-arrow-clockwise" aria-hidden="true"></i>` +
-              `<span>Play Again</span>` +
-            `</button>` +
-            `<a href="../about/" class="quiz-secondary-link">` +
-              `<i class="bi bi-book-half" aria-hidden="true"></i>` +
-              `<span>Read About Villasis</span>` +
-            `</a>` +
-          `</div>` +
-          `<details class="quiz-review-details">` +
-            `<summary><i class="bi bi-list-check" aria-hidden="true"></i> Review Your Answers (${total})</summary>` +
-            `<ol class="quiz-review-list">${reviewRows}</ol>` +
-          `</details>` +
-        `</div>`
-      );
-
-      const restartBtn = document.getElementById('quiz-restart-btn');
-      if (restartBtn) {
-        restartBtn.addEventListener('click', () => {
-          state.index = 0;
-          state.score = 0;
-          state.answered = false;
-          state.selectedOption = null;
-          state.history = [];
-          renderQuestion();
-        });
-      }
-    }
-
-    renderQuestion();
+    });
   }
 
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', initHeritageQuiz);
-  } else {
-    initHeritageQuiz();
+  function renderResults(root) {
+    const total = QUESTIONS.length;
+    const rank = getRank(score, total);
+    const best = getBestScore();
+
+    root.innerHTML = `
+      <div class="quiz-card quiz-result-card">
+        <div class="quiz-result-icon"><i class="bi ${rank.icon}" aria-hidden="true"></i></div>
+        <span class="quiz-rank-badge">${escapeHtml(rank.badge)}</span>
+        <h2 class="quiz-result-title">${escapeHtml(rank.title)}</h2>
+        <p class="quiz-result-score">You scored <strong>${score} out of ${total}</strong> (${Math.round((score / total) * 100)}%)</p>
+        <p class="quiz-result-best">Personal Best: <strong>${best} / ${total}</strong></p>
+        <div class="quiz-result-actions">
+          <button type="button" class="btn btn-primary" id="quiz-retry-btn">
+            <i class="bi bi-arrow-clockwise" aria-hidden="true"></i> Play Again
+          </button>
+          <a href="../about/" class="btn btn-secondary">Read About Villasis</a>
+          <a href="../tourism/" class="btn btn-secondary">Explore Villasis Tourism</a>
+        </div>
+      </div>
+    `;
+
+    const retryBtn = root.querySelector('#quiz-retry-btn');
+    if (retryBtn) {
+      retryBtn.addEventListener('click', () => {
+        currentIndex = 0;
+        score = 0;
+        renderQuestion(root);
+      });
+    }
   }
+
+  document.addEventListener('DOMContentLoaded', () => {
+    const root = document.getElementById('heritage-quiz-app') || document.getElementById('quiz-container');
+    if (root) renderQuestion(root);
+  });
 })();

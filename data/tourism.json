@@ -1,532 +1,192 @@
 {
   "municipality": "Villasis, Pangasinan",
-  "tagline": "The Gateway of Eastern Pangasinan",
+  "tagline": "The Vegetable Bowl of Pangasinan",
   "categories": [
-    {
-      "id": "resorts",
-      "title": "Resorts & Eco-Parks",
-      "subtitle": "Discover family swimming resorts, garden villas, and countryside nature escapes around Villasis.",
-      "icon": "bi-water",
-      "color": "#06b6d4",
-      "bg": "#cffafe"
-    },
-    {
-      "id": "dining",
-      "title": "Cafes, Tupig & Dining",
-      "subtitle": "Savor Carmen’s famous charcoal-grilled tupig, tinapa, local carinderias, and cafes.",
-      "icon": "bi-cup-hot-fill",
-      "color": "#f59e0b",
-      "bg": "#fef3c7"
-    },
-    {
-      "id": "lodging",
-      "title": "Hotels & Lodging",
-      "subtitle": "Find convenient apartelles, garden villas, and transient inns near TPLEX and Poblacion.",
-      "icon": "bi-building",
-      "color": "#2563eb",
-      "bg": "#dbeafe"
-    },
     {
       "id": "heritage",
       "title": "Cultural & Heritage Sites",
-      "subtitle": "Visit The Presidencia (1924), St. Anthony of Padua Parish, Carmen Bridge, and Villasis Saga roots.",
+      "subtitle": "Visit Villasis Municipal Hall, Saint Anthony Abbot Parish Church (Fiesta Jan. 17), and the Town Plaza.",
       "icon": "bi-bank2",
-      "color": "#9333ea",
-      "bg": "#f3e8ff"
+      "color": "#146c43",
+      "bg": "#e9f5ee"
     },
     {
       "id": "shopping",
-      "title": "Commercial & Retail Hubs",
-      "subtitle": "Explore SM City Villasis, Carmen Public Market, and the TPLEX Eastern Pangasinan gateway.",
+      "title": "Markets & Agricultural Hubs",
+      "subtitle": "Explore the famous Villasis Bagsakan Vegetable Trading Post along MacArthur Highway.",
       "icon": "bi-shop",
-      "color": "#10b981",
+      "color": "#0e7490",
+      "bg": "#cffafe"
+    },
+    {
+      "id": "resorts",
+      "title": "Resorts & Eco-Tourism",
+      "subtitle": "Discover Reotutar's Garden and Resort and the Minuyungan Butterfly Sanctuary in Brgy. Lipay.",
+      "icon": "bi-water",
+      "color": "#059669",
       "bg": "#d1fae5"
     },
     {
       "id": "activities",
-      "title": "Activities & Recreation",
-      "subtitle": "Enjoy sports at Villasis Civic Stadium, cycling routes in Acop, and family entertainment.",
-      "icon": "bi-bicycle",
-      "color": "#ea580c",
-      "bg": "#ffedd5"
+      "title": "Festivals & Civic Landmarks",
+      "subtitle": "Experience the annual Talong Festival (every January) and scenic Agno River viewpoints.",
+      "icon": "bi-stars",
+      "color": "#d97706",
+      "bg": "#fef3c7"
     },
     {
       "id": "products",
-      "title": "Delicacies & Local Products",
-      "subtitle": "Discover Villasis's OTOP smoked tinapa, grilled tupig, patupat, palay rice, and Acop woodcraft.",
+      "title": "Delicacies & Local Produce",
+      "subtitle": "Taste Villasis's prized talong (eggplant), Pinakbet sa Kawa, Talong Bumbong, and fresh Bagsakan vegetables.",
       "icon": "bi-basket2-fill",
-      "color": "#be123c",
-      "bg": "#ffe4e6"
+      "color": "#b45309",
+      "bg": "#fef9e6"
     }
   ],
   "places": [
     {
-      "id": "cozy-place-resort",
-      "name": "Cozy Place Resort",
-      "category": "resorts",
-      "categoryLabel": "Resorts & Eco-Parks",
-      "barangay": "Brgy. Rizal",
-      "description": "Popular family swimming resort along the Provincial Road featuring multiple pools, water slides, and event pavilions.",
-      "details": "Located along the Provincial Road in Barangay Rizal, Cozy Place Resort is one of Villasis's go-to family leisure destinations for weekend swimming, reunions, and private celebrations. The property offers spacious outdoor pools suited for both children and adults alongside shaded cottages and multi-purpose pavilions.",
-      "highlights": [
-        "Multiple swimming pools with water slides for kids and adults",
-        "Open-air cottages and event pavilions for family gatherings",
-        "Accessible location along the Barangay Rizal Provincial Road"
-      ],
-      "gettingThere": "From Poblacion Villasis or MacArthur Highway in Carmen, take the Provincial Road heading toward Barangay Rizal.",
-      "source": "Province of Pangasinan / Local Tourism Listings",
-      "image": "../assets/images/landmarks/acop-lake.jpg",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cozy+Place+Resort+Villasis+Pangasinan"
-    },
-    {
-      "id": "amarillo-garden-resort",
-      "name": "Amarillo Garden Resort",
-      "category": "resorts",
-      "categoryLabel": "Resorts & Eco-Parks",
-      "barangay": "Brgy. Palakipak",
-      "description": "Garden-style resort near the TPLEX Carmen Interchange, ideal for weekend family outings and gatherings.",
-      "details": "Situated in Barangay Palakipak close to the TPLEX Carmen Interchange, Amarillo Garden Resort combines landscaped garden grounds with swimming and private venue facilities. Its proximity to the expressway makes it a convenient stopover for visiting families and travelers.",
-      "highlights": [
-        "Landscaped garden setting in Barangay Palakipak",
-        "Convenient access near the TPLEX Villasis/Carmen Exit",
-        "Outdoor leisure space suited for group outings and events"
-      ],
-      "gettingThere": "Exit via TPLEX Villasis/Carmen Interchange and follow local signage toward Barangay Palakipak.",
-      "source": "Villasis Local Tourism & Travel Directories",
-      "image": "",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Amarillo+Garden+Resort+Villasis+Pangasinan"
-    },
-    {
-      "id": "sirmata-eco-farm",
-      "name": "Sirmata Eco Farm & Nature Park",
-      "category": "resorts",
-      "categoryLabel": "Resorts & Eco-Parks",
-      "barangay": "Villasis",
-      "description": "Eco-tourism farm and green retreat offering a calm countryside environment away from the highway bustle.",
-      "details": "Sirmata Eco Farm and Nature Park highlights Villasis's agricultural roots with a peaceful rural setting designed for nature appreciation and slow-paced day visits away from the commercial Carmen corridor.",
-      "highlights": [
-        "Quiet countryside and eco-farm environment",
-        "Green open spaces showcasing rural Villasis landscapes",
-        "Relaxed daytime escape for families and small groups"
-      ],
-      "gettingThere": "Accessible via local barangay roads from Villasis town center; confirm exact pin via Google Maps before travel.",
-      "source": "Pangasinan Eco-Tourism Listings",
-      "image": "",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sirmata+Eco+Farm+Villasis+Pangasinan"
-    },
-    {
-      "id": "acop-dam-countryside",
-      "name": "Acop Dam & Countryside",
-      "category": "resorts",
-      "categoryLabel": "Resorts & Eco-Parks",
-      "barangay": "Brgy. Acop",
-      "description": "Scenic agricultural waterway and lush rural landscape popular with weekend sightseers and local cyclists.",
-      "details": "Barangay Acop is known both for its lush agricultural plains and its cottage industries such as woodcraft and charcoal making. Acop Dam serves as a scenic countryside landmark frequented by morning joggers, photographers, and Eastern Pangasinan cycling groups.",
-      "highlights": [
-        "Scenic irrigation waterway surrounded by rice fields",
-        "Popular early-morning destination for local cyclists and walkers",
-        "Gateway to Barangay Acop's traditional woodcraft and rural community"
-      ],
-      "gettingThere": "Travel east from Poblacion Villasis along the Barangay Acop road.",
-      "source": "Municipality of Villasis Barangay Profile / OSM",
-      "image": "../assets/images/landmarks/acop-lake.jpg",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Barangay+Acop+Villasis+Pangasinan"
-    },
-    {
-      "id": "carmen-tupig-strip",
-      "name": "Carmen Tupig & Tinapa Strip",
-      "category": "dining",
-      "categoryLabel": "Cafes, Tupig & Dining",
-      "barangay": "Brgy. Carmen West",
-      "description": "Iconic pasalubong strip near Carmen Bridge famous for freshly grilled glutinous rice tupig and smoked tinapa.",
-      "details": "Along MacArthur Highway approaching Carmen Bridge in Barangay Carmen West, roadside vendors prepare freshly roasted tupig — glutinous rice mixed with coconut milk and muscovado wrapped in banana leaves and cooked over charcoal. Nearby stalls also feature Carmen's renowned smoked fish (tinapa), a signature local delicacy celebrated in the barangay.",
-      "highlights": [
-        "Freshly charcoal-grilled tupig cooked to order along the highway",
-        "Locally smoked tinapa (smoked fish) and Pangasinan delicacies",
-        "Traditional pasalubong stop for North Luzon motorists and bus passengers"
-      ],
-      "gettingThere": "Located right along MacArthur Highway in Barangay Carmen West on the southern approach to Carmen Bridge.",
-      "source": "Province of Pangasinan Cultural & Culinary Profile",
-      "image": "../assets/images/landmarks/carmen-bridge-tupig.jpg",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Carmen+Bridge+Villasis+Pangasinan"
-    },
-    {
-      "id": "sm-villasis-dining",
-      "name": "SM City Villasis Dining & Cafes",
-      "category": "dining",
-      "categoryLabel": "Cafes, Tupig & Dining",
-      "barangay": "Brgy. Carmen East",
-      "description": "Air-conditioned food court, coffee shops, and casual family restaurants along MacArthur Highway.",
-      "details": "Serving as Eastern Pangasinan's main commercial center, SM City Villasis houses a full food court, specialty coffee shops, bakeries, and family-friendly casual dining restaurants — making it a comfortable dining hub for both locals and expressway travelers.",
-      "highlights": [
-        "Wide selection of Filipino and international casual dining chains",
-        "Coffee shops, bakeries, and air-conditioned Food Court seating",
-        "Direct access from MacArthur Highway and Carmen bus terminals"
-      ],
-      "gettingThere": "Situated along MacArthur Highway in Barangay Carmen East, a few minutes from the TPLEX Carmen Exit.",
-      "source": "SM City Villasis / OSM Directory",
-      "image": "../assets/images/landmarks/sm-villasis-bus-hub.jpg",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=SM+City+Villasis+Pangasinan"
-    },
-    {
-      "id": "poblacion-carinderias",
-      "name": "Poblacion Carinderias & Pinapaitan",
-      "category": "dining",
-      "categoryLabel": "Cafes, Tupig & Dining",
-      "barangay": "Poblacion (Zone I–V)",
-      "description": "Traditional local eateries around Poblacion serving authentic Ilocano-Pangasinan pinapaitan, sinigang, and lutong-bahay.",
-      "details": "Around the Poblacion zones and public market area, family-run carinderias serve hearty home-cooked Ilocano and Pangasinan fare. Signature staples include pinapaitan, pork sinigang, and fresh agricultural produce sourced from surrounding Villasis barangays.",
-      "highlights": [
-        "Authentic home-style Ilocano and Pangasinan dishes",
-        "Fresh morning meals and affordable lutong-bahay options",
-        "Walking distance from The Presidencia and Poblacion plaza"
-      ],
-      "gettingThere": "Head into Villasis Poblacion (Zones I–V) near the Public Market and Municipal Hall.",
-      "source": "Villasis Local Culinary Traditions",
-      "image": "",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Villasis+Public+Market+Pangasinan"
-    },
-    {
-      "id": "armandos-garden-villas",
-      "name": "Armando's Garden Resort & Villas",
-      "category": "lodging",
-      "categoryLabel": "Hotels & Lodging",
-      "barangay": "Villasis",
-      "description": "Quiet private resort-style villas and garden accommodations for families and visiting guests.",
-      "details": "Armando's Garden Resort and Villas offers tranquil villa accommodations tucked inside landscaped gardens, suited for guests seeking privacy and a restful stay within Villasis.",
-      "highlights": [
-        "Private villa-style accommodations in a garden setting",
-        "Peaceful atmosphere suited for families and overnight stays",
-        "Within easy reach of Carmen's commercial corridor"
-      ],
-      "gettingThere": "Accessible from MacArthur Highway in Villasis; check Google Maps for turn-by-turn directions.",
-      "source": "Traveloka / Trip.com Villasis Listings",
-      "image": "",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Armandos+Garden+Resort+Villasis+Pangasinan"
-    },
-    {
-      "id": "reddoorz-jj-kaye",
-      "name": "RedDoorz @ JJ and Kaye Apartment",
-      "category": "lodging",
-      "categoryLabel": "Hotels & Lodging",
-      "barangay": "Villasis",
-      "description": "Accessible budget-friendly apartment lodging for travelers passing through the Eastern Pangasinan corridor.",
-      "details": "RedDoorz @ JJ and Kaye Apartment provides practical, budget-conscious overnight rooms for motorists, visiting relatives, and regional travelers stopping over in Villasis.",
-      "highlights": [
-        "Budget-friendly apartment-style rooms",
-        "Convenient stopover along the Tarlac–Pangasinan transit corridor",
-        "Practical base for visiting Eastern Pangasinan towns"
-      ],
-      "gettingThere": "Located in Villasis along local transit routes near Carmen and Poblacion.",
-      "source": "Traveloka Villasis Accommodations",
-      "image": "",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=RedDoorz+JJ+and+Kaye+Villasis+Pangasinan"
-    },
-    {
-      "id": "carmen-transit-inns",
-      "name": "Carmen & Poblacion Transient Inns",
-      "category": "lodging",
-      "categoryLabel": "Hotels & Lodging",
-      "barangay": "Carmen / Poblacion",
-      "description": "Local apartelles and transient rooms situated close to MacArthur Highway and the TPLEX interchange.",
-      "details": "As the junction linking Pangasinan, Tarlac, and Nueva Ecija, Carmen and Poblacion host several independently operated transient houses and apartelles tailored for commuters, business travelers, and festival visitors.",
-      "highlights": [
-        "Short distance to provincial bus stops in Carmen East",
-        "Quick access to MacArthur Highway and TPLEX",
-        "Flexible short-stay and family room options"
-      ],
-      "gettingThere": "Centered around Barangays Carmen East, Carmen West, and Poblacion.",
-      "source": "Villasis Local Business Directory",
-      "image": "../assets/images/landmarks/tplex-villasis-interchange.jpg",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotels+near+Carmen+Villasis+Pangasinan"
-    },
-    {
-      "id": "the-presidencia",
-      "name": "The Presidencia (1924 Municipal Hall)",
+      "id": "villasis-municipal-hall",
+      "name": "Villasis Municipal Hall & Town Plaza",
       "category": "heritage",
       "categoryLabel": "Cultural & Heritage Sites",
-      "barangay": "Brgy. Zone I (Poblacion)",
-      "description": "Historic 1924 municipal civic building in Poblacion, preserved as the seat of LGU Villasis governance.",
-      "details": "Completed in 1924, The Presidencia is the historic Municipal Hall of Villasis in Barangay Zone I (Poblacion). Renovated and preserved during the administration of Mayor Ricardo V. Revita (2004–2013), the heritage civic landmark continues to house key municipal offices including the Office of the Mayor, Civil Registrar, and Treasury.",
+      "barangay": "Zone I (Poblacion)",
+      "description": "The civic heart of Villasis along MacArthur Highway in Zone I, Poblacion, surrounded by the Town Plaza and public service offices.",
+      "details": "Located directly along MacArthur Highway in Zone I (Poblacion), Villasis Municipal Hall serves as the seat of local governance for the 1st-class municipality of 21 barangays and 65,086 residents. Adjacent to the hall is the Villasis Town Plaza, which hosts civic gatherings, flag ceremonies, and annual Talong Festival celebrations.",
       "highlights": [
-        "Built in 1924 as Villasis's American-era municipal hall",
-        "Preserved civic architecture facing the town plaza",
-        "Active seat of LGU Villasis public services and governance"
+        "Seat of LGU Villasis executive, legislative, and citizen service offices",
+        "Directly adjacent to the Villasis Town Plaza along MacArthur Highway",
+        "Accessible daily for civic visits (office hours Mon–Fri, 8:00 AM – 5:00 PM)"
       ],
-      "gettingThere": "Located in Barangay Zone I (Poblacion), beside St. Anthony of Padua Parish and Villasis Civic Stadium.",
-      "source": "Municipality of Villasis Historical Records",
-      "image": "../assets/images/landmarks/welcome-marker.jpg",
+      "gettingThere": "Located right along MacArthur Highway in Zone I, Poblacion, Villasis, Pangasinan (ZIP 2427).",
+      "source": "LGU Villasis / Wikimedia Commons",
+      "image": "../assets/images/banners/villasis-municipal-hall.jpg",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Villasis+Municipal+Hall+Pangasinan"
     },
     {
-      "id": "st-anthony-parish",
-      "name": "St. Anthony of Padua Parish Church",
+      "id": "saint-anthony-abbot-parish",
+      "name": "Saint Anthony Abbot Parish Church",
       "category": "heritage",
       "categoryLabel": "Cultural & Heritage Sites",
-      "barangay": "Brgy. Zone I (Poblacion)",
-      "description": "Historic Poblacion church beside The Presidencia and heart of Villasis's annual June 13 Patronal Fiesta.",
-      "details": "St. Anthony of Padua Parish Church stands at the spiritual center of Poblacion beside The Presidencia. Every June 13, Rosalians gather here for the annual Patronal Fiesta honoring St. Anthony of Padua, the town's titular patron saint.",
+      "barangay": "Zone I (Poblacion)",
+      "description": "Historic Roman Catholic parish church honoring Saint Anthony the Abbot, patron saint of Villasis (Fiesta every January 17).",
+      "details": "Standing in the heart of Poblacion near the Town Plaza, Saint Anthony Abbot Parish Church is the spiritual center of Villasis. Every January 17, parishioners and visitors gather to celebrate the Feast of Saint Anthony the Abbot alongside the municipality's signature Talong Festival.",
       "highlights": [
-        "Centerpiece of the annual June 13 Patronal Fiesta",
-        "Adjacent to The Presidencia and Poblacion civic plaza",
-        "Quiet sanctuary with decades of local parish heritage"
+        "Spiritual center of Villasis under the patronage of Saint Anthony the Abbot",
+        "Annual Town Fiesta celebrated every January 17",
+        "Centrally situated beside the Villasis Town Plaza in Zone I, Poblacion"
       ],
-      "gettingThere": "Situated in Barangay Zone I (Poblacion), directly accessible via Poblacion main roads.",
-      "source": "Villasis Parish & Cultural Calendar",
-      "image": "../assets/images/landmarks/st-anthony-church.jpg",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Saint+Anthony+of+Padua+Parish+Church+Villasis+Pangasinan"
+      "gettingThere": "Walkable from Villasis Municipal Hall along MacArthur Highway in Zone I, Poblacion.",
+      "source": "LGU Villasis / ParishPH / Pangasinan Tourism",
+      "image": "../assets/images/landmarks/st-anthony-abbot-parish.svg",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Saint+Anthony+Abbot+Parish+Church+Villasis+Pangasinan"
     },
     {
-      "id": "carmen-bridge-1939",
-      "name": "Carmen Bridge (1939 Agno Crossing)",
-      "category": "heritage",
-      "categoryLabel": "Cultural & Heritage Sites",
-      "barangay": "Brgy. Carmen West",
-      "description": "Historic 1939 bridge spanning the Agno River along MacArthur Highway connecting Villasis to Villasis.",
-      "details": "Completed in 1939 across the mighty Agno River, Carmen Bridge established Villasis as Eastern Pangasinan's premier transport crossroads. Linking Barangay Carmen West to neighboring Villasis along MacArthur Highway, the crossing remains an iconic regional landmark.",
-      "highlights": [
-        "Historic 1939 river crossing over the Agno River",
-        "Vital MacArthur Highway link between Villasis and Villasis",
-        "Flanked by Carmen's famous charcoal-grilled tupig stalls"
-      ],
-      "gettingThere": "Follow MacArthur Highway north through Barangay Carmen West to the Agno River crossing.",
-      "source": "Villasis Historical & Infrastructure Records",
-      "image": "../assets/images/landmarks/carmen-bridge-tupig.jpg",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=15.88785,120.5944"
-    },
-    {
-      "id": "f-sionil-jose-heritage",
-      "name": "F. Sionil José / Villasis Saga Heritage",
-      "category": "heritage",
-      "categoryLabel": "Cultural & Heritage Sites",
-      "barangay": "Brgy. Cabugawan",
-      "description": "Birthplace of National Artist for Literature F. Sionil José (1924–2022), whose five-novel Villasis Saga immortalized the town.",
-      "details": "National Artist for Literature Francisco Sionil José was born in Barrio Cabugawan, Villasis on December 3, 1924. His acclaimed five-novel epic — The Villasis Saga (Po-on, Tree, My Brother My Executioner, The Pretenders, and Mass) — drew directly from the town's history, Ilocano migration, and rural life, placing Villasis permanently on the world literary map.",
-      "highlights": [
-        "Birthplace of Philippine National Artist F. Sionil José (1924–2022)",
-        "Setting of the internationally acclaimed five-novel Villasis Saga",
-        "Honors Ilocano-Pangasinan heritage in Barrio Cabugawan"
-      ],
-      "gettingThere": "Barangay Cabugawan lies east of Poblacion along local barangay roads.",
-      "source": "National Commission for Culture and the Arts (NCCA)",
-      "image": "",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cabugawan+Villasis+Pangasinan"
-    },
-    {
-      "id": "sm-city-villasis",
-      "name": "SM City Villasis & Carmen Bus Hub",
+      "id": "villasis-bagsakan-market",
+      "name": "Villasis Vegetable Trading Post (Bagsakan)",
       "category": "shopping",
-      "categoryLabel": "Commercial & Retail Hubs",
-      "barangay": "Brgy. Carmen East",
-      "description": "Pangasinan's first SM supermall (opened 2008) and major provincial bus transit hub serving Eastern Pangasinan.",
-      "details": "Opened in 2008 in Barangay Carmen East, SM City Villasis was the first SM Supermall in the Province of Pangasinan. Together with nearby provincial bus stops serving Manila, Baguio, and Ilocos routes, it anchors Villasis's status as a regional retail and transport hub.",
+      "categoryLabel": "Markets & Agricultural Hubs",
+      "barangay": "Poblacion / MacArthur Hwy",
+      "description": "Northern Luzon's bustling wholesale agricultural trading post opened in 2012, supplying fresh vegetables across Pangasinan and Metro Manila.",
+      "details": "Opened in 2012 along MacArthur Highway, the Villasis Vegetable Trading Post—popularly known as the 'Bagsakan'—cemented Villasis's reputation as the Vegetable Bowl of Pangasinan. Farmers bring truckloads of freshly harvested eggplants (talong), tomatoes, bitter gourds (ampalaya), okra, squash, and corn daily for wholesale and retail trading under the Updated Villasis Market Code of 2022 (Mun. Ord. 168-050922).",
       "highlights": [
-        "First SM Supermall in the Province of Pangasinan (2008)",
-        "Supermarket, department store, cinema, dining, and banking services",
-        "Major provincial bus stopover along MacArthur Highway"
+        "Major wholesale drop-off hub for fresh Pangasinan vegetables",
+        "Opened in 2012 alongside the launch of the Talong Festival",
+        "Regulated under Mun. Ord. 168-050922 (Updated Villasis Market Code of 2022)"
       ],
-      "gettingThere": "Located directly along MacArthur Highway in Barangay Carmen East near the TPLEX exit.",
-      "source": "Municipality of Villasis Economic Profile",
-      "image": "../assets/images/landmarks/sm-villasis-bus-hub.jpg",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=SM+City+Villasis+Pangasinan"
+      "gettingThere": "Directly accessible along MacArthur Highway in Villasis, Pangasinan.",
+      "source": "Province of Pangasinan / LGU Villasis",
+      "image": "../assets/images/landmarks/villasis-bagsakan-market.svg",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Villasis+Bagsakan+Market+Pangasinan"
     },
     {
-      "id": "tplex-carmen-gateway",
-      "name": "TPLEX Villasis / Carmen Interchange",
-      "category": "shopping",
-      "categoryLabel": "Commercial & Retail Hubs",
-      "barangay": "Brgy. Tomana / Carmen",
-      "description": "Strategic expressway gateway opened in 2013 linking Villasis directly to Metro Manila, Tarlac, La Union, and Baguio.",
-      "details": "Opened in 2013 as part of the Tarlac–Pangasinan–La Union Expressway (TPLEX), the Villasis/Carmen Interchange connects Eastern Pangasinan directly to Central Luzon and Metro Manila via NLEX and SCTEX, dramatically cutting travel times for commerce and tourism.",
-      "highlights": [
-        "Direct high-speed expressway link to Metro Manila, Tarlac, and La Union",
-        "Feeds directly into Carmen's commercial and dining corridor",
-        "Gateway for travelers heading to eastern Pangasinan and Cordillera foothills"
-      ],
-      "gettingThere": "Accessible via the TPLEX Carmen Exit connecting to MacArthur Highway.",
-      "source": "DPWH / TPLEX Regional Corridor Records",
-      "image": "../assets/images/landmarks/tplex-villasis-interchange.jpg",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=TPLEX+Carmen+Exit+Villasis+Pangasinan"
-    },
-    {
-      "id": "carmen-talipapa",
-      "name": "Carmen Talipapa & Public Market",
-      "category": "shopping",
-      "categoryLabel": "Commercial & Retail Hubs",
-      "barangay": "Brgy. Carmen",
-      "description": "Bustling market stop for fresh agricultural produce, Pangasinan rice, and local pasalubong.",
-      "details": "Serving daily commuters and local households alike, the Carmen market and talipapa cluster offers farm-fresh vegetables, local rice varieties, fresh fish, and regional Pangasinan delicacies right beside the highway.",
-      "highlights": [
-        "Fresh locally grown produce and Pangasinan rice",
-        "Early-morning market energy along the Carmen corridor",
-        "Convenient stop for household staples and local snacks"
-      ],
-      "gettingThere": "Located in Barangay Carmen along local access roads off MacArthur Highway.",
-      "source": "Villasis Local Commerce / OSM",
-      "image": "",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Carmen+Public+Market+Villasis+Pangasinan"
-    },
-    {
-      "id": "robert-Villasis Civic-stadium",
-      "name": "Villasis Civic Stadium",
+      "id": "talong-festival-grounds",
+      "name": "Talong Festival Grounds & Town Plaza",
       "category": "activities",
-      "categoryLabel": "Activities & Recreation",
-      "barangay": "Poblacion",
-      "description": "Premier municipal sports complex and civic arena hosting athletic meets, festivals, and community programs.",
-      "details": "Located in Poblacion near The Presidencia, the Villasis Civic Stadium serves as Villasis's primary sports and civic events venue — hosting regional athletic meets, town fiesta celebrations, graduations, and community fitness activities.",
+      "categoryLabel": "Festivals & Civic Landmarks",
+      "barangay": "Zone I (Poblacion)",
+      "description": "Venue of the annual January Talong (Eggplant) Festival launched in 2012, featuring street dancing, vegetable floats, and culinary showcases.",
+      "details": "Celebrated every January in conjunction with the January 17 Town Fiesta, the Talong Festival honors Villasis's hardworking vegetable farmers. Launched in January 2012, the festival draws visitors for colorful street-dancing competitions, eggplant-inspired pageants, trade fairs, and culinary contests such as Pinakbet sa Kawa and Talong Bumbong.",
       "highlights": [
-        "Track and field oval for morning walks and athletic training",
-        "Host venue for regional school meets and municipal festivals",
-        "Central location in Poblacion beside the Municipal Hall"
+        "Launched in January 2012 to celebrate Villasis's agricultural identity",
+        "Features street dancing, vegetable floats, and Pinakbet sa Kawa cook-offs",
+        "Held every January at the Villasis Town Plaza and Poblacion streets"
       ],
-      "gettingThere": "Right in Villasis Poblacion near The Presidencia.",
-      "source": "Municipality of Villasis Civic Profile",
-      "image": "",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Robert+Villasis Civic+Stadium+Villasis+Pangasinan"
+      "gettingThere": "Located at the Villasis Town Plaza along MacArthur Highway in Zone I, Poblacion.",
+      "source": "Province of Pangasinan / LGU Villasis",
+      "image": "../assets/images/landmarks/talong-festival-grounds.svg",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Villasis+Town+Plaza+Pangasinan"
     },
     {
-      "id": "sm-timezone-cinema",
-      "name": "Timezone & SM Cinema Villasis",
+      "id": "reotutar-garden-resort",
+      "name": "Reotutar's Garden and Resort",
+      "category": "resorts",
+      "categoryLabel": "Resorts & Eco-Tourism",
+      "barangay": "Brgy. Lipay",
+      "description": "Popular family garden resort in Barangay Lipay featuring swimming pools, water slides, function halls, and landscaped grounds.",
+      "details": "Situated in Barangay Lipay, Reotutar's Garden and Resort is one of Villasis's best-known local leisure destinations. It offers swimming pools, water slides, event pavilions, and wellness amenities surrounded by lush garden landscaping, making it a favorite venue for family outings and celebrations.",
+      "highlights": [
+        "Swimming pools, water slides, and event function halls",
+        "Lush landscaped garden grounds in Barangay Lipay",
+        "Home to the adjacent Minuyungan Butterfly Sanctuary"
+      ],
+      "gettingThere": "From MacArthur Highway in Villasis Poblacion, head northeast toward Barangay Lipay.",
+      "source": "I Love Pangasinan / Local Tourism Listings",
+      "image": "../assets/images/landmarks/agno-river-viewdeck.svg",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Reotutar+Garden+and+Resort+Villasis+Pangasinan"
+    },
+    {
+      "id": "minuyungan-butterfly-sanctuary",
+      "name": "Minuyungan Butterfly Sanctuary",
+      "category": "resorts",
+      "categoryLabel": "Resorts & Eco-Tourism",
+      "barangay": "Brgy. Lipay",
+      "description": "A 2,000-square-meter butterfly garden and aviary inside Reotutar's Garden and Resort housing around 20 butterfly species and ornamental plants.",
+      "details": "Nestled within the grounds of Reotutar's Garden and Resort in Barangay Lipay, the Minuyungan Butterfly Sanctuary spans roughly 2,000 square meters of ornamental flora, an aviary, and a butterfly enclosure home to around 20 species of butterflies—offering an educational eco-tourism stop for students and families.",
+      "highlights": [
+        "2,000-square-meter landscaped butterfly garden and aviary",
+        "Houses approximately 20 species of butterflies and ornamental plants",
+        "Educational nature stop for families and school visits in Brgy. Lipay"
+      ],
+      "gettingThere": "Located inside Reotutar's Garden and Resort in Barangay Lipay, Villasis, Pangasinan.",
+      "source": "I Love Pangasinan / Pangasinan Eco-Tourism",
+      "image": "../assets/images/landmarks/agno-river-viewdeck.svg",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Minuyungan+Butterfly+Sanctuary+Villasis+Pangasinan"
+    },
+    {
+      "id": "agno-river-viewdeck",
+      "name": "Agno River Bridge & Valley Corridor",
       "category": "activities",
-      "categoryLabel": "Activities & Recreation",
-      "barangay": "Brgy. Carmen East",
-      "description": "Indoor family recreation, arcade games, bowling, and movie theaters inside SM City Villasis.",
-      "details": "For indoor leisure on hot afternoons or rainy days, SM City Villasis offers SM Cinema theaters alongside Timezone's arcade games and family entertainment zone in Barangay Carmen East.",
+      "categoryLabel": "Festivals & Civic Landmarks",
+      "barangay": "Agno River / MacArthur Hwy",
+      "description": "Scenic river crossing and fertile alluvial plains along MacArthur Highway that sustain Villasis's year-round agricultural harvests.",
+      "details": "The Agno River shapes Villasis's geography and agricultural productivity, enriching the municipality's 75.83 km² alluvial plains. Travelers crossing along the MacArthur Highway corridor enjoy open views of the river basin and surrounding vegetable farms.",
       "highlights": [
-        "Modern movie theaters showing current local and international films",
-        "Timezone arcade games and family entertainment",
-        "Full mall amenities, parking, and nearby dining"
+        "Fertile alluvial river basin sustaining Villasis's vegetable and rice farms",
+        "Key north–south highway gateway linking eastern Pangasinan",
+        "Scenic open views of the Agno River valley"
       ],
-      "gettingThere": "Inside SM City Villasis along MacArthur Highway, Barangay Carmen East.",
-      "source": "SM City Villasis Directory",
-      "image": "../assets/images/landmarks/sm-villasis-bus-hub.jpg",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=SM+City+Villasis+Pangasinan"
+      "gettingThere": "Accessible directly along MacArthur Highway approaching the southern boundary of Villasis.",
+      "source": "Province of Pangasinan / NAMRIA",
+      "image": "../assets/images/landmarks/agno-river-viewdeck.svg",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Agno+River+Villasis+Pangasinan"
     },
     {
-      "id": "acop-cycling-loop",
-      "name": "Acop Countryside Cycling Route",
-      "category": "activities",
-      "categoryLabel": "Activities & Recreation",
-      "barangay": "Brgy. Acop",
-      "description": "Scenic rural road loop favored by Pangasinan cycling groups passing rice fields and Acop Dam.",
-      "details": "Early-morning cyclists across Eastern Pangasinan regularly ride through Barangay Acop's quiet farm-to-market roads, enjoying flat stretches flanked by green rice paddies, irrigation waterways, and views toward the foothills.",
-      "highlights": [
-        "Low-traffic rural roads ideal for road and gravel cycling",
-        "Scenic views of Pangasinan rice fields and Acop Dam",
-        "Great sunrise ride starting from Poblacion or Carmen"
-      ],
-      "gettingThere": "Begin from Poblacion Villasis heading east toward Barangay Acop.",
-      "source": "Eastern Pangasinan Cycling & Outdoor Routes",
-      "image": "../assets/images/landmarks/acop-lake.jpg",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Acop+Villasis+Pangasinan"
-    },
-    {
-      "id": "carmen-tinapa-otop",
-      "name": "Carmen Tinapa (Smoked Fish — OTOP)",
+      "id": "villasis-talong-pinakbet",
+      "name": "Villasis Talong, Pinakbet sa Kawa & Talong Bumbong",
       "category": "products",
-      "categoryLabel": "Delicacies & Local Products",
-      "barangay": "Brgy. Carmen West",
-      "description": "Villasis's official One Town, One Product (OTOP) with over 50 years of fish-smoking tradition and its own June Tinapa Festival.",
-      "details": "Smoked fish (tinapa) centered in Barangay Carmen West is Villasis's official One Town, One Product (OTOP) and a cornerstone livelihood for over 50 years. Celebrated every June during the annual Tinapa Festival, Carmen's export-quality smoked fish draws early-morning buyers and pasalubong travelers from across Luzon.",
+      "categoryLabel": "Delicacies & Local Produce",
+      "barangay": "Municipality-Wide / Bagsakan",
+      "description": "Signature eggplant (talong) harvests and culinary specialties showcased during the annual Talong Festival and sold fresh at the Bagsakan.",
+      "details": "As the Vegetable Bowl of Pangasinan, Villasis is famous for its abundant harvests of glossy purple eggplant (talong) and pinakbet vegetables (ampalaya, okra, tomatoes, string beans, squash). During the annual January Talong Festival, local cooks showcase creative dishes including giant Pinakbet sa Kawa and Talong Bumbong.",
       "highlights": [
-        "Official One Town, One Product (OTOP) of Villasis, Pangasinan",
-        "Over 50 years of traditional fish-smoking heritage in Brgy. Carmen West",
-        "Celebrated annually every June during the Villasis Tinapa Festival"
+        "Fresh farm-gate talong and pinakbet vegetables available daily at the Bagsakan",
+        "Signature festival dishes include Pinakbet sa Kawa and Talong Bumbong",
+        "Primary agricultural livelihood across Villasis's 15 rural barangays"
       ],
-      "gettingThere": "Located in Barangay Carmen West near Carmen Bridge and MacArthur Highway.",
-      "source": "Province of Pangasinan / Manila Bulletin",
-      "image": "../assets/images/landmarks/carmen-bridge-tupig.jpg",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Carmen+West+Villasis+Pangasinan"
-    },
-    {
-      "id": "villasis-tupig-delicacy",
-      "name": "Charcoal-Grilled Tupig",
-      "category": "products",
-      "categoryLabel": "Delicacies & Local Products",
-      "barangay": "Brgy. Carmen West",
-      "description": "Signature Pangasinan delicacy of ground glutinous rice, coconut strips, and sugar wrapped in banana leaves and grilled over hot charcoal.",
-      "details": "Along MacArthur Highway approaching Carmen Bridge, roadside stalls grill fresh tupig throughout the day. Made from ground glutinous rice, coconut milk, coconut strips, and muscovado sugar wrapped in wilted banana leaves, it is Villasis's most sought-after warm pasalubong snack.",
-      "highlights": [
-        "Prepared fresh over charcoal along the Carmen Bridge corridor",
-        "Traditional blend of glutinous rice, coconut strips, and muscovado",
-        "Wrapped in banana leaves for smoky aroma and easy travel"
-      ],
-      "gettingThere": "Sold along MacArthur Highway in Barangay Carmen West on the approach to Carmen Bridge.",
-      "source": "Province of Pangasinan Cultural Profile",
-      "image": "../assets/images/landmarks/carmen-bridge-tupig.jpg",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Carmen+Bridge+Villasis+Pangasinan"
-    },
-    {
-      "id": "villasis-patupat",
-      "name": "Patupat (Woven-Leaf Rice Delicacy)",
-      "category": "products",
-      "categoryLabel": "Delicacies & Local Products",
-      "barangay": "Villasis Markets",
-      "description": "Traditional Pangasinan sticky rice delicacy wrapped in woven coconut leaves and sold in local markets.",
-      "details": "Patupat is a classic Pangasinan kakanin prepared by packing glutinous rice into small hand-woven coconut-leaf pouches and simmering them in sweet syrup. Sold fresh in local Villasis public markets and nearby kakanin stalls, it pairs naturally with morning coffee.",
-      "highlights": [
-        "Hand-woven coconut-leaf pouches filled with sweet glutinous rice",
-        "Traditional Pangasinan kakanin staple in local public markets",
-        "Popular morning treat and hometown pasalubong"
-      ],
-      "gettingThere": "Available at Villasis Public Market in Poblacion and Carmen market stalls.",
-      "source": "Villasis Local Culinary & Market Records",
-      "image": "",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Villasis+Public+Market+Pangasinan"
-    },
-    {
-      "id": "villasis-palay-rice",
-      "name": "Villasis Palay & Local Rice Produce",
-      "category": "products",
-      "categoryLabel": "Delicacies & Local Products",
-      "barangay": "Acop / Cabugawan / Guiling",
-      "description": "Core agricultural rice harvest across Villasis's fertile plains supporting Eastern Pangasinan's grain trade.",
-      "details": "As an agricultural junction in Pangasinan's breadbasket, Villasis produces substantial harvests of palay (rice) across rural barangays such as Acop, Cabugawan, Guiling, and Tumana. Local rice mills and market traders supply households and regional buyers across Pangasinan and Tarlac.",
-      "highlights": [
-        "Primary agricultural driver across Villasis's 37 barangays",
-        "Freshly milled Pangasinan rice sold in Poblacion and Carmen markets",
-        "Supported by local irrigation networks and farming cooperatives"
-      ],
-      "gettingThere": "Purchased in bulk or retail at Carmen Talipapa and Villasis Public Market.",
-      "source": "Municipality of Villasis Agricultural Profile",
-      "image": "../assets/images/landmarks/acop-lake.jpg",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Villasis+Public+Market+Pangasinan"
-    },
-    {
-      "id": "acop-chopping-boards",
-      "name": "Acop Hardwood Chopping Boards & Woodcraft",
-      "category": "products",
-      "categoryLabel": "Delicacies & Local Products",
-      "barangay": "Brgy. Acop",
-      "description": "Long-standing Barangay Acop cottage industry crafting durable wooden chopping boards and kitchen woodcraft.",
-      "details": "Barangay Acop is locally recognized for its traditional woodworking cottage industry, where skilled artisans craft sturdy hardwood chopping boards and utilitarian woodcraft sold to households and market vendors across Eastern Pangasinan.",
-      "highlights": [
-        "Handcrafted wooden chopping boards and kitchen woodcraft",
-        "Vital rural livelihood in Barangay Acop",
-        "Durable local craftsmanship built from seasoned wood"
-      ],
-      "gettingThere": "Travel east from Poblacion Villasis along the Barangay Acop road.",
-      "source": "Municipality of Villasis Barangay Profile",
-      "image": "",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Acop+Villasis+Pangasinan"
-    },
-    {
-      "id": "acop-charcoal-craft",
-      "name": "Acop Traditional Charcoal Production",
-      "category": "products",
-      "categoryLabel": "Delicacies & Local Products",
-      "barangay": "Brgy. Acop",
-      "description": "Rural Barangay Acop livelihood producing cooking charcoal that fuels local households, tupig grills, and tinapa smokers.",
-      "details": "Alongside its woodcraft and chopping board industry, Barangay Acop sustains traditional charcoal production — supplying clean-burning cooking fuel used across Villasis households as well as Carmen's roadside tupig grills and fish-smoking kilns.",
-      "highlights": [
-        "Secondary cottage industry in Barangay Acop",
-        "Supports local food vendors including tupig and tinapa producers",
-        "Distributed through local Villasis markets and barangay traders"
-      ],
-      "gettingThere": "Situated in Barangay Acop east of Poblacion Villasis.",
-      "source": "Municipality of Villasis Economic & Barangay Profile",
-      "image": "",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Acop+Villasis+Pangasinan"
+      "gettingThere": "Available daily at the Villasis Bagsakan Market and Public Market along MacArthur Highway.",
+      "source": "Province of Pangasinan / LGU Villasis",
+      "image": "../assets/images/landmarks/villasis-bagsakan-market.svg",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Villasis+Bagsakan+Market+Pangasinan"
     }
   ]
 }

@@ -48,8 +48,8 @@
 
     const cellNodes = new Map();
     const activeBrgy =
-      barangays.find((b) => /carmen west/i.test(b.name)) ||
-      barangays.find((b) => /carmen east/i.test(b.name)) ||
+      barangays.find((b) => /Poblacion west/i.test(b.name)) ||
+      barangays.find((b) => /Poblacion east/i.test(b.name)) ||
       barangays[0];
 
     function selectDestination(brgy, idx) {

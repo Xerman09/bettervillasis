@@ -1,23 +1,54 @@
 {
   "_schema_version": "1.0",
-  "_status": "active",
-  "_source": "Bureau of Local Government Finance (DOF-BLGF) / Commission on Audit (COA)",
-  "_note": "Aggregated from official BLGF Statement of Receipts and Expenditures and local revenue reports",
+  "_status": "verified",
+  "_source": "Bureau of Local Government Finance (DOF-BLGF) / Pangasinan Sangguniang Panlalawigan / COA",
+  "_note": "Verified Villasis, Pangasinan municipal budgets and 2024 BLGF Statement of Receipts and Expenditures",
   "municipality": "Villasis",
   "province": "Pangasinan",
   "income_class": "1st Class",
-  "regional_performance": "Ranked 5th in Locally Sourced Revenues (LSR) among all municipalities in Region I (Ilocos Region)",
   "financial_summary": {
     "fiscal_year": 2024,
-    "total_revenue": 347500000,
-    "total_expenditure": 314200000,
-    "net_operating_surplus": 33300000,
-    "currency": "PHP"
+    "total_revenue": 407900000,
+    "total_expenditure": 261100000,
+    "total_assets": 1249000000,
+    "total_liabilities": 106100000,
+    "currency": "PHP",
+    "source": "DOF-BLGF 2024 Outturn"
   },
+  "approved_budgets": [
+    {
+      "year": 2026,
+      "type": "Annual Budget",
+      "amount": 383241179.00,
+      "resolution": "Pangasinan SP Res. 40-2026",
+      "date": "2026-01-19"
+    },
+    {
+      "year": 2025,
+      "type": "Supplemental Budget No. 2",
+      "amount": 4235000.00,
+      "resolution": "Pangasinan SP Res. 796-2025",
+      "date": "2025-09-29"
+    },
+    {
+      "year": 2025,
+      "type": "Annual Budget",
+      "amount": 336811892.00,
+      "resolution": "Pangasinan SP Res. 1075-2024",
+      "date": "2024-12-02"
+    },
+    {
+      "year": 2024,
+      "type": "Annual Budget",
+      "amount": 286401328.00,
+      "resolution": "Pangasinan SP Res. 974-2023",
+      "date": "2023-11-06"
+    }
+  ],
   "revenue_legislation": [
     {
-      "ordinance_no": "Ordinance No. 05-2024",
-      "title": "An Ordinance Enacting the Updated Municipal Revenue Code of Villasis",
+      "ordinance_no": "Mun. Ord. 168-050922",
+      "title": "Updated Villasis Market Code of 2022 (SP Res. 903-2022)",
       "status": "Enacted"
     }
   ],
@@ -33,6 +64,10 @@
     {
       "name": "Department of Budget and Management (DBM) Open Data",
       "url": "https://www.dbm.gov.ph"
+    },
+    {
+      "name": "Province of Pangasinan SP Resolutions",
+      "url": "https://pangasinan.gov.ph"
     }
   ]
 }

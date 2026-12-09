@@ -3,13 +3,13 @@
  * Supports:
  *   1. Dedicated Windy Radar panel on services/emergency-guide.html (#windy-radar-iframe)
  *   2. Street Map / Live Typhoon Radar switcher inside index.html (.map-card)
- * Centered on Villasis, Pangasinan (15.8942°N, 120.6334°E).
+ * Centered on Villasis, Pangasinan (15.9015°N, 120.5883°E).
  */
 (function () {
   'use strict';
 
-  const LAT = 15.8942;
-  const LON = 120.6334;
+  const LAT = 15.9015;
+  const LON = 120.5883;
 
   function buildWindyUrl(overlay, zoom) {
     const ov = encodeURIComponent(overlay || 'wind');
@@ -70,8 +70,8 @@
       }
       if (attrText) {
         attrText.textContent = isWindy
-          ? 'Live Wind & Typhoon Radar (Windy / ECMWF) · Villasis 15.8942°N, 120.6334°E'
-          : 'Villasis Municipal Hall, Pangasinan 2441';
+          ? 'Live Wind & Typhoon Radar (Windy / ECMWF) · Villasis 15.9015°N, 120.5883°E'
+          : 'Villasis Municipal Hall, Pangasinan 2427';
       }
       modeBtns.forEach((b) => {
         const on = b.getAttribute('data-wx-mode') === mode;

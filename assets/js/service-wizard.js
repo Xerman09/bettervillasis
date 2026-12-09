@@ -116,7 +116,7 @@
       '<span class="wiz-eyebrow"><i class="bi bi-signpost-split-fill" aria-hidden="true"></i> Quick Service Finder</span>' +
       '<h2>What do you need in Villasis today?</h2>' +
       '</div>' +
-      '<span class="wiz-sub">Select a goal to jump straight to the right Presidencia office, checklist, or tool.</span>' +
+      '<span class="wiz-sub">Select a goal to jump straight to the right Villasis Municipal Hall office, checklist, or tool.</span>' +
       '</div>' +
       '<div class="wiz-pills" role="tablist" aria-label="Citizen service goals">' +
       GOALS.map(

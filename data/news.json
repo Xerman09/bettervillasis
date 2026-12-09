@@ -1,31 +1,31 @@
 {
   "news": [
     {
-      "id": "business-permit-renewal-2026",
-      "title": "Business Permit Renewal & Tax Assessment",
-      "date": "2026-01-15",
-      "category": "Announcement",
+      "id": "cy-2026-annual-budget",
+      "title": "CY 2026 Annual Budget Approved (₱383,241,179.00)",
+      "date": "2026-01-19",
+      "category": "Transparency",
       "badge": "info",
-      "summary": "LGU Villasis Treasury & BPLO announcement for business permit applications and renewals at Villasis Municipal Hall.",
-      "url": null
+      "summary": "Pangasinan Sangguniang Panlalawigan Resolution No. 40-2026 declared the CY 2026 Annual Budget of the Municipality of Villasis operative in its entirety.",
+      "url": "https://pangasinan.gov.ph/"
     },
     {
-      "id": "villasis-trading-post-operations",
-      "title": "Villasis Trading Post (RTP) Operations in Tomana West",
-      "date": "2025-12-10",
-      "category": "Project",
+      "id": "talong-festival-fiesta",
+      "title": "Annual Talong Festival & St. Anthony Abbot Town Fiesta",
+      "date": "2026-01-17",
+      "category": "Culture",
       "badge": "success",
-      "summary": "Full trading and wholesale market activities underway at the newly structured Villasis Trading Post under Ordinance No. 01-2025.",
-      "url": null
+      "summary": "Villasis celebrates its patronal fiesta every January 17 alongside the Talong Festival, showcasing Pinakbet sa Kawa, Talong Bumbong, and agricultural harvests.",
+      "url": "https://villasis.gov.ph/"
     },
     {
-      "id": "cferm-trauma-center-services",
-      "title": "Expanded Trauma & Medical Services at Villasis RHU",
-      "date": "2025-11-20",
-      "category": "Advisory",
+      "id": "villasis-bagsakan-market",
+      "title": "Villasis Bagsakan Market & Public Market Operations",
+      "date": "2026-01-05",
+      "category": "Agriculture",
       "badge": "info",
-      "summary": "Villasis Civic Regional Medical and Trauma Center expands specialized clinical consultations in Carmay East, Villasis.",
-      "url": null
+      "summary": "Wholesale vegetable trading continues along MacArthur Highway under the Updated Villasis Market Code of 2022 (Mun. Ord. 168-050922).",
+      "url": "https://villasis.gov.ph/"
     }
   ]
 }

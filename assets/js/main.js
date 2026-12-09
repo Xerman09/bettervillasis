@@ -665,7 +665,7 @@ document.addEventListener('DOMContentLoaded', () => {
         ].join(' ').toLowerCase();
 
         if (/barangay|captain|punong/.test(contextText)) {
-            return '37 Barangays & Barangay Captains';
+            return '21 barangays & Barangay Captains';
         }
         if (/hotline|emergency|mdrrmo|bfp|pnp|rhu|panelco|water/.test(contextText)) {
             return 'Emergency Hotlines';
