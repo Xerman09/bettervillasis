@@ -35,7 +35,7 @@
   "author": "Ramon Logan Jr.",
   "license": "MIT",
   "devDependencies": {
-    "@babel/cli": "^7.23.9",
+    "@babel/cli": "^8.1.5",
     "@babel/core": "^7.29.6",
     "@babel/preset-env": "^7.23.9",
     "@lhci/cli": "^0.15.1",
