@@ -1,6 +1,6 @@
 /**
- * Weather & Map Section for Better Rosales Homepage
- * Displays real-time weather data and interactive map of Rosales, Pangasinan
+ * Weather & Map Section for BetterVillasis Homepage
+ * Displays real-time weather data and interactive map of Villasis, Pangasinan
  * With robust fallback system to ensure content always renders
  */
 
@@ -60,10 +60,10 @@
   // Weather Service - Handles fetching, caching, and providing weather data
   // ============================================================================
   const WeatherService = {
-    CACHE_KEY: 'rosales_weather_cache',
+    CACHE_KEY: 'villasis_weather_cache',
     CACHE_TTL: 30 * 60 * 1000,
     API_URL: 'https://api.open-meteo.com/v1/forecast',
-    COORDINATES: { lat: 15.8942, lon: 120.6334 },
+    COORDINATES: { lat: 15.9015, lon: 120.5883 },
 
     mapWeatherCode(code) {
       const mappings = {
@@ -253,11 +253,11 @@
           : '<span class="wx-status-pill wx-status-pill--live" title="Live data from Open-Meteo API"><i class="wx-live-dot"></i>Live</span>';
 
         container.innerHTML = `
-                <div class="weather-widget weather-widget--premium" role="region" aria-label="Current weather in Rosales">
+                <div class="weather-widget weather-widget--premium" role="region" aria-label="Current weather in Villasis">
                     <div class="wx-top-bar">
                         <span class="wx-location-pill">
                             <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
-                            Rosales, Pangasinan
+                            Villasis, Pangasinan
                         </span>
                         ${dataSourceBadge}
                     </div>
@@ -349,7 +349,7 @@
   // Map Component - Initializes and manages the Leaflet map
   // ============================================================================
   const MapComponent = {
-    ROSALES_CENTER: [15.8942, 120.6334],
+    VILLASIS_CENTER: [15.9015, 120.5883],
     DEFAULT_ZOOM: 14,
     map: null,
 
@@ -387,7 +387,7 @@
     renderLoading(container) {
       container.innerHTML = `
             <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;min-height:300px;background:#f5f5f5;">
-                <i class="bi bi-map" style="font-size:2.5rem;color:#0032a0;opacity:0.4;"></i>
+                <i class="bi bi-map" style="font-size:2.5rem;color:#146c43;opacity:0.4;"></i>
                 <p style="color:#888;margin-top:0.5rem;font-size:0.875rem;">Loading map...</p>
             </div>
         `;
@@ -403,9 +403,9 @@
                 scrolling="no" 
                 marginheight="0" 
                 marginwidth="0" 
-                src="https://www.openstreetmap.org/export/embed.html?bbox=120.6134%2C15.8792%2C120.6534%2C15.9092&layer=mapnik&marker=15.8942%2C120.6334"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=120.5683%2C15.8815%2C120.6083%2C15.9215&layer=mapnik&marker=15.9015%2C120.5883"
                 style="border:0;display:block;"
-                title="Map of Rosales, Pangasinan"
+                title="Map of Villasis, Pangasinan"
                 loading="lazy">
             </iframe>
         `;
@@ -434,7 +434,7 @@
 
         // Create the map with keyboard navigation support
         this.map = L.map(container, {
-          center: this.ROSALES_CENTER,
+          center: this.VILLASIS_CENTER,
           zoom: this.DEFAULT_ZOOM,
           scrollWheelZoom: false,
           zoomControl: true,
@@ -476,8 +476,8 @@
         tileLayer.addTo(this.map);
 
         // Add marker
-        const marker = L.marker(this.ROSALES_CENTER).addTo(this.map);
-        marker.bindPopup('<strong>Rosales Municipal Hall</strong><br>Pangasinan 2441');
+        const marker = L.marker(this.VILLASIS_CENTER).addTo(this.map);
+        marker.bindPopup('<strong>Villasis Municipal Hall</strong><br>Zone I, Poblacion, Pangasinan 2427');
 
         container.setAttribute('data-map-loaded', 'leaflet');
 
