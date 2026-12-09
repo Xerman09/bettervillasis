@@ -18,7 +18,7 @@ const files = [
   'sitemap.xml',
   'sw.js',
   'version.json',
-  'b7e4c9a2d1f84e6390c5a1b2d3e4f5a6.txt',
+  '9f3a8c21e5b74d60a1c4f8e2b7d9304a.txt',
 ];
 
 const dirs = [

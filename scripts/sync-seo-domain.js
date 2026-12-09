@@ -1,11 +1,11 @@
 #!/usr/bin/env node
 /**
- * Synchronizes the canonical production origin, LGU Rosales keyword-targeted
+ * Synchronizes the canonical production origin, LGU Villasis keyword-targeted
  * titles/descriptions, Open Graph/Twitter URLs, Schema.org JSON-LD, robots.txt,
  * and sitemap.xml across all HTML pages.
  *
  * Usage:
- *   node scripts/sync-seo-domain.js [https://betterrosales.org]
+ *   node scripts/sync-seo-domain.js [https://bettervillasis.org]
  */
 
 const fs = require('fs');
@@ -13,7 +13,7 @@ const path = require('path');
 const { execSync } = require('child_process');
 
 const ROOT = path.resolve(__dirname, '..');
-const TARGET_ORIGIN = (process.argv[2] || 'https://betterrosales.org').replace(/\/+$/, '');
+const TARGET_ORIGIN = (process.argv[2] || 'https://bettervillasis.org').replace(/\/+$/, '');
 const OG_IMAGE = `${TARGET_ORIGIN}/assets/images/banners/opengraph.png`;
 
 const NON_INDEXABLE = new Set([
@@ -26,64 +26,64 @@ const NON_INDEXABLE = new Set([
 
 const HIGH_INTENT_META = {
   'index.html': {
-    title: 'LGU Rosales, Pangasinan — Services & Portal | BetterRosales',
+    title: 'LGU Villasis, Pangasinan — Services & Portal | BetterVillasis',
     description:
-      'LGU Rosales, Pangasinan civic portal—access 50+ municipal services, 37 barangays, ordinances, FY 2026 budget transparency, and 24/7 emergency hotlines.',
+      'LGU Villasis, Pangasinan civic portal—access 50+ municipal services, 21 barangays, ordinances, FY 2026 budget transparency, and 24/7 emergency hotlines.',
   },
   'services/index.html': {
-    title: 'LGU Rosales Services Directory | BetterRosales',
+    title: 'LGU Villasis Services Directory | BetterVillasis',
     description:
-      'Search 50+ LGU Rosales municipal services in Pangasinan—birth, marriage, and death certificates, business permits, real property tax, and MSWDO programs.',
+      'Search 50+ LGU Villasis municipal services in Pangasinan—birth, marriage, and death certificates, business permits, real property tax, and MSWDO programs.',
   },
   'government/index.html': {
-    title: 'LGU Rosales Officials & 37 Barangays | BetterRosales',
+    title: 'LGU Villasis Officials & 21 Barangays | BetterVillasis',
     description:
-      'LGU Rosales, Pangasinan government directory: Mayor William S. Cezar, Vice Mayor John Isaac Kho, Sangguniang Bayan, department heads, and 37 barangays.',
+      'LGU Villasis, Pangasinan government directory: Mayor Libradita G. Abrenica, Vice Mayor Cheryll Z. Tan, Sangguniang Bayan, department heads, and 21 barangays.',
   },
   'government/officials.html': {
-    title: 'Elected Officials — LGU Rosales | BetterRosales',
+    title: 'Elected Officials — LGU Villasis | BetterVillasis',
     description:
-      'Meet the elected officials of LGU Rosales, Pangasinan, led by Mayor William S. Cezar, Vice Mayor John Isaac Kho, and the Sangguniang Bayan council.',
+      'Meet the elected officials of LGU Villasis, Pangasinan, led by Mayor Libradita G. Abrenica, Vice Mayor Cheryll Z. Tan, and the Sangguniang Bayan council.',
   },
   'budget/index.html': {
-    title: 'LGU Rosales Budget & Transparency | BetterRosales',
+    title: 'LGU Villasis Budget & Transparency | BetterVillasis',
     description:
-      'Explore LGU Rosales FY 2026 municipal budget appropriations, statutory funds, COA audit disclosures, and DPWH infrastructure records in Pangasinan.',
+      'Explore LGU Villasis FY 2026 municipal budget appropriations, statutory funds, COA audit disclosures, and DPWH infrastructure records in Pangasinan.',
   },
   'legislative/index.html': {
-    title: 'LGU Rosales Ordinances & Resolutions | BetterRosales',
+    title: 'LGU Villasis Ordinances & Resolutions | BetterVillasis',
     description:
-      'Browse municipal ordinances, Sangguniang Bayan resolutions, and legislative records enacted by LGU Rosales, Pangasinan (2023–2026).',
+      'Browse municipal ordinances, Sangguniang Bayan resolutions, and legislative records enacted by LGU Villasis, Pangasinan (2023–2026).',
   },
   'legislative/ordinance-framework.html': {
-    title: 'Municipal Ordinances — LGU Rosales | BetterRosales',
+    title: 'Municipal Ordinances — LGU Villasis | BetterVillasis',
     description:
-      'Search verified Municipal Ordinances enacted by the Sangguniang Bayan of LGU Rosales, Pangasinan from 2023 to 2026.',
+      'Search verified Municipal Ordinances enacted by the Sangguniang Bayan of LGU Villasis, Pangasinan from 2023 to 2026.',
   },
   'legislative/resolution-framework.html': {
-    title: 'SB Resolutions — LGU Rosales | BetterRosales',
+    title: 'SB Resolutions — LGU Villasis | BetterVillasis',
     description:
-      'Review Sangguniang Bayan resolutions of LGU Rosales, Pangasinan, including annual investment plan approvals and municipal council measures.',
+      'Review Sangguniang Bayan resolutions of LGU Villasis, Pangasinan, including annual investment plan approvals and municipal council measures.',
   },
   'statistics/index.html': {
-    title: 'Rosales, Pangasinan Statistics & Data | BetterRosales',
+    title: 'Villasis, Pangasinan Statistics & Data | BetterVillasis',
     description:
-      'Verified LGU Rosales, Pangasinan statistics: 66,711 residents (PSA 2020), 37 barangays, 66.39 km² land area, 1st Class income, and DTI CMCI data.',
+      'Verified LGU Villasis, Pangasinan statistics: 65,086 residents (PSA 2024), 21 barangays, 75.83 km² land area, 1st Class income, and DTI CMCI data.',
   },
   'news/index.html': {
-    title: 'LGU Rosales News & Announcements | BetterRosales',
+    title: 'LGU Villasis News & Announcements | BetterVillasis',
     description:
-      'Latest municipal advisories, public announcements, community updates, and official social feeds for LGU Rosales, Pangasinan.',
+      'Latest municipal advisories, public announcements, community updates, and official social feeds for LGU Villasis, Pangasinan.',
   },
   'contact/index.html': {
-    title: 'LGU Rosales Contact & Hotlines | BetterRosales',
+    title: 'LGU Villasis Contact & Hotlines | BetterVillasis',
     description:
-      'Contact LGU Rosales Municipal Hall at (075) 582-4920. Access 24/7 emergency hotlines for Police, BFP Fire, MDRRMO, RHU, office hours, and feedback.',
+      'Contact LGU Villasis Municipal Hall at (075) 632-2152. Access 24/7 emergency hotlines for Police, BFP Fire, MDRRMO, RHU, office hours, and feedback.',
   },
   'faq/index.html': {
-    title: 'LGU Rosales Services FAQ | BetterRosales',
+    title: 'LGU Villasis Services FAQ | BetterVillasis',
     description:
-      'Frequently asked questions on LGU Rosales municipal hall hours, civil registry certificates, business permits, property tax, and senior citizen IDs.',
+      'Frequently asked questions on LGU Villasis municipal hall hours, civil registry certificates, business permits, property tax, and senior citizen IDs.',
   },
 };
 
@@ -179,19 +179,19 @@ for (const fullPath of walk(ROOT).sort()) {
   // Ensure accessible aria-label on logo-container link so link crawlers/auditors see zero unnamed links
   html = html.replace(
     /(<div class="logo-container">\s*<a\s+href="[^"]+")(\s*>)/g,
-    '$1 aria-label="BetterRosales — LGU Rosales Civic Portal Home"$2'
+    '$1 aria-label="BetterVillasis — LGU Villasis Civic Portal Home"$2'
   );
 
-  // Rewrite <head> origin references (betterrosales.org or previous vercel origin -> TARGET_ORIGIN)
+  // Rewrite <head> origin references (bettervillasis.org or previous vercel origin -> TARGET_ORIGIN)
   html = html.replace(/<head>([\s\S]*?)<\/head>/i, (headBlock) => {
     let h = headBlock.replace(
-      /https:\/\/(?:betterrosales\.org|betterrosales\.vercel\.app)/g,
+      /https:\/\/(?:bettervillasis\.org|bettervillasis\.vercel\.app)/g,
       TARGET_ORIGIN
     );
 
     const ov = HIGH_INTENT_META[rel];
     if (ov) {
-      const ogAlt = `${ov.title.replace(/\s*\|\s*BetterRosales(?:\.org)?$/i, '')} — BetterRosales`;
+      const ogAlt = `${ov.title.replace(/\s*\|\s*BetterVillasis(?:\.org)?$/i, '')} — BetterVillasis`;
       h = h
         .replace(/<title>[\s\S]*?<\/title>/i, `<title>${escapeAttr(ov.title)}</title>`)
         .replace(
@@ -233,11 +233,11 @@ for (const fullPath of walk(ROOT).sort()) {
             for (const node of obj['@graph'] || []) {
               if (node['@type'] === 'GovernmentOrganization' && node['@id']?.endsWith('#organization')) {
                 node.alternateName = [
-                  'LGU Rosales',
-                  'Rosales LGU',
-                  'Municipality of Rosales',
-                  'Bayan ng Rosales',
-                  'Rosales Municipal Hall',
+                  'LGU Villasis',
+                  'Villasis LGU',
+                  'Municipality of Villasis',
+                  'Bayan ng Villasis',
+                  'Villasis Municipal Hall',
                 ];
                 node.image = OG_IMAGE;
               }
@@ -302,8 +302,8 @@ xmlLines.push('</urlset>', '');
 fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), xmlLines.join('\n'), 'utf8');
 
 const robotsTxt = [
-  '# BetterRosales — Robots.txt',
-  '# Citizen-first civic portal for LGU Rosales, Pangasinan',
+  '# BetterVillasis — Robots.txt',
+  '# Citizen-first civic portal for LGU Villasis, Pangasinan',
   '',
   'User-agent: *',
   'Allow: /',
