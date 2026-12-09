@@ -1,11 +1,11 @@
 ---
 name: civic-ui-ux
 description: >-
-  Civic UI/UX design standards for BetterRosales.org. Use whenever designing,
+  Civic UI/UX design standards for BetterVillasis.org. Use whenever designing,
   improving, or reviewing pages, sections, cards, dashboards, or interactive components.
 ---
 
-# Civic UI/UX Design Standards (BetterRosales.org)
+# Civic UI/UX Design Standards (BetterVillasis.org)
 
 Follow these principles on every UI and UX task to deliver clear, trustworthy, and modern civic interfaces without generic "AI slop":
 

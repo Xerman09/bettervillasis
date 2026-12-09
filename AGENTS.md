@@ -1,8 +1,8 @@
-# BetterRosales.org Agent Guidelines
+# BetterVillasis.org Agent Guidelines
 
 ## BetterGov Mission & Guiding Principles
 
-BetterRosales.org is part of the **BetterGov.ph** civic initiative (`https://docs.bettergov.ph/docs/about`) to modernize and streamline citizen access to Philippine government services. Always prioritize:
+BetterVillasis.org is part of the **BetterGov.ph** civic initiative (`https://docs.bettergov.ph/docs/about`) to modernize and streamline citizen access to Philippine government services for the **Municipality of Villasis, Pangasinan** (`PSGC 0105547000`, `ZIP 2427`, `PH-PAN`). Always prioritize:
 
 - **Citizen-First Service Access**: Make municipal services, transparency data, government structure/officials, and news easy to find, search, and filter in one place.
 - **Accessibility & Responsiveness**: Ensure every UI change is accessible, mobile-responsive across all device sizes, and fast-loading.
@@ -29,7 +29,7 @@ BetterRosales.org is part of the **BetterGov.ph** civic initiative (`https://doc
 
 4. **Only Use Real, Verified Data (No Fabricated Placeholders)**
    - Never invent or fabricate statistics, contract amounts, budget allocations, chart data points, project statuses, phone numbers, email addresses, or placeholder portraits.
-   - Only display figures, entities, and contacts backed by verified public sources (e.g., PSA Census 2020, DILG/COMELEC, DOF, MPDC, Rosales.gov.ph, live Open-Meteo/FX APIs).
+   - Only display figures, entities, and contacts backed by verified public sources (e.g., PSA Census 2024/2020, DILG/COMELEC, DOF/BLGF, pangasinan.gov.ph, villasis.gov.ph, live Open-Meteo/FX APIs).
    - When granular or live data (e.g., PhilGEPS contract totals, DPWH project allocations) is not connected to a verified dataset or API, present qualitative summaries and direct links to the official source portals instead of synthetic numbers or dummy charts.
 
 ## UI/UX Craft & Design Standards
@@ -40,9 +40,9 @@ Follow the workspace skill `.agents/skills/civic-ui-ux/SKILL.md` on all UI/UX wo
 
 ## Branding & Asset Conventions
 
-- **Logo & Emblem**: The BetterRosales.org brand mark (`assets/images/logo/better-rosales-logo.svg` and `-white.svg`, plus legacy `better-solano-logo*.svg` aliases and `react-app/public/assets/images/logo/` copies) must remain an **original civic geometric emblem** and must **never** replicate or closely resemble the official Municipality of Rosales LGU seal.
+- **Logo & Emblem**: The BetterVillasis.org brand mark (`assets/images/logo/better-villasis-logo.svg` and `-white.svg`, plus `react-app/public/assets/images/logo/` copies) must remain an **original civic geometric emblem** and must **never** replicate or closely resemble the official Municipality of Villasis LGU seal.
 - Regenerate all 8 logo SVG targets after any emblem/wordmark update by running:
   ```bash
-  node scripts/generate_rosales_logo.js
+  node scripts/generate_villasis_logo.js
   ```
 
