@@ -1,6 +1,6 @@
 /**
  * Statistics Page - Scroll Animations & Counter Utility
- * Better Rosales Portal - Verified Municipal Baseline Data Only
+ * BetterVillasis Portal - Verified Municipal Baseline Data Only
  */
 
 function animateCount(element, target, duration = 1200) {
