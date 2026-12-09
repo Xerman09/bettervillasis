@@ -220,14 +220,12 @@ const CONFIG = {
   EXCHANGE_RATE_TTL: 30 * 60 * 1000, // 30 minutes
   WEATHER_TTL: 15 * 60 * 1000, // 15 minutes
   TIME_UPDATE_INTERVAL: 1000, // 1 second
-  ROSALES_LAT: 15.8942,
-  ROSALES_LON: 120.6334,
-  SOLANO_LAT: 15.8942,
-  SOLANO_LON: 120.6334,
+  VILLASIS_LAT: 15.9015,
+  VILLASIS_LON: 120.5883,
   CURRENCIES: ['USD', 'GBP', 'SAR', 'AED', 'JPY', 'CAD', 'AUD'],
   CACHE_KEYS: {
-    EXCHANGE_RATES: 'infobar_exchange_rates',
-    WEATHER: 'infobar_weather',
+    EXCHANGE_RATES: 'infobar_exchange_rates_villasis',
+    WEATHER: 'infobar_weather_villasis',
   },
 };
 
@@ -376,7 +374,7 @@ const WeatherService = {
   async fetchWeather() {
     try {
       const response = await fetch(
-        `https://api.open-meteo.com/v1/forecast?latitude=${CONFIG.ROSALES_LAT}&longitude=${CONFIG.ROSALES_LON}&current_weather=true`
+        `https://api.open-meteo.com/v1/forecast?latitude=${CONFIG.VILLASIS_LAT}&longitude=${CONFIG.VILLASIS_LON}&current_weather=true`
       );
 
       if (!response.ok) {
@@ -390,9 +388,9 @@ const WeatherService = {
           temperature: data.current_weather.temperature,
           timestamp: Date.now(),
           location: {
-            lat: CONFIG.ROSALES_LAT,
-            lon: CONFIG.ROSALES_LON,
-            name: 'Rosales, Pangasinan',
+            lat: CONFIG.VILLASIS_LAT,
+            lon: CONFIG.VILLASIS_LON,
+            name: 'Villasis, Pangasinan',
           },
         };
       }
@@ -447,9 +445,9 @@ const WeatherService = {
       temperature: null,
       timestamp: Date.now(),
       location: {
-        lat: CONFIG.ROSALES_LAT,
-        lon: CONFIG.ROSALES_LON,
-        name: 'Rosales, Pangasinan',
+        lat: CONFIG.VILLASIS_LAT,
+        lon: CONFIG.VILLASIS_LON,
+        name: 'Villasis, Pangasinan',
       },
     };
   },
