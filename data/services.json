@@ -5,7 +5,7 @@
       "title": "Birth Certificate",
       "category": "Certificates & Vital Records",
       "categoryId": "certificates",
-      "description": "Get a certified copy of birth certificate registered in Rosales",
+      "description": "Get a certified copy of birth certificate registered in Villasis",
       "keywords": [
         "birth",
         "certificate",
@@ -94,7 +94,7 @@
       "keywords": ["police", "clearance", "nbi", "criminal", "record"],
       "fee": "Varies",
       "processingTime": "3-5 days",
-      "office": "PNP Rosales",
+      "office": "PNP Villasis",
       "url": "certificates.html"
     },
     {
@@ -447,7 +447,7 @@
     },
     {
       "id": "seedo-slaughterhouse",
-      "title": "Rosales Slaughterhouse",
+      "title": "Villasis Slaughterhouse",
       "category": "Business, Trade & Investment",
       "categoryId": "business",
       "description": "Hog, cattle, goat, and carabao slaughter with meat inspection services",
@@ -465,7 +465,7 @@
       ],
       "fee": "₱40-350",
       "processingTime": "37 min - 1.5 hrs",
-      "office": "Rosales Slaughterhouse",
+      "office": "Villasis Slaughterhouse",
       "url": "../service-details/seedo-slaughterhouse.html"
     },
     {
@@ -505,7 +505,7 @@
     },
     {
       "id": "seedo-public-market",
-      "title": "Rosales Public Market",
+      "title": "Villasis Bagsakan & Public Market",
       "category": "Business, Trade & Investment",
       "categoryId": "business",
       "description": "Market clearance, entrance fees, vendor services, and CTC issuance",
@@ -521,7 +521,7 @@
       ],
       "fee": "₱5-50",
       "processingTime": "Same day",
-      "office": "Rosales Public Market",
+      "office": "Villasis Bagsakan & Public Market",
       "url": "../service-details/seedo-public-market.html"
     },
     {
@@ -733,7 +733,7 @@
       "title": "Business Online Billing & Payment",
       "category": "Online Services",
       "categoryId": "online",
-      "description": "View and pay your business tax bills via LGU Rosales Portal (rosales.gov.ph)",
+      "description": "View and pay your business tax bills via LGU Villasis Portal (villasis.gov.ph)",
       "keywords": [
         "online",
         "billing",
@@ -746,55 +746,55 @@
       "fee": "Varies",
       "processingTime": "Instant",
       "office": "BPLS Office",
-      "url": "https://rosales.gov.ph/user/auth/login.php"
+      "url": "https://villasis.gov.ph/user/auth/login.php"
     },
     {
       "id": "online-new-business",
       "title": "New Business Application Online",
       "category": "Online Services",
       "categoryId": "online",
-      "description": "Apply for a new business permit via LGU Rosales Portal (rosales.gov.ph)",
+      "description": "Apply for a new business permit via LGU Villasis Portal (villasis.gov.ph)",
       "keywords": ["online", "new business", "application", "permit", "filipizen", "e-services"],
       "fee": "Varies",
       "processingTime": "3-5 days",
       "office": "BPLS Office",
-      "url": "https://rosales.gov.ph/user/auth/login.php"
+      "url": "https://villasis.gov.ph/user/auth/login.php"
     },
     {
       "id": "online-business-renewal",
       "title": "Business Permit Renewal Online",
       "category": "Online Services",
       "categoryId": "online",
-      "description": "Renew your existing business permit via LGU Rosales Portal (rosales.gov.ph)",
+      "description": "Renew your existing business permit via LGU Villasis Portal (villasis.gov.ph)",
       "keywords": ["online", "renewal", "business permit", "filipizen", "e-services", "renew"],
       "fee": "Varies",
       "processingTime": "Same day",
       "office": "BPLS Office",
-      "url": "https://rosales.gov.ph/user/auth/login.php"
+      "url": "https://villasis.gov.ph/user/auth/login.php"
     },
     {
       "id": "online-rpt-billing",
       "title": "Real Property Tax Online Billing & Payment",
       "category": "Online Services",
       "categoryId": "online",
-      "description": "View and pay your real property tax (amilyar) via LGU Rosales Portal (rosales.gov.ph)",
+      "description": "View and pay your real property tax (amilyar) via LGU Villasis Portal (villasis.gov.ph)",
       "keywords": ["online", "property tax", "amilyar", "billing", "payment", "filipizen", "RPT"],
       "fee": "Varies",
       "processingTime": "Instant",
       "office": "Municipal Treasurer's Office",
-      "url": "https://rosales.gov.ph/user/auth/login.php"
+      "url": "https://villasis.gov.ph/user/auth/login.php"
     },
     {
       "id": "online-payment-order",
       "title": "Online Payment Order",
       "category": "Online Services",
       "categoryId": "online",
-      "description": "Process payment orders for various municipal fees via LGU Rosales Portal (rosales.gov.ph)",
+      "description": "Process payment orders for various municipal fees via LGU Villasis Portal (villasis.gov.ph)",
       "keywords": ["online", "payment order", "fees", "filipizen", "e-payment", "municipal fees"],
       "fee": "Varies",
       "processingTime": "Instant",
       "office": "Municipal Treasurer's Office",
-      "url": "https://rosales.gov.ph/user/auth/login.php"
+      "url": "https://villasis.gov.ph/user/auth/login.php"
     }
   ]
 }
