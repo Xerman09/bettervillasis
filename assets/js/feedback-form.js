@@ -7,9 +7,9 @@
   'use strict';
 
   const CONFIG = {
-    TARGET_EMAIL: 'volunteer@betterrosales.org',
+    TARGET_EMAIL: 'volunteer@bettervillasis.org',
     // FormSubmit AJAX endpoint (sends activation email on first submission)
-    ENDPOINT: 'https://formsubmit.co/ajax/volunteer@betterrosales.org'
+    ENDPOINT: 'https://formsubmit.co/ajax/volunteer@bettervillasis.org'
   };
 
   function buildPlainTextSummary(data) {
