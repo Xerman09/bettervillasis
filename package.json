@@ -1,7 +1,11 @@
 {
-  "name": "betterrosales-web",
+  "name": "bettervillasis",
   "version": "1.1.19",
-  "description": "BetterRosales.org - Civic Portal for LGU Rosales, Pangasinan",
+  "description": "BetterVillasis.org - Digital Civic Portal for the Municipality of Villasis, Pangasinan",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Xerman09/bettervillasis.git"
+  },
   "scripts": {
     "dev": "python3 -m http.server 8000",
     "build": "bash build.sh",
@@ -23,7 +27,7 @@
     "package:only": "bash scripts/package-cpanel.sh"
   },
   "keywords": [
-    "rosales",
+    "villasis",
     "pangasinan",
     "government",
     "lgu"
