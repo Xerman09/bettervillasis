@@ -995,6 +995,11 @@
                 <h3 id="brgy-exp-name">ZONE I (POBLACION)</h3>
               </div>
 
+              <div class="brgy-select-bar">
+                <label for="brgy-select" class="sr-only">Select a Barangay in Villasis</label>
+                <select id="brgy-select" class="brgy-select-input" aria-label="Select a Barangay in Villasis"></select>
+              </div>
+
               <div class="brgy-exp-detail" aria-live="polite">
                 <div class="brgy-dest-meta">
                   <span class="brgy-dest-cat" id="brgy-dest-cat">Civic Center</span>
@@ -1019,14 +1024,13 @@
 
             <div class="brgy-map-card">
               <div class="brgy-map-head">
-                <span><i class="bi bi-geo-alt-fill" aria-hidden="true"></i> VILLASIS, PANGASINAN · GOOGLE STREET MAP</span>
+                <span><i class="bi bi-geo-alt-fill" aria-hidden="true"></i> VILLASIS, PANGASINAN</span>
                 <div class="brgy-map-head-right">
                   <button type="button" class="brgy-map-mode-btn is-active" data-gmap-type="m">Street</button>
                   <button type="button" class="brgy-map-mode-btn" data-gmap-type="k">Satellite</button>
                   <span class="brgy-map-badge">21 BARANGAYS</span>
                 </div>
               </div>
-              <div class="brgy-pill-selector" id="brgy-pill-selector" role="tablist" aria-label="Select a Villasis barangay on Google Maps"></div>
               <div class="brgy-gmap-wrap">
                 <iframe
                   id="brgy-gmap-iframe"
