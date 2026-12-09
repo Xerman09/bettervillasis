@@ -1,7 +1,7 @@
 /**
  * Transparency Dashboard Interactive Module
- * Powers the DPWH 6th District interactive Leaflet map (filtered by verified
- * project categories without synthetic budget or status figures).
+ * Powers the DPWH Pangasinan 3rd District Engineering Office interactive Leaflet map
+ * for Villasis (5th Congressional District of Pangasinan).
  */
 (function () {
   'use strict';
@@ -13,32 +13,32 @@
 
     const areas = [
       {
+        id: 'road-24ai0078',
+        name: 'Improvement of Road, Villasis, Pangasinan (Contract 24AI0078 · ₱19,305,948.43)',
+        category: 'Roadways',
+        location: 'Villasis, Pangasinan · DPWH Pangasinan 3rd DEO',
+        coords: [15.9015, 120.5883]
+      },
+      {
+        id: 'bldg-barangobong',
+        name: 'Construction of Multi-Purpose Building, Brgy. Barangobong (₱7,500,000)',
+        category: 'Buildings',
+        location: 'Brgy. Barangobong, Villasis',
+        coords: [15.881198, 120.562118]
+      },
+      {
         id: 'flood-agno',
-        name: 'Agno River & Lagasit River Drainage Systems and Dikes',
+        name: 'Agno River Flood-Control & Dike Protection Works',
         category: 'Flood Control',
-        location: 'Agno & Lagasit River Basin, Rosales',
-        coords: [15.8885, 120.6185]
-      },
-      {
-        id: 'bldg-tumana',
-        name: 'Brgy. Tumana West Multi-Purpose Building',
-        category: 'Buildings',
-        location: 'Brgy. Tumana West, Rosales',
-        coords: [15.8998, 120.6422]
-      },
-      {
-        id: 'bldg-poblacion',
-        name: 'Poblacion Multi-Purpose Building',
-        category: 'Buildings',
-        location: 'Poblacion, Rosales',
-        coords: [15.8942, 120.6334]
+        location: 'Agno River Corridor, Villasis',
+        coords: [15.8962, 120.5945]
       },
       {
         id: 'road-macarthur',
-        name: 'MacArthur Highway Widening & Farm-to-Market Roads',
+        name: 'MacArthur Highway & Villasis Bagsakan Corridor Works',
         category: 'Roadways',
-        location: 'MacArthur Hwy Corridor, Rosales',
-        coords: [15.8825, 120.6065]
+        location: 'Zone I – Puelay Corridor, Villasis',
+        coords: [15.9052, 120.5858]
       }
     ];
 
@@ -50,7 +50,7 @@
     if (typeof L !== 'undefined') {
       mapEl.innerHTML = '';
       map = L.map(mapEl, {
-        center: [15.892, 120.627],
+        center: [15.9015, 120.5883],
         zoom: 13,
         scrollWheelZoom: false
       });
@@ -119,7 +119,7 @@
         filtered.forEach((a) => {
           const marker = L.circleMarker(a.coords, {
             radius: 8,
-            fillColor: '#0032a0',
+            fillColor: '#146c43',
             color: '#ffffff',
             weight: 2.5,
             opacity: 1,
