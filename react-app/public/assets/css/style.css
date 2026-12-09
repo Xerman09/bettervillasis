@@ -1,6 +1,6 @@
-/* Better Solano - Complete Main Stylesheet */
+/* BetterVillasis - Complete Main Stylesheet */
 :root {
-  --color-primary: #0032a0;
+  --color-primary: #146c43;
   --color-primary-dark: #002170;
   --color-secondary: #003d82;
   --color-accent: #f77f00;
@@ -2560,7 +2560,7 @@ h6 {
 }
 
 .cost-badge::before {
-  content: 'Cost to the People of Solano';
+  content: 'Cost to the People of Villasis';
   font-size: 0.75rem;
   font-weight: 600;
   text-transform: uppercase;
@@ -2656,7 +2656,7 @@ h6 {
 }
 
 .footer-social-link:hover .footer-social-icon {
-  color: #0032a0;
+  color: #146c43;
 }
 
 .footer-social-icon {
@@ -6399,7 +6399,7 @@ cklist with Icons - Proper Indentation */
   }
 }
 
-/* Solano Quiz CTA */
+/* Villasis Quiz CTA */
 .quiz-cta-section {
   background:
     radial-gradient(circle, rgba(0, 50, 160, 0.1) 1px, transparent 1px),

@@ -85,7 +85,7 @@
           '<i class="bi bi-hourglass-split" aria-hidden="true"></i> Submitting...';
       }
 
-      const subject = `[BetterRosales ${data.type}] ${data.section}`;
+      const subject = `[BetterVillasis ${data.type}] ${data.section}`;
       const plainSummary = buildPlainTextSummary(data);
       const mailtoHref = `mailto:${CONFIG.TARGET_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(plainSummary)}`;
 
@@ -211,10 +211,10 @@
 
     let pending = null;
     try {
-      const raw = sessionStorage.getItem('betterrosales_pending_report');
+      const raw = sessionStorage.getItem('bettervillasis_pending_report');
       if (raw) {
         pending = JSON.parse(raw);
-        sessionStorage.removeItem('betterrosales_pending_report');
+        sessionStorage.removeItem('bettervillasis_pending_report');
       }
     } catch (_) {
       /* ignore storage errors */

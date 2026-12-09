@@ -2,7 +2,7 @@
 
 ## Our Pledge
 
-BetterRosales.org is a civic-tech project built for the people of Rosales, Pangasinan. We are committed to providing a welcoming, inclusive, and harassment-free environment for everyone, regardless of age, body size, disability, ethnicity, gender identity and expression, level of experience, nationality, personal appearance, race, religion, or sexual identity and orientation.
+BetterVillasis.org is a civic-tech project built for the people of Villasis, Pangasinan. We are committed to providing a welcoming, inclusive, and harassment-free environment for everyone, regardless of age, body size, disability, ethnicity, gender identity and expression, level of experience, nationality, personal appearance, race, religion, or sexual identity and orientation.
 
 ## Our Standards
 
@@ -11,7 +11,7 @@ BetterRosales.org is a civic-tech project built for the people of Rosales, Panga
 - Be respectful and considerate in all interactions
 - Use welcoming and inclusive language
 - Accept constructive criticism gracefully
-- Focus on what is best for the community and the people of Rosales
+- Focus on what is best for the community and the people of Villasis
 - Show empathy towards other community members
 - Respect differing viewpoints and experiences
 - Prioritize accuracy when contributing public government data
@@ -40,7 +40,7 @@ This Code of Conduct applies to all project spaces, including:
 
 Instances of unacceptable behavior may be reported to:
 
-- Email: volunteer@betterrosales.org
+- Email: volunteer@bettervillasis.org
 - Discord: Contact a moderator
 
 All complaints will be reviewed and investigated promptly and fairly. The project team is obligated to maintain confidentiality regarding the reporter.
@@ -57,4 +57,4 @@ This Code of Conduct is adapted from the [Contributor Covenant](https://www.cont
 
 ---
 
-By participating in BetterRosales.org, you agree to abide by this Code of Conduct.
+By participating in BetterVillasis.org, you agree to abide by this Code of Conduct.

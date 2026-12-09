@@ -1,5 +1,5 @@
 /**
- * BetterRosales Executive Orders Renderer (legislative/index.html)
+ * BetterVillasis Executive Orders Renderer (legislative/index.html)
  * Safely renders verified Office of the Municipal Mayor Executive Orders using textContent.
  */
 (function () {

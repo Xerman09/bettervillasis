@@ -1,6 +1,6 @@
 /**
- * BetterRosales.org — Tourist Spot Detail Page
- * Loads a single verified Rosales destination from data/tourism.json
+ * BetterVillasis.org — Tourist Spot Detail Page
+ * Loads a single verified Villasis destination from data/tourism.json
  * based on ?id=<place-id> and displays full overview, highlights, access guide,
  * Google Maps link, and related destinations in the same category.
  */
@@ -21,7 +21,7 @@
       `<div class="tour-detail-notfound">` +
         `<i class="bi bi-geo-alt" aria-hidden="true"></i>` +
         `<h1>Destination Not Found</h1>` +
-        `<p>We couldn't find the requested Rosales destination. Browse all verified spots in our Tourism Directory.</p>` +
+        `<p>We couldn't find the requested Villasis destination. Browse all verified spots in our Tourism Directory.</p>` +
         `<a href="./" class="quiz-btn-cta"><i class="bi bi-arrow-left" aria-hidden="true"></i> Back to Tourism Directory</a>` +
       `</div>`
     );
@@ -49,12 +49,12 @@
 
         const catInfo = (data.categories || []).find((c) => c.id === place.category) || {
           icon: 'bi-geo-alt-fill',
-          color: '#0032a0',
+          color: '#146c43',
           bg: '#eff6ff',
           title: place.categoryLabel
         };
 
-        document.title = `${place.name} | Rosales Tourism — BetterRosales.org`;
+        document.title = `${place.name} | Villasis Tourism — BetterVillasis.org`;
         if (crumbEl) crumbEl.textContent = place.name;
 
         const mediaHtml = place.image
@@ -138,13 +138,13 @@
                   `<h2><i class="bi bi-signpost-split" aria-hidden="true"></i> Visitor Guide</h2>` +
                   `<dl class="tour-visitor-dl">` +
                     `<dt>Location</dt>` +
-                    `<dd>${escapeHtml(place.barangay)}, Rosales, Pangasinan</dd>` +
+                    `<dd>${escapeHtml(place.barangay)}, Villasis, Pangasinan</dd>` +
                     `<dt>Category</dt>` +
                     `<dd>${escapeHtml(place.categoryLabel)}</dd>` +
                     `<dt>Getting There</dt>` +
-                    `<dd>${escapeHtml(place.gettingThere || 'Accessible via MacArthur Highway and local Rosales roads.')}</dd>` +
+                    `<dd>${escapeHtml(place.gettingThere || 'Accessible via MacArthur Highway and local Villasis roads.')}</dd>` +
                     `<dt>Reference Source</dt>` +
-                    `<dd>${escapeHtml(place.source || 'BetterRosales Verified Municipal Directory')}</dd>` +
+                    `<dd>${escapeHtml(place.source || 'BetterVillasis Verified Municipal Directory')}</dd>` +
                   `</dl>` +
                   `<a href="${escapeHtml(place.mapsUrl)}" target="_blank" rel="noopener noreferrer" class="quiz-btn-cta tour-detail-maps-btn">` +
                     `<i class="bi bi-geo-alt-fill" aria-hidden="true"></i> Open in Google Maps` +

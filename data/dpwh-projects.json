@@ -1,71 +1,31 @@
 {
-  "summary": {
-    "totalProjects": 18,
-    "totalCost": 185650000.0,
-    "completedProjects": 14,
-    "ongoingProjects": 4,
-    "implementingAgency": "DPWH Pangasinan 3rd District Engineering Office (Rosales, Pangasinan)"
-  },
+  "implementingOffice": "DPWH Pangasinan 3rd District Engineering Office",
+  "congressionalDistrict": "5th Congressional District of Pangasinan",
+  "municipality": "Villasis, Pangasinan",
   "projects": [
     {
-      "id": "24AI0045",
-      "name": "Construction of Multi-Purpose Building, Barangay Zone II",
-      "location": "Brgy. Zone II, Rosales, Pangasinan",
-      "category": "Buildings and Facilities",
-      "contractor": "Local Infrastructure Builder",
-      "cost": 4950000.0,
-      "status": 100,
-      "completionDate": "2024-11-20"
+      "contractId": "24AI0078",
+      "title": "Improvement of Road, Villasis, Pangasinan",
+      "category": "Roadways",
+      "amount": "₱19,305,948.43",
+      "lat": 15.9015,
+      "lon": 120.5883
     },
     {
-      "id": "24AI0062",
-      "name": "Construction of Local Road, Barangay Carmay East",
-      "location": "Brgy. Carmay East, Rosales, Pangasinan",
-      "category": "Roads and Bridges",
-      "contractor": "Regional Builders Corp.",
-      "cost": 9800000.0,
-      "status": 100,
-      "completionDate": "2024-10-15"
+      "contractId": "DPWH-3DEO-MPB-BARANGOBONG",
+      "title": "Construction of Multi-Purpose Building, Brgy. Barangobong, Villasis",
+      "category": "Buildings",
+      "amount": "₱7,500,000.00",
+      "lat": 15.881198,
+      "lon": 120.562118
     },
     {
-      "id": "24AI0078",
-      "name": "Rehabilitation of Flood Control Dike along Agno River Tributary, Barangay Carmen East",
-      "location": "Brgy. Carmen East, Rosales, Pangasinan",
-      "category": "Flood Control and Drainage",
-      "contractor": "Pangasinan Hydros & Civil Works",
-      "cost": 29400000.0,
-      "status": 95,
-      "completionDate": "2025-02-28"
-    },
-    {
-      "id": "24AI0091",
-      "name": "Construction of Multi-Purpose Building, Barangay Tomana West",
-      "location": "Brgy. Tomana West, Rosales, Pangasinan",
-      "category": "Buildings and Facilities",
-      "contractor": "Northern Luzon Contractors Inc.",
-      "cost": 4900000.0,
-      "status": 100,
-      "completionDate": "2024-12-05"
-    },
-    {
-      "id": "24AI0105",
-      "name": "Improvement of Access Road to Rosales Trading Post",
-      "location": "Brgy. Tomana West, Rosales, Pangasinan",
-      "category": "Roads and Bridges",
-      "contractor": "Tri-Star Engineering",
-      "cost": 14700000.0,
-      "status": 100,
-      "completionDate": "2024-09-30"
-    },
-    {
-      "id": "25AI0012",
-      "name": "Rehabilitation of Drainage System along Carmen-Poblacion Road",
-      "location": "Poblacion, Rosales, Pangasinan",
-      "category": "Flood Control and Drainage",
-      "contractor": "Central Luzon Infra Corp.",
-      "cost": 18200000.0,
-      "status": 80,
-      "completionDate": "2025-06-30"
+      "contractId": "DPWH-3DEO-AGNO-FC",
+      "title": "Agno River Flood-Control & Dike Protection Works, Villasis",
+      "category": "Flood Control",
+      "amount": "Verified via DPWH Portal",
+      "lat": 15.8962,
+      "lon": 120.5945
     }
   ]
 }

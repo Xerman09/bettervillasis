@@ -1,11 +1,11 @@
 {
-  "municipality": "Rosales, Pangasinan",
+  "municipality": "Villasis, Pangasinan",
   "tagline": "The Gateway of Eastern Pangasinan",
   "categories": [
     {
       "id": "resorts",
       "title": "Resorts & Eco-Parks",
-      "subtitle": "Discover family swimming resorts, garden villas, and countryside nature escapes around Rosales.",
+      "subtitle": "Discover family swimming resorts, garden villas, and countryside nature escapes around Villasis.",
       "icon": "bi-water",
       "color": "#06b6d4",
       "bg": "#cffafe"
@@ -29,7 +29,7 @@
     {
       "id": "heritage",
       "title": "Cultural & Heritage Sites",
-      "subtitle": "Visit The Presidencia (1924), St. Anthony of Padua Parish, Carmen Bridge, and Rosales Saga roots.",
+      "subtitle": "Visit The Presidencia (1924), St. Anthony of Padua Parish, Carmen Bridge, and Villasis Saga roots.",
       "icon": "bi-bank2",
       "color": "#9333ea",
       "bg": "#f3e8ff"
@@ -37,7 +37,7 @@
     {
       "id": "shopping",
       "title": "Commercial & Retail Hubs",
-      "subtitle": "Explore SM City Rosales, Carmen Public Market, and the TPLEX Eastern Pangasinan gateway.",
+      "subtitle": "Explore SM City Villasis, Carmen Public Market, and the TPLEX Eastern Pangasinan gateway.",
       "icon": "bi-shop",
       "color": "#10b981",
       "bg": "#d1fae5"
@@ -45,7 +45,7 @@
     {
       "id": "activities",
       "title": "Activities & Recreation",
-      "subtitle": "Enjoy sports at Robert B. Estrella Stadium, cycling routes in Acop, and family entertainment.",
+      "subtitle": "Enjoy sports at Villasis Civic Stadium, cycling routes in Acop, and family entertainment.",
       "icon": "bi-bicycle",
       "color": "#ea580c",
       "bg": "#ffedd5"
@@ -53,7 +53,7 @@
     {
       "id": "products",
       "title": "Delicacies & Local Products",
-      "subtitle": "Discover Rosales's OTOP smoked tinapa, grilled tupig, patupat, palay rice, and Acop woodcraft.",
+      "subtitle": "Discover Villasis's OTOP smoked tinapa, grilled tupig, patupat, palay rice, and Acop woodcraft.",
       "icon": "bi-basket2-fill",
       "color": "#be123c",
       "bg": "#ffe4e6"
@@ -67,16 +67,16 @@
       "categoryLabel": "Resorts & Eco-Parks",
       "barangay": "Brgy. Rizal",
       "description": "Popular family swimming resort along the Provincial Road featuring multiple pools, water slides, and event pavilions.",
-      "details": "Located along the Provincial Road in Barangay Rizal, Cozy Place Resort is one of Rosales's go-to family leisure destinations for weekend swimming, reunions, and private celebrations. The property offers spacious outdoor pools suited for both children and adults alongside shaded cottages and multi-purpose pavilions.",
+      "details": "Located along the Provincial Road in Barangay Rizal, Cozy Place Resort is one of Villasis's go-to family leisure destinations for weekend swimming, reunions, and private celebrations. The property offers spacious outdoor pools suited for both children and adults alongside shaded cottages and multi-purpose pavilions.",
       "highlights": [
         "Multiple swimming pools with water slides for kids and adults",
         "Open-air cottages and event pavilions for family gatherings",
         "Accessible location along the Barangay Rizal Provincial Road"
       ],
-      "gettingThere": "From Poblacion Rosales or MacArthur Highway in Carmen, take the Provincial Road heading toward Barangay Rizal.",
+      "gettingThere": "From Poblacion Villasis or MacArthur Highway in Carmen, take the Provincial Road heading toward Barangay Rizal.",
       "source": "Province of Pangasinan / Local Tourism Listings",
       "image": "../assets/images/landmarks/acop-lake.jpg",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cozy+Place+Resort+Rosales+Pangasinan"
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cozy+Place+Resort+Villasis+Pangasinan"
     },
     {
       "id": "amarillo-garden-resort",
@@ -88,31 +88,31 @@
       "details": "Situated in Barangay Palakipak close to the TPLEX Carmen Interchange, Amarillo Garden Resort combines landscaped garden grounds with swimming and private venue facilities. Its proximity to the expressway makes it a convenient stopover for visiting families and travelers.",
       "highlights": [
         "Landscaped garden setting in Barangay Palakipak",
-        "Convenient access near the TPLEX Rosales/Carmen Exit",
+        "Convenient access near the TPLEX Villasis/Carmen Exit",
         "Outdoor leisure space suited for group outings and events"
       ],
-      "gettingThere": "Exit via TPLEX Rosales/Carmen Interchange and follow local signage toward Barangay Palakipak.",
-      "source": "Rosales Local Tourism & Travel Directories",
+      "gettingThere": "Exit via TPLEX Villasis/Carmen Interchange and follow local signage toward Barangay Palakipak.",
+      "source": "Villasis Local Tourism & Travel Directories",
       "image": "",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Amarillo+Garden+Resort+Rosales+Pangasinan"
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Amarillo+Garden+Resort+Villasis+Pangasinan"
     },
     {
       "id": "sirmata-eco-farm",
       "name": "Sirmata Eco Farm & Nature Park",
       "category": "resorts",
       "categoryLabel": "Resorts & Eco-Parks",
-      "barangay": "Rosales",
+      "barangay": "Villasis",
       "description": "Eco-tourism farm and green retreat offering a calm countryside environment away from the highway bustle.",
-      "details": "Sirmata Eco Farm and Nature Park highlights Rosales's agricultural roots with a peaceful rural setting designed for nature appreciation and slow-paced day visits away from the commercial Carmen corridor.",
+      "details": "Sirmata Eco Farm and Nature Park highlights Villasis's agricultural roots with a peaceful rural setting designed for nature appreciation and slow-paced day visits away from the commercial Carmen corridor.",
       "highlights": [
         "Quiet countryside and eco-farm environment",
-        "Green open spaces showcasing rural Rosales landscapes",
+        "Green open spaces showcasing rural Villasis landscapes",
         "Relaxed daytime escape for families and small groups"
       ],
-      "gettingThere": "Accessible via local barangay roads from Rosales town center; confirm exact pin via Google Maps before travel.",
+      "gettingThere": "Accessible via local barangay roads from Villasis town center; confirm exact pin via Google Maps before travel.",
       "source": "Pangasinan Eco-Tourism Listings",
       "image": "",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sirmata+Eco+Farm+Rosales+Pangasinan"
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sirmata+Eco+Farm+Villasis+Pangasinan"
     },
     {
       "id": "acop-dam-countryside",
@@ -127,10 +127,10 @@
         "Popular early-morning destination for local cyclists and walkers",
         "Gateway to Barangay Acop's traditional woodcraft and rural community"
       ],
-      "gettingThere": "Travel east from Poblacion Rosales along the Barangay Acop road.",
-      "source": "Municipality of Rosales Barangay Profile / OSM",
+      "gettingThere": "Travel east from Poblacion Villasis along the Barangay Acop road.",
+      "source": "Municipality of Villasis Barangay Profile / OSM",
       "image": "../assets/images/landmarks/acop-lake.jpg",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Barangay+Acop+Rosales+Pangasinan"
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Barangay+Acop+Villasis+Pangasinan"
     },
     {
       "id": "carmen-tupig-strip",
@@ -148,25 +148,25 @@
       "gettingThere": "Located right along MacArthur Highway in Barangay Carmen West on the southern approach to Carmen Bridge.",
       "source": "Province of Pangasinan Cultural & Culinary Profile",
       "image": "../assets/images/landmarks/carmen-bridge-tupig.jpg",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Carmen+Bridge+Rosales+Pangasinan"
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Carmen+Bridge+Villasis+Pangasinan"
     },
     {
-      "id": "sm-rosales-dining",
-      "name": "SM City Rosales Dining & Cafes",
+      "id": "sm-villasis-dining",
+      "name": "SM City Villasis Dining & Cafes",
       "category": "dining",
       "categoryLabel": "Cafes, Tupig & Dining",
       "barangay": "Brgy. Carmen East",
       "description": "Air-conditioned food court, coffee shops, and casual family restaurants along MacArthur Highway.",
-      "details": "Serving as Eastern Pangasinan's main commercial center, SM City Rosales houses a full food court, specialty coffee shops, bakeries, and family-friendly casual dining restaurants — making it a comfortable dining hub for both locals and expressway travelers.",
+      "details": "Serving as Eastern Pangasinan's main commercial center, SM City Villasis houses a full food court, specialty coffee shops, bakeries, and family-friendly casual dining restaurants — making it a comfortable dining hub for both locals and expressway travelers.",
       "highlights": [
         "Wide selection of Filipino and international casual dining chains",
         "Coffee shops, bakeries, and air-conditioned Food Court seating",
         "Direct access from MacArthur Highway and Carmen bus terminals"
       ],
       "gettingThere": "Situated along MacArthur Highway in Barangay Carmen East, a few minutes from the TPLEX Carmen Exit.",
-      "source": "SM City Rosales / OSM Directory",
-      "image": "../assets/images/landmarks/sm-rosales-bus-hub.jpg",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=SM+City+Rosales+Pangasinan"
+      "source": "SM City Villasis / OSM Directory",
+      "image": "../assets/images/landmarks/sm-villasis-bus-hub.jpg",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=SM+City+Villasis+Pangasinan"
     },
     {
       "id": "poblacion-carinderias",
@@ -175,52 +175,52 @@
       "categoryLabel": "Cafes, Tupig & Dining",
       "barangay": "Poblacion (Zone I–V)",
       "description": "Traditional local eateries around Poblacion serving authentic Ilocano-Pangasinan pinapaitan, sinigang, and lutong-bahay.",
-      "details": "Around the Poblacion zones and public market area, family-run carinderias serve hearty home-cooked Ilocano and Pangasinan fare. Signature staples include pinapaitan, pork sinigang, and fresh agricultural produce sourced from surrounding Rosales barangays.",
+      "details": "Around the Poblacion zones and public market area, family-run carinderias serve hearty home-cooked Ilocano and Pangasinan fare. Signature staples include pinapaitan, pork sinigang, and fresh agricultural produce sourced from surrounding Villasis barangays.",
       "highlights": [
         "Authentic home-style Ilocano and Pangasinan dishes",
         "Fresh morning meals and affordable lutong-bahay options",
         "Walking distance from The Presidencia and Poblacion plaza"
       ],
-      "gettingThere": "Head into Rosales Poblacion (Zones I–V) near the Public Market and Municipal Hall.",
-      "source": "Rosales Local Culinary Traditions",
+      "gettingThere": "Head into Villasis Poblacion (Zones I–V) near the Public Market and Municipal Hall.",
+      "source": "Villasis Local Culinary Traditions",
       "image": "",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rosales+Public+Market+Pangasinan"
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Villasis+Public+Market+Pangasinan"
     },
     {
       "id": "armandos-garden-villas",
       "name": "Armando's Garden Resort & Villas",
       "category": "lodging",
       "categoryLabel": "Hotels & Lodging",
-      "barangay": "Rosales",
+      "barangay": "Villasis",
       "description": "Quiet private resort-style villas and garden accommodations for families and visiting guests.",
-      "details": "Armando's Garden Resort and Villas offers tranquil villa accommodations tucked inside landscaped gardens, suited for guests seeking privacy and a restful stay within Rosales.",
+      "details": "Armando's Garden Resort and Villas offers tranquil villa accommodations tucked inside landscaped gardens, suited for guests seeking privacy and a restful stay within Villasis.",
       "highlights": [
         "Private villa-style accommodations in a garden setting",
         "Peaceful atmosphere suited for families and overnight stays",
         "Within easy reach of Carmen's commercial corridor"
       ],
-      "gettingThere": "Accessible from MacArthur Highway in Rosales; check Google Maps for turn-by-turn directions.",
-      "source": "Traveloka / Trip.com Rosales Listings",
+      "gettingThere": "Accessible from MacArthur Highway in Villasis; check Google Maps for turn-by-turn directions.",
+      "source": "Traveloka / Trip.com Villasis Listings",
       "image": "",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Armandos+Garden+Resort+Rosales+Pangasinan"
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Armandos+Garden+Resort+Villasis+Pangasinan"
     },
     {
       "id": "reddoorz-jj-kaye",
       "name": "RedDoorz @ JJ and Kaye Apartment",
       "category": "lodging",
       "categoryLabel": "Hotels & Lodging",
-      "barangay": "Rosales",
+      "barangay": "Villasis",
       "description": "Accessible budget-friendly apartment lodging for travelers passing through the Eastern Pangasinan corridor.",
-      "details": "RedDoorz @ JJ and Kaye Apartment provides practical, budget-conscious overnight rooms for motorists, visiting relatives, and regional travelers stopping over in Rosales.",
+      "details": "RedDoorz @ JJ and Kaye Apartment provides practical, budget-conscious overnight rooms for motorists, visiting relatives, and regional travelers stopping over in Villasis.",
       "highlights": [
         "Budget-friendly apartment-style rooms",
         "Convenient stopover along the Tarlac–Pangasinan transit corridor",
         "Practical base for visiting Eastern Pangasinan towns"
       ],
-      "gettingThere": "Located in Rosales along local transit routes near Carmen and Poblacion.",
-      "source": "Traveloka Rosales Accommodations",
+      "gettingThere": "Located in Villasis along local transit routes near Carmen and Poblacion.",
+      "source": "Traveloka Villasis Accommodations",
       "image": "",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=RedDoorz+JJ+and+Kaye+Rosales+Pangasinan"
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=RedDoorz+JJ+and+Kaye+Villasis+Pangasinan"
     },
     {
       "id": "carmen-transit-inns",
@@ -236,9 +236,9 @@
         "Flexible short-stay and family room options"
       ],
       "gettingThere": "Centered around Barangays Carmen East, Carmen West, and Poblacion.",
-      "source": "Rosales Local Business Directory",
-      "image": "../assets/images/landmarks/tplex-rosales-interchange.jpg",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotels+near+Carmen+Rosales+Pangasinan"
+      "source": "Villasis Local Business Directory",
+      "image": "../assets/images/landmarks/tplex-villasis-interchange.jpg",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotels+near+Carmen+Villasis+Pangasinan"
     },
     {
       "id": "the-presidencia",
@@ -246,17 +246,17 @@
       "category": "heritage",
       "categoryLabel": "Cultural & Heritage Sites",
       "barangay": "Brgy. Zone I (Poblacion)",
-      "description": "Historic 1924 municipal civic building in Poblacion, preserved as the seat of LGU Rosales governance.",
-      "details": "Completed in 1924, The Presidencia is the historic Municipal Hall of Rosales in Barangay Zone I (Poblacion). Renovated and preserved during the administration of Mayor Ricardo V. Revita (2004–2013), the heritage civic landmark continues to house key municipal offices including the Office of the Mayor, Civil Registrar, and Treasury.",
+      "description": "Historic 1924 municipal civic building in Poblacion, preserved as the seat of LGU Villasis governance.",
+      "details": "Completed in 1924, The Presidencia is the historic Municipal Hall of Villasis in Barangay Zone I (Poblacion). Renovated and preserved during the administration of Mayor Ricardo V. Revita (2004–2013), the heritage civic landmark continues to house key municipal offices including the Office of the Mayor, Civil Registrar, and Treasury.",
       "highlights": [
-        "Built in 1924 as Rosales's American-era municipal hall",
+        "Built in 1924 as Villasis's American-era municipal hall",
         "Preserved civic architecture facing the town plaza",
-        "Active seat of LGU Rosales public services and governance"
+        "Active seat of LGU Villasis public services and governance"
       ],
-      "gettingThere": "Located in Barangay Zone I (Poblacion), beside St. Anthony of Padua Parish and Robert B. Estrella Stadium.",
-      "source": "Municipality of Rosales Historical Records",
+      "gettingThere": "Located in Barangay Zone I (Poblacion), beside St. Anthony of Padua Parish and Villasis Civic Stadium.",
+      "source": "Municipality of Villasis Historical Records",
       "image": "../assets/images/landmarks/welcome-marker.jpg",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rosales+Municipal+Hall+Pangasinan"
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Villasis+Municipal+Hall+Pangasinan"
     },
     {
       "id": "st-anthony-parish",
@@ -264,7 +264,7 @@
       "category": "heritage",
       "categoryLabel": "Cultural & Heritage Sites",
       "barangay": "Brgy. Zone I (Poblacion)",
-      "description": "Historic Poblacion church beside The Presidencia and heart of Rosales's annual June 13 Patronal Fiesta.",
+      "description": "Historic Poblacion church beside The Presidencia and heart of Villasis's annual June 13 Patronal Fiesta.",
       "details": "St. Anthony of Padua Parish Church stands at the spiritual center of Poblacion beside The Presidencia. Every June 13, Rosalians gather here for the annual Patronal Fiesta honoring St. Anthony of Padua, the town's titular patron saint.",
       "highlights": [
         "Centerpiece of the annual June 13 Patronal Fiesta",
@@ -272,9 +272,9 @@
         "Quiet sanctuary with decades of local parish heritage"
       ],
       "gettingThere": "Situated in Barangay Zone I (Poblacion), directly accessible via Poblacion main roads.",
-      "source": "Rosales Parish & Cultural Calendar",
+      "source": "Villasis Parish & Cultural Calendar",
       "image": "../assets/images/landmarks/st-anthony-church.jpg",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Saint+Anthony+of+Padua+Parish+Church+Rosales+Pangasinan"
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Saint+Anthony+of+Padua+Parish+Church+Villasis+Pangasinan"
     },
     {
       "id": "carmen-bridge-1939",
@@ -282,62 +282,62 @@
       "category": "heritage",
       "categoryLabel": "Cultural & Heritage Sites",
       "barangay": "Brgy. Carmen West",
-      "description": "Historic 1939 bridge spanning the Agno River along MacArthur Highway connecting Rosales to Villasis.",
-      "details": "Completed in 1939 across the mighty Agno River, Carmen Bridge established Rosales as Eastern Pangasinan's premier transport crossroads. Linking Barangay Carmen West to neighboring Villasis along MacArthur Highway, the crossing remains an iconic regional landmark.",
+      "description": "Historic 1939 bridge spanning the Agno River along MacArthur Highway connecting Villasis to Villasis.",
+      "details": "Completed in 1939 across the mighty Agno River, Carmen Bridge established Villasis as Eastern Pangasinan's premier transport crossroads. Linking Barangay Carmen West to neighboring Villasis along MacArthur Highway, the crossing remains an iconic regional landmark.",
       "highlights": [
         "Historic 1939 river crossing over the Agno River",
-        "Vital MacArthur Highway link between Rosales and Villasis",
+        "Vital MacArthur Highway link between Villasis and Villasis",
         "Flanked by Carmen's famous charcoal-grilled tupig stalls"
       ],
       "gettingThere": "Follow MacArthur Highway north through Barangay Carmen West to the Agno River crossing.",
-      "source": "Rosales Historical & Infrastructure Records",
+      "source": "Villasis Historical & Infrastructure Records",
       "image": "../assets/images/landmarks/carmen-bridge-tupig.jpg",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=15.88785,120.5944"
     },
     {
       "id": "f-sionil-jose-heritage",
-      "name": "F. Sionil José / Rosales Saga Heritage",
+      "name": "F. Sionil José / Villasis Saga Heritage",
       "category": "heritage",
       "categoryLabel": "Cultural & Heritage Sites",
       "barangay": "Brgy. Cabugawan",
-      "description": "Birthplace of National Artist for Literature F. Sionil José (1924–2022), whose five-novel Rosales Saga immortalized the town.",
-      "details": "National Artist for Literature Francisco Sionil José was born in Barrio Cabugawan, Rosales on December 3, 1924. His acclaimed five-novel epic — The Rosales Saga (Po-on, Tree, My Brother My Executioner, The Pretenders, and Mass) — drew directly from the town's history, Ilocano migration, and rural life, placing Rosales permanently on the world literary map.",
+      "description": "Birthplace of National Artist for Literature F. Sionil José (1924–2022), whose five-novel Villasis Saga immortalized the town.",
+      "details": "National Artist for Literature Francisco Sionil José was born in Barrio Cabugawan, Villasis on December 3, 1924. His acclaimed five-novel epic — The Villasis Saga (Po-on, Tree, My Brother My Executioner, The Pretenders, and Mass) — drew directly from the town's history, Ilocano migration, and rural life, placing Villasis permanently on the world literary map.",
       "highlights": [
         "Birthplace of Philippine National Artist F. Sionil José (1924–2022)",
-        "Setting of the internationally acclaimed five-novel Rosales Saga",
+        "Setting of the internationally acclaimed five-novel Villasis Saga",
         "Honors Ilocano-Pangasinan heritage in Barrio Cabugawan"
       ],
       "gettingThere": "Barangay Cabugawan lies east of Poblacion along local barangay roads.",
       "source": "National Commission for Culture and the Arts (NCCA)",
       "image": "",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cabugawan+Rosales+Pangasinan"
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cabugawan+Villasis+Pangasinan"
     },
     {
-      "id": "sm-city-rosales",
-      "name": "SM City Rosales & Carmen Bus Hub",
+      "id": "sm-city-villasis",
+      "name": "SM City Villasis & Carmen Bus Hub",
       "category": "shopping",
       "categoryLabel": "Commercial & Retail Hubs",
       "barangay": "Brgy. Carmen East",
       "description": "Pangasinan's first SM supermall (opened 2008) and major provincial bus transit hub serving Eastern Pangasinan.",
-      "details": "Opened in 2008 in Barangay Carmen East, SM City Rosales was the first SM Supermall in the Province of Pangasinan. Together with nearby provincial bus stops serving Manila, Baguio, and Ilocos routes, it anchors Rosales's status as a regional retail and transport hub.",
+      "details": "Opened in 2008 in Barangay Carmen East, SM City Villasis was the first SM Supermall in the Province of Pangasinan. Together with nearby provincial bus stops serving Manila, Baguio, and Ilocos routes, it anchors Villasis's status as a regional retail and transport hub.",
       "highlights": [
         "First SM Supermall in the Province of Pangasinan (2008)",
         "Supermarket, department store, cinema, dining, and banking services",
         "Major provincial bus stopover along MacArthur Highway"
       ],
       "gettingThere": "Located directly along MacArthur Highway in Barangay Carmen East near the TPLEX exit.",
-      "source": "Municipality of Rosales Economic Profile",
-      "image": "../assets/images/landmarks/sm-rosales-bus-hub.jpg",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=SM+City+Rosales+Pangasinan"
+      "source": "Municipality of Villasis Economic Profile",
+      "image": "../assets/images/landmarks/sm-villasis-bus-hub.jpg",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=SM+City+Villasis+Pangasinan"
     },
     {
       "id": "tplex-carmen-gateway",
-      "name": "TPLEX Rosales / Carmen Interchange",
+      "name": "TPLEX Villasis / Carmen Interchange",
       "category": "shopping",
       "categoryLabel": "Commercial & Retail Hubs",
       "barangay": "Brgy. Tomana / Carmen",
-      "description": "Strategic expressway gateway opened in 2013 linking Rosales directly to Metro Manila, Tarlac, La Union, and Baguio.",
-      "details": "Opened in 2013 as part of the Tarlac–Pangasinan–La Union Expressway (TPLEX), the Rosales/Carmen Interchange connects Eastern Pangasinan directly to Central Luzon and Metro Manila via NLEX and SCTEX, dramatically cutting travel times for commerce and tourism.",
+      "description": "Strategic expressway gateway opened in 2013 linking Villasis directly to Metro Manila, Tarlac, La Union, and Baguio.",
+      "details": "Opened in 2013 as part of the Tarlac–Pangasinan–La Union Expressway (TPLEX), the Villasis/Carmen Interchange connects Eastern Pangasinan directly to Central Luzon and Metro Manila via NLEX and SCTEX, dramatically cutting travel times for commerce and tourism.",
       "highlights": [
         "Direct high-speed expressway link to Metro Manila, Tarlac, and La Union",
         "Feeds directly into Carmen's commercial and dining corridor",
@@ -345,8 +345,8 @@
       ],
       "gettingThere": "Accessible via the TPLEX Carmen Exit connecting to MacArthur Highway.",
       "source": "DPWH / TPLEX Regional Corridor Records",
-      "image": "../assets/images/landmarks/tplex-rosales-interchange.jpg",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=TPLEX+Carmen+Exit+Rosales+Pangasinan"
+      "image": "../assets/images/landmarks/tplex-villasis-interchange.jpg",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=TPLEX+Carmen+Exit+Villasis+Pangasinan"
     },
     {
       "id": "carmen-talipapa",
@@ -362,45 +362,45 @@
         "Convenient stop for household staples and local snacks"
       ],
       "gettingThere": "Located in Barangay Carmen along local access roads off MacArthur Highway.",
-      "source": "Rosales Local Commerce / OSM",
+      "source": "Villasis Local Commerce / OSM",
       "image": "",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Carmen+Public+Market+Rosales+Pangasinan"
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Carmen+Public+Market+Villasis+Pangasinan"
     },
     {
-      "id": "robert-estrella-stadium",
-      "name": "Robert B. Estrella Stadium",
+      "id": "robert-Villasis Civic-stadium",
+      "name": "Villasis Civic Stadium",
       "category": "activities",
       "categoryLabel": "Activities & Recreation",
       "barangay": "Poblacion",
       "description": "Premier municipal sports complex and civic arena hosting athletic meets, festivals, and community programs.",
-      "details": "Located in Poblacion near The Presidencia, the Robert B. Estrella Stadium serves as Rosales's primary sports and civic events venue — hosting regional athletic meets, town fiesta celebrations, graduations, and community fitness activities.",
+      "details": "Located in Poblacion near The Presidencia, the Villasis Civic Stadium serves as Villasis's primary sports and civic events venue — hosting regional athletic meets, town fiesta celebrations, graduations, and community fitness activities.",
       "highlights": [
         "Track and field oval for morning walks and athletic training",
         "Host venue for regional school meets and municipal festivals",
         "Central location in Poblacion beside the Municipal Hall"
       ],
-      "gettingThere": "Right in Rosales Poblacion near The Presidencia.",
-      "source": "Municipality of Rosales Civic Profile",
+      "gettingThere": "Right in Villasis Poblacion near The Presidencia.",
+      "source": "Municipality of Villasis Civic Profile",
       "image": "",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Robert+Estrella+Stadium+Rosales+Pangasinan"
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Robert+Villasis Civic+Stadium+Villasis+Pangasinan"
     },
     {
       "id": "sm-timezone-cinema",
-      "name": "Timezone & SM Cinema Rosales",
+      "name": "Timezone & SM Cinema Villasis",
       "category": "activities",
       "categoryLabel": "Activities & Recreation",
       "barangay": "Brgy. Carmen East",
-      "description": "Indoor family recreation, arcade games, bowling, and movie theaters inside SM City Rosales.",
-      "details": "For indoor leisure on hot afternoons or rainy days, SM City Rosales offers SM Cinema theaters alongside Timezone's arcade games and family entertainment zone in Barangay Carmen East.",
+      "description": "Indoor family recreation, arcade games, bowling, and movie theaters inside SM City Villasis.",
+      "details": "For indoor leisure on hot afternoons or rainy days, SM City Villasis offers SM Cinema theaters alongside Timezone's arcade games and family entertainment zone in Barangay Carmen East.",
       "highlights": [
         "Modern movie theaters showing current local and international films",
         "Timezone arcade games and family entertainment",
         "Full mall amenities, parking, and nearby dining"
       ],
-      "gettingThere": "Inside SM City Rosales along MacArthur Highway, Barangay Carmen East.",
-      "source": "SM City Rosales Directory",
-      "image": "../assets/images/landmarks/sm-rosales-bus-hub.jpg",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=SM+City+Rosales+Pangasinan"
+      "gettingThere": "Inside SM City Villasis along MacArthur Highway, Barangay Carmen East.",
+      "source": "SM City Villasis Directory",
+      "image": "../assets/images/landmarks/sm-villasis-bus-hub.jpg",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=SM+City+Villasis+Pangasinan"
     },
     {
       "id": "acop-cycling-loop",
@@ -415,10 +415,10 @@
         "Scenic views of Pangasinan rice fields and Acop Dam",
         "Great sunrise ride starting from Poblacion or Carmen"
       ],
-      "gettingThere": "Begin from Poblacion Rosales heading east toward Barangay Acop.",
+      "gettingThere": "Begin from Poblacion Villasis heading east toward Barangay Acop.",
       "source": "Eastern Pangasinan Cycling & Outdoor Routes",
       "image": "../assets/images/landmarks/acop-lake.jpg",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Acop+Rosales+Pangasinan"
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Acop+Villasis+Pangasinan"
     },
     {
       "id": "carmen-tinapa-otop",
@@ -426,26 +426,26 @@
       "category": "products",
       "categoryLabel": "Delicacies & Local Products",
       "barangay": "Brgy. Carmen West",
-      "description": "Rosales's official One Town, One Product (OTOP) with over 50 years of fish-smoking tradition and its own June Tinapa Festival.",
-      "details": "Smoked fish (tinapa) centered in Barangay Carmen West is Rosales's official One Town, One Product (OTOP) and a cornerstone livelihood for over 50 years. Celebrated every June during the annual Tinapa Festival, Carmen's export-quality smoked fish draws early-morning buyers and pasalubong travelers from across Luzon.",
+      "description": "Villasis's official One Town, One Product (OTOP) with over 50 years of fish-smoking tradition and its own June Tinapa Festival.",
+      "details": "Smoked fish (tinapa) centered in Barangay Carmen West is Villasis's official One Town, One Product (OTOP) and a cornerstone livelihood for over 50 years. Celebrated every June during the annual Tinapa Festival, Carmen's export-quality smoked fish draws early-morning buyers and pasalubong travelers from across Luzon.",
       "highlights": [
-        "Official One Town, One Product (OTOP) of Rosales, Pangasinan",
+        "Official One Town, One Product (OTOP) of Villasis, Pangasinan",
         "Over 50 years of traditional fish-smoking heritage in Brgy. Carmen West",
-        "Celebrated annually every June during the Rosales Tinapa Festival"
+        "Celebrated annually every June during the Villasis Tinapa Festival"
       ],
       "gettingThere": "Located in Barangay Carmen West near Carmen Bridge and MacArthur Highway.",
       "source": "Province of Pangasinan / Manila Bulletin",
       "image": "../assets/images/landmarks/carmen-bridge-tupig.jpg",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Carmen+West+Rosales+Pangasinan"
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Carmen+West+Villasis+Pangasinan"
     },
     {
-      "id": "rosales-tupig-delicacy",
+      "id": "villasis-tupig-delicacy",
       "name": "Charcoal-Grilled Tupig",
       "category": "products",
       "categoryLabel": "Delicacies & Local Products",
       "barangay": "Brgy. Carmen West",
       "description": "Signature Pangasinan delicacy of ground glutinous rice, coconut strips, and sugar wrapped in banana leaves and grilled over hot charcoal.",
-      "details": "Along MacArthur Highway approaching Carmen Bridge, roadside stalls grill fresh tupig throughout the day. Made from ground glutinous rice, coconut milk, coconut strips, and muscovado sugar wrapped in wilted banana leaves, it is Rosales's most sought-after warm pasalubong snack.",
+      "details": "Along MacArthur Highway approaching Carmen Bridge, roadside stalls grill fresh tupig throughout the day. Made from ground glutinous rice, coconut milk, coconut strips, and muscovado sugar wrapped in wilted banana leaves, it is Villasis's most sought-after warm pasalubong snack.",
       "highlights": [
         "Prepared fresh over charcoal along the Carmen Bridge corridor",
         "Traditional blend of glutinous rice, coconut strips, and muscovado",
@@ -454,43 +454,43 @@
       "gettingThere": "Sold along MacArthur Highway in Barangay Carmen West on the approach to Carmen Bridge.",
       "source": "Province of Pangasinan Cultural Profile",
       "image": "../assets/images/landmarks/carmen-bridge-tupig.jpg",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Carmen+Bridge+Rosales+Pangasinan"
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Carmen+Bridge+Villasis+Pangasinan"
     },
     {
-      "id": "rosales-patupat",
+      "id": "villasis-patupat",
       "name": "Patupat (Woven-Leaf Rice Delicacy)",
       "category": "products",
       "categoryLabel": "Delicacies & Local Products",
-      "barangay": "Rosales Markets",
+      "barangay": "Villasis Markets",
       "description": "Traditional Pangasinan sticky rice delicacy wrapped in woven coconut leaves and sold in local markets.",
-      "details": "Patupat is a classic Pangasinan kakanin prepared by packing glutinous rice into small hand-woven coconut-leaf pouches and simmering them in sweet syrup. Sold fresh in local Rosales public markets and nearby kakanin stalls, it pairs naturally with morning coffee.",
+      "details": "Patupat is a classic Pangasinan kakanin prepared by packing glutinous rice into small hand-woven coconut-leaf pouches and simmering them in sweet syrup. Sold fresh in local Villasis public markets and nearby kakanin stalls, it pairs naturally with morning coffee.",
       "highlights": [
         "Hand-woven coconut-leaf pouches filled with sweet glutinous rice",
         "Traditional Pangasinan kakanin staple in local public markets",
         "Popular morning treat and hometown pasalubong"
       ],
-      "gettingThere": "Available at Rosales Public Market in Poblacion and Carmen market stalls.",
-      "source": "Rosales Local Culinary & Market Records",
+      "gettingThere": "Available at Villasis Public Market in Poblacion and Carmen market stalls.",
+      "source": "Villasis Local Culinary & Market Records",
       "image": "",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rosales+Public+Market+Pangasinan"
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Villasis+Public+Market+Pangasinan"
     },
     {
-      "id": "rosales-palay-rice",
-      "name": "Rosales Palay & Local Rice Produce",
+      "id": "villasis-palay-rice",
+      "name": "Villasis Palay & Local Rice Produce",
       "category": "products",
       "categoryLabel": "Delicacies & Local Products",
       "barangay": "Acop / Cabugawan / Guiling",
-      "description": "Core agricultural rice harvest across Rosales's fertile plains supporting Eastern Pangasinan's grain trade.",
-      "details": "As an agricultural junction in Pangasinan's breadbasket, Rosales produces substantial harvests of palay (rice) across rural barangays such as Acop, Cabugawan, Guiling, and Tumana. Local rice mills and market traders supply households and regional buyers across Pangasinan and Tarlac.",
+      "description": "Core agricultural rice harvest across Villasis's fertile plains supporting Eastern Pangasinan's grain trade.",
+      "details": "As an agricultural junction in Pangasinan's breadbasket, Villasis produces substantial harvests of palay (rice) across rural barangays such as Acop, Cabugawan, Guiling, and Tumana. Local rice mills and market traders supply households and regional buyers across Pangasinan and Tarlac.",
       "highlights": [
-        "Primary agricultural driver across Rosales's 37 barangays",
+        "Primary agricultural driver across Villasis's 37 barangays",
         "Freshly milled Pangasinan rice sold in Poblacion and Carmen markets",
         "Supported by local irrigation networks and farming cooperatives"
       ],
-      "gettingThere": "Purchased in bulk or retail at Carmen Talipapa and Rosales Public Market.",
-      "source": "Municipality of Rosales Agricultural Profile",
+      "gettingThere": "Purchased in bulk or retail at Carmen Talipapa and Villasis Public Market.",
+      "source": "Municipality of Villasis Agricultural Profile",
       "image": "../assets/images/landmarks/acop-lake.jpg",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rosales+Public+Market+Pangasinan"
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Villasis+Public+Market+Pangasinan"
     },
     {
       "id": "acop-chopping-boards",
@@ -505,10 +505,10 @@
         "Vital rural livelihood in Barangay Acop",
         "Durable local craftsmanship built from seasoned wood"
       ],
-      "gettingThere": "Travel east from Poblacion Rosales along the Barangay Acop road.",
-      "source": "Municipality of Rosales Barangay Profile",
+      "gettingThere": "Travel east from Poblacion Villasis along the Barangay Acop road.",
+      "source": "Municipality of Villasis Barangay Profile",
       "image": "",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Acop+Rosales+Pangasinan"
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Acop+Villasis+Pangasinan"
     },
     {
       "id": "acop-charcoal-craft",
@@ -517,16 +517,16 @@
       "categoryLabel": "Delicacies & Local Products",
       "barangay": "Brgy. Acop",
       "description": "Rural Barangay Acop livelihood producing cooking charcoal that fuels local households, tupig grills, and tinapa smokers.",
-      "details": "Alongside its woodcraft and chopping board industry, Barangay Acop sustains traditional charcoal production — supplying clean-burning cooking fuel used across Rosales households as well as Carmen's roadside tupig grills and fish-smoking kilns.",
+      "details": "Alongside its woodcraft and chopping board industry, Barangay Acop sustains traditional charcoal production — supplying clean-burning cooking fuel used across Villasis households as well as Carmen's roadside tupig grills and fish-smoking kilns.",
       "highlights": [
         "Secondary cottage industry in Barangay Acop",
         "Supports local food vendors including tupig and tinapa producers",
-        "Distributed through local Rosales markets and barangay traders"
+        "Distributed through local Villasis markets and barangay traders"
       ],
-      "gettingThere": "Situated in Barangay Acop east of Poblacion Rosales.",
-      "source": "Municipality of Rosales Economic & Barangay Profile",
+      "gettingThere": "Situated in Barangay Acop east of Poblacion Villasis.",
+      "source": "Municipality of Villasis Economic & Barangay Profile",
       "image": "",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Acop+Rosales+Pangasinan"
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Acop+Villasis+Pangasinan"
     }
   ]
 }

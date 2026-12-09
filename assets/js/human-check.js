@@ -1,5 +1,5 @@
 /**
- * BetterRosales First-Visit Human Verification Gate ("I am not a robot")
+ * BetterVillasis First-Visit Human Verification Gate ("I am not a robot")
  * Lightweight, accessible, zero-dependency anti-bot check that:
  *   - Runs once per browser session (persisted in sessionStorage)
  *   - Skips search-engine crawlers (Googlebot, Bingbot, etc.) so SEO indexing is unaffected
@@ -9,7 +9,7 @@
 (function () {
   'use strict';
 
-  const SESSION_KEY = 'betterrosales_human_verified';
+  const SESSION_KEY = 'bettervillasis_human_verified';
   const CRAWLER_RE = /bot|crawler|spider|crawling|lighthouse|pagespeed|slurp|mediapartners/i;
 
   function isCrawler() {
@@ -57,11 +57,11 @@
       '<div class="hc-head">' +
       '<span class="hc-shield"><i class="bi bi-shield-lock-fill" aria-hidden="true"></i></span>' +
       '<div>' +
-      '<span class="hc-kicker">BetterRosales.org Security</span>' +
+      '<span class="hc-kicker">BetterVillasis.org Security</span>' +
       '<h2 id="hc-title">Verify you are human</h2>' +
       '</div>' +
       '</div>' +
-      '<p class="hc-desc">Before entering the BetterRosales civic portal, please complete this quick check to help protect municipal resources from automated bots.</p>' +
+      '<p class="hc-desc">Before entering the BetterVillasis civic portal, please complete this quick check to help protect municipal resources from automated bots.</p>' +
       '<form id="hc-form" class="hc-form" novalidate>' +
       '<input type="text" id="hc-hp" name="website" tabindex="-1" autocomplete="off" class="hc-hp" aria-hidden="true" />' +
       '<label class="hc-robot-box">' +
@@ -75,10 +75,10 @@
       '</div>' +
       '<div id="hc-error" class="hc-error" role="alert" hidden></div>' +
       '<button type="submit" id="hc-submit" class="hc-submit">' +
-      '<i class="bi bi-check-circle-fill" aria-hidden="true"></i> Continue to BetterRosales' +
+      '<i class="bi bi-check-circle-fill" aria-hidden="true"></i> Continue to BetterVillasis' +
       '</button>' +
       '</form>' +
-      '<p class="hc-foot"><i class="bi bi-lock-fill" aria-hidden="true"></i> Official Civic Portal · Rosales, Pangasinan</p>' +
+      '<p class="hc-foot"><i class="bi bi-lock-fill" aria-hidden="true"></i> Official Civic Portal · Villasis, Pangasinan</p>' +
       '</div>';
 
     document.body.appendChild(overlay);

@@ -19,7 +19,7 @@ let opentype = null;
 try {
   opentype = require('opentype.js');
 } catch (_) {
-  const siblingMod = path.resolve(__dirname, '..', '..', '..', 'betterrosales', 'node_modules', 'opentype.js');
+  const siblingMod = path.resolve(__dirname, '..', '..', '..', 'bettervillasis', 'node_modules', 'opentype.js');
   if (fs.existsSync(siblingMod)) {
     opentype = require(siblingMod);
   }

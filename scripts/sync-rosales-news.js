@@ -3,7 +3,7 @@ const https = require('https');
 const path = require('path');
 
 const RSS_URL =
-  'https://news.google.com/rss/search?q=%22Rosales%2C+Pangasinan%22+OR+%22Rosales+Pangasinan%22&hl=en-PH&gl=PH&ceid=PH:en';
+  'https://news.google.com/rss/search?q=%22Villasis%2C+Pangasinan%22+OR+%22Villasis+Pangasinan%22&hl=en-PH&gl=PH&ceid=PH:en';
 
 function decodeEntities(str) {
   return String(str || '')
@@ -21,7 +21,7 @@ function stripCdata(str) {
 
 https.get(
   RSS_URL,
-  { headers: { 'User-Agent': 'BetterRosales-NewsSync/1.0' } },
+  { headers: { 'User-Agent': 'BetterVillasis-NewsSync/1.0' } },
   (res) => {
     let xml = '';
     res.on('data', (c) => (xml += c));
@@ -59,7 +59,7 @@ https.get(
       items.sort((a, b) => String(b.pubDate).localeCompare(String(a.pubDate)));
       const top = items.slice(0, 12);
       const out = {
-        query: 'Rosales, Pangasinan',
+        query: 'Villasis, Pangasinan',
         fetchedAt: new Date().toISOString(),
         headlines: top,
       };

@@ -663,9 +663,9 @@ const translations = {
     'a11y-all-functionality-available-using-only-a-keyboard':
       'All functionality available using only a keyboard.',
     'a11y-all-images-have-descriptive-alt-text': 'All images have descriptive alt text.',
-    'a11y-better-solano-is-committed-to-ensuring-digital':
+    'a11y-better-villasis-is-committed-to-ensuring-digital':
       'BetterVillasis is committed to ensuring digital accessibility for people with disabilities. We are continually improving the user experience for everyone and applying the relevant accessibility standards.',
-    'a11y-better-solano-is-committed-to-ensuring-that-our':
+    'a11y-better-villasis-is-committed-to-ensuring-that-our':
       'BetterVillasis is committed to ensuring that our digital services are accessible to all citizens, regardless of ability. We view accessibility not as a feature, but as a fundamental right.',
     'a11y-blgf-portal': 'BLGF Portal',
     'a11y-business': 'Business',
@@ -677,7 +677,7 @@ const translations = {
     'a11y-conformant': 'Conformant',
     'a11y-css3': 'CSS3',
     'a11y-education': 'Education',
-    'a11y-empowering-the-people-of-solano-with-transparent':
+    'a11y-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'a11y-environment': 'Environment',
     'a11y-freedom-of-information': 'Freedom of Information',
@@ -690,11 +690,11 @@ const translations = {
     'a11y-javascript': 'JavaScript',
     'a11y-keyboard-navigation': 'Keyboard Navigation',
     'a11y-last-updated-november-29-2025': 'Last updated: November 29, 2025',
-    'a11y-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'a11y-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'a11y-meets-wcag-aa-contrast-requirements': 'Meets WCAG AA contrast requirements.',
     'a11y-no-time-limits': 'No Time Limits',
     'a11y-no-time-limits-on-reading-or-interacting': 'No time limits on reading or interacting.',
-    'a11y-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'a11y-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'a11y-open-data-philippines': 'Open Data Philippines',
     'a11y-ordinance-framework': 'Ordinance Framework',
     'a11y-privacy-policy': 'Privacy Policy',
@@ -774,7 +774,7 @@ const translations = {
     'acct-dtr-leave-forms-ot-authorization': 'DTR, Leave forms, OT authorization',
     'acct-duration': 'Duration',
     'acct-education': 'Education',
-    'acct-empowering-the-people-of-solano-with-transparent':
+    'acct-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'acct-environment': 'Environment',
     'acct-evangeline-b-ramos': 'Evangeline B. Ramos',
@@ -798,20 +798,20 @@ const translations = {
     'acct-jocelyn-l-gatan': 'Jocelyn L. Gatan',
     'acct-key-personnel-handling-accounting-services': 'Key personnel handling accounting services',
     'acct-legislative': 'Legislative',
-    'acct-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'acct-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'acct-location': 'Location',
     'acct-mary-jane-c-salvador': 'Mary Jane C. Salvador',
     'acct-mun-accounting': 'Mun. Accounting',
     'acct-municipal-accountant': 'Municipal Accountant',
     'acct-municipal-accounting-office': 'Municipal Accounting Office',
-    'acct-municipal-accounting-office-municipal-hall-solano':
+    'acct-municipal-accounting-office-municipal-hall-villasis':
       'Municipal Accounting Office, Municipal Hall, Villasis, Pangasinan',
     'acct-municipal-hall': 'Municipal Hall',
     'acct-obligation-request-obr': 'Obligation Request (ObR)',
     'acct-office': 'Office',
     'acct-office-information': 'Office Information',
     'acct-office-personnel': 'Office Personnel',
-    'acct-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'acct-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'acct-ongoing': 'Ongoing',
     'acct-open-data-philippines': 'Open Data Philippines',
     'acct-ordinance-framework': 'Ordinance Framework',
@@ -907,15 +907,15 @@ const translations = {
     'agri-cmci-dti-portal': 'CMCI DTI Portal',
     'agri-contribute-code-with-us': 'Contribute code with us',
     'agri-education': 'Education',
-    'agri-empowering-the-people-of-solano-with-transparent':
+    'agri-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'agri-environment': 'Environment',
     'agri-freedom-of-information': 'Freedom of Information',
     'agri-health': 'Health',
     'agri-home': 'Home',
     'agri-infrastructure': 'Infrastructure',
-    'agri-lgu-solano-facebook': 'LGU Villasis Facebook',
-    'agri-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'agri-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'agri-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'agri-open-data-philippines': 'Open Data Philippines',
     'agri-ordinance-framework': 'Ordinance Framework',
     'agri-privacy-policy': 'Privacy Policy',
@@ -950,7 +950,7 @@ const translations = {
       'Appraisal and valuation of real properties for taxation purposes',
     'assessor-assessors-staff-will-conduct-onsite-inspection':
       "Assessor's staff will conduct on-site inspection and measurement of the property.",
-    'assessor-assessorsolanogovph': 'assessor@villasis.gov.ph',
+    'assessor-assessorvillasisgovph': 'assessor@villasis.gov.ph',
     'assessor-availability': 'Availability',
     'assessor-blgf-portal': 'BLGF Portal',
     'assessor-bring-original-documents': 'Bring original documents',
@@ -977,7 +977,7 @@ const translations = {
     'assessor-duplicate-copy': 'Duplicate Copy',
     'assessor-education': 'Education',
     'assessor-email': 'Email',
-    'assessor-empowering-the-people-of-solano-with-transparent':
+    'assessor-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'assessor-environment': 'Environment',
     'assessor-fee': 'Fee',
@@ -1005,14 +1005,14 @@ const translations = {
     'assessor-land-reclassification': 'Land Reclassification',
     'assessor-land-reclassification-changes-the-category-of':
       'Land reclassification changes the category of land for assessment purposes, which affects the applicable assessment level and tax rate.',
-    'assessor-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'assessor-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'assessor-lis-pendens': 'Lis Pendens',
     'assessor-list-of-all-properties-declared-under-a-persons':
       "List of all properties declared under a person's name.",
     'assessor-location': 'Location',
     'assessor-mortgage-annotation': 'Mortgage Annotation',
     'assessor-municipal-assessors-office': "Municipal Assessor's Office",
-    'assessor-municipal-hall-ground-floor-solano-pangasinan':
+    'assessor-municipal-hall-ground-floor-villasis-pangasinan':
       'Municipal Hall, Ground Floor Villasis, Pangasinan 3708',
     'assessor-new-owner': 'New Owner',
     'assessor-new-tax-declaration': 'New Tax Declaration',
@@ -1025,7 +1025,7 @@ const translations = {
     'assessor-office-hours': 'Office Hours',
     'assessor-official-copy-of-tax-declaration-for-legal-and':
       'Official copy of tax declaration for legal and banking purposes.',
-    'assessor-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'assessor-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'assessor-open-data-philippines': 'Open Data Philippines',
     'assessor-ordinance-framework': 'Ordinance Framework',
     'assessor-ownercreditor': 'Owner/Creditor',
@@ -1124,7 +1124,7 @@ const translations = {
     'bc-death-certificate': 'Death Certificate',
     'bc-documents-needed-for-your-application': 'Documents needed for your application',
     'bc-education': 'Education',
-    'bc-empowering-the-people-of-solano-with-transparent':
+    'bc-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'bc-environment': 'Environment',
     'bc-fee': 'Fee',
@@ -1144,13 +1144,13 @@ const translations = {
     'bc-legislative': 'Legislative',
     'bc-local-civil-registrar': 'Local Civil Registrar',
     'bc-marriage-certificate': 'Marriage Certificate',
-    'bc-municipal-hall-2nd-floor-solano-pangasinan':
+    'bc-municipal-hall-2nd-floor-villasis-pangasinan':
       'Municipal Hall, 2nd Floor Villasis, Pangasinan',
     'bc-need-help': 'Need Help?',
     'bc-office-information': 'Office Information',
     'bc-official-certified-copy-of-birth-certificate':
       'Official certified copy of birth certificate registered in Villasis',
-    'bc-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'bc-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'bc-open-data-philippines': 'Open Data Philippines',
     'bc-ordinance-framework': 'Ordinance Framework',
     'bc-ownerrepresentative': 'Owner/Representative',
@@ -1209,7 +1209,7 @@ const translations = {
     'biz-cmci-dti-portal': 'CMCI DTI Portal',
     'biz-contribute-code-with-us': 'Contribute code with us',
     'biz-education': 'Education',
-    'biz-empowering-the-people-of-solano-with-transparent':
+    'biz-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'biz-environment': 'Environment',
     'biz-freedom-of-information': 'Freedom of Information',
@@ -1218,13 +1218,13 @@ const translations = {
       'Hog, cattle, goat, and carabao slaughter with meat inspection services',
     'biz-home': 'Home',
     'biz-infrastructure': 'Infrastructure',
-    'biz-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'biz-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'biz-market-clearance-entrance-fees-vendor-services':
       'Market clearance, entrance fees, vendor services, and CTC issuance',
     'biz-new-business-application': 'New Business Application',
     'biz-new-permits-renewals-mayors-clearance-and-other':
       "New permits, renewals, Mayor's clearance, and other business permits",
-    'biz-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'biz-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'biz-open-data-philippines': 'Open Data Philippines',
     'biz-ordinance-framework': 'Ordinance Framework',
     'biz-privacy-policy': 'Privacy Policy',
@@ -1305,7 +1305,7 @@ const translations = {
     'bpl-duly-accomplished-application-form': 'Duly accomplished Application Form',
     'bpl-duration': 'Duration',
     'bpl-education': 'Education',
-    'bpl-empowering-the-people-of-solano-with-transparent':
+    'bpl-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'bpl-environment': 'Environment',
     'bpl-fee': 'Fee',
@@ -1340,7 +1340,7 @@ const translations = {
       'Late renewal incurs 25% surcharge + 2% monthly interest',
     'bpl-legislative': 'Legislative',
     'bpl-letter-of-intent': 'Letter of Intent',
-    'bpl-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'bpl-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'bpl-licensing-officer': 'Licensing Officer',
     'bpl-list-of-activitiesprogram': 'List of activities/program',
     'bpl-location': 'Location',
@@ -1362,7 +1362,7 @@ const translations = {
     'bpl-office': 'Office',
     'bpl-office-information': 'Office Information',
     'bpl-office-personnel': 'Office Personnel',
-    'bpl-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'bpl-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'bpl-official-receipt': 'Official Receipt',
     'bpl-open-data-philippines': 'Open Data Philippines',
     'bpl-order-of-payment': 'Order of Payment',
@@ -1455,12 +1455,12 @@ const translations = {
     'budget-contractor': 'Contractor',
     'budget-contribute-code-with-us': 'Contribute code with us',
     'budget-debt-service': 'Debt Service',
-    'budget-dpwh-infrastructure-projects-in-solano': 'DPWH Infrastructure Projects in Villasis',
+    'budget-dpwh-infrastructure-projects-in-villasis': 'DPWH Infrastructure Projects in Villasis',
     'budget-dpwh-transparency-portal': 'DPWH Transparency Portal',
     'budget-economic-services': 'Economic Services',
     'budget-education': 'Education',
     'budget-egb-construction-corporation': 'EGB Construction Corporation',
-    'budget-empowering-the-people-of-solano-with-transparent':
+    'budget-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'budget-environment': 'Environment',
     'budget-expenditure-allocation': 'Expenditure Allocation',
@@ -1485,13 +1485,13 @@ const translations = {
     'budget-interest-charges': 'Interest & Charges',
     'budget-jan-mar': 'Jan - Mar',
     'budget-legislative': 'Legislative',
-    'budget-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'budget-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'budget-local-sources': 'Local Sources',
-    'budget-magat-river-bagahabag-section-solano-pangasinan':
+    'budget-magat-river-bagahabag-section-villasis-pangasinan':
       'Magat River, Bagahabag Section, Villasis, Pangasinan',
-    'budget-magat-river-bangar-section-1-brgy-bangar-solano':
+    'budget-magat-river-bangar-section-1-brgy-bangar-villasis':
       'Magat River, Bangar Section 1, Brgy. Bangar, Villasis, Pangasinan',
-    'budget-magat-river-bangar-section-2-brgy-bangar-solano':
+    'budget-magat-river-bangar-section-2-brgy-bangar-villasis':
       'Magat River, Bangar Section 2, Brgy. Bangar, Villasis, Pangasinan',
     'budget-major-development-projects-serving-the-community':
       'Major development projects serving the community',
@@ -1540,15 +1540,15 @@ const translations = {
     'cert-cmci-dti-portal': 'CMCI DTI Portal',
     'cert-contribute-code-with-us': 'Contribute code with us',
     'cert-education': 'Education',
-    'cert-empowering-the-people-of-solano-with-transparent':
+    'cert-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'cert-environment': 'Environment',
     'cert-freedom-of-information': 'Freedom of Information',
     'cert-health': 'Health',
     'cert-home': 'Home',
     'cert-infrastructure': 'Infrastructure',
-    'cert-lgu-solano-facebook': 'LGU Villasis Facebook',
-    'cert-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'cert-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'cert-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'cert-open-data-philippines': 'Open Data Philippines',
     'cert-ordinance-framework': 'Ordinance Framework',
     'cert-privacy-policy': 'Privacy Policy',
@@ -1566,8 +1566,8 @@ const translations = {
     'cert-volunteer-with-us': 'Volunteer with us',
     'contact-accessibility': 'Accessibility',
     'contact-agriculture': 'Agriculture',
-    'contact-bfp-solano': 'BFP Villasis',
-    'contact-bfp-solano-0936-062-0305': 'BFP Villasis 0936 062 0305',
+    'contact-bfp-villasis': 'BFP Villasis',
+    'contact-bfp-villasis-0936-062-0305': 'BFP Villasis 0936 062 0305',
     'contact-blgf-portal': 'BLGF Portal',
     'contact-break': 'Break',
     'contact-business': 'Business',
@@ -1575,10 +1575,10 @@ const translations = {
     'contact-citizens-charter': "Citizen's Charter",
     'contact-cmci-dti-portal': 'CMCI DTI Portal',
     'contact-contact': 'Contact',
-    'contact-dilg-solano': 'DILG Villasis',
-    'contact-dilg-solano-0906-188-0868': 'DILG Villasis 0906 188 0868',
+    'contact-dilg-villasis': 'DILG Villasis',
+    'contact-dilg-villasis-0906-188-0868': 'DILG Villasis 0906 188 0868',
     'contact-education': 'Education',
-    'contact-empowering-the-people-of-solano-with-transparent':
+    'contact-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'contact-environment': 'Environment',
     'contact-for-medical-emergencies-and-hospital-inquiries':
@@ -1589,25 +1589,25 @@ const translations = {
     'contact-infrastructure': 'Infrastructure',
     'contact-kabalikat-civicom': 'KABALIKAT Civicom',
     'contact-kabalikat-civicom-0905-447-1061': 'KABALIKAT Civicom 0905 447 1061',
-    'contact-lgu-solano-facebook': 'LGU Villasis Facebook',
-    'contact-lgusolanonvgmailcom': 'ilovevillasis@gmail.com',
+    'contact-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'contact-lguvillasisnvgmailcom': 'ilovevillasis@gmail.com',
     'contact-lunch-break': 'Lunch Break',
-    'contact-magro-solano': 'MAGRO Villasis',
-    'contact-magro-solano-0916-174-4979': 'MAGRO Villasis 0916 174 4979',
+    'contact-magro-villasis': 'MAGRO Villasis',
+    'contact-magro-villasis-0916-174-4979': 'MAGRO Villasis 0916 174 4979',
     'contact-mayors-office': "Mayor's Office",
     'contact-mayors-office-0917-595-1931': "Mayor's Office 0917 595 1931",
-    'contact-mdrrmo-solano': 'MDRRMO Villasis',
-    'contact-mdrrmo-solano-0926-383-3744': 'MDRRMO Villasis 0926 383 3744',
+    'contact-mdrrmo-villasis': 'MDRRMO Villasis',
+    'contact-mdrrmo-villasis-0926-383-3744': 'MDRRMO Villasis 0926 383 3744',
     'contact-medical-emergency-hotlines': 'Medical Emergency Hotlines',
     'contact-mmg-hospital': 'MMG Hospital',
     'contact-mmg-hospital-0947-498-1746': 'MMG Hospital 0947 498 1746',
     'contact-mobile': 'Mobile',
-    'contact-mswdo-solano': 'MSWDO Villasis',
-    'contact-mswdo-solano-0916-284-0885': 'MSWDO Villasis 0916 284 0885',
+    'contact-mswdo-villasis': 'MSWDO Villasis',
+    'contact-mswdo-villasis-0916-284-0885': 'MSWDO Villasis 0916 284 0885',
     'contact-national-local-holidays': 'National & Local Holidays',
-    'contact-nuvelco-solano': 'NUVELCO Villasis',
-    'contact-nuvelco-solano-0935-812-1081': 'NUVELCO Villasis 0935 812 1081',
-    'contact-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'contact-nuvelco-villasis': 'NUVELCO Villasis',
+    'contact-nuvelco-villasis-0935-812-1081': 'NUVELCO Villasis 0935 812 1081',
+    'contact-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'contact-open': 'Open',
     'contact-open-data-philippines': 'Open Data Philippines',
     'contact-ordinance-framework': 'Ordinance Framework',
@@ -1615,8 +1615,8 @@ const translations = {
     'contact-pdrrmo-n-vizcaya-0917-122-7150': 'PDRRMO N. Vizcaya 0917 122 7150',
     'contact-plt-hospital': 'PLT Hospital',
     'contact-plt-hospital-0920-833-5766': 'PLT Hospital 0920 833 5766',
-    'contact-pnp-solano': 'PNP Villasis',
-    'contact-pnp-solano-0927-400-8033': 'PNP Villasis 0927 400 8033',
+    'contact-pnp-villasis': 'PNP Villasis',
+    'contact-pnp-villasis-0927-400-8033': 'PNP Villasis 0927 400 8033',
     'contact-privacy-policy': 'Privacy Policy',
     'contact-public-safety': 'Public Safety',
     'contact-quick-links': 'Quick Links',
@@ -1626,8 +1626,8 @@ const translations = {
     'contact-red-cross-0917-507-9950': 'Red Cross 0917 507 9950',
     'contact-resolution-framework': 'Resolution Framework',
     'contact-resources': 'Resources',
-    'contact-rhu-solano': 'RHU Villasis',
-    'contact-rhu-solano-0967-910-3054': 'RHU Villasis 0967 910 3054',
+    'contact-rhu-villasis': 'RHU Villasis',
+    'contact-rhu-villasis-0967-910-3054': 'RHU Villasis 0967 910 3054',
     'contact-salubris-hospital': 'Salubris Hospital',
     'contact-salubris-hospital-0917-108-0452': 'Salubris Hospital 0917 108 0452',
     'contact-sangguniang-bayan': 'Sangguniang Bayan',
@@ -1699,7 +1699,7 @@ const translations = {
     'cr-document-owner': 'Document Owner',
     'cr-education': 'Education',
     'cr-email': 'Email',
-    'cr-empowering-the-people-of-solano-with-transparent':
+    'cr-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'cr-environment': 'Environment',
     'cr-fee': 'Fee',
@@ -1720,14 +1720,14 @@ const translations = {
       'Issuance of marriage certificates and marriage license',
     'cr-late-registration-of-birth-marriage-or-death':
       'Late registration of birth, marriage, or death',
-    'cr-lcrsolanogovph': 'lcr@villasis.gov.ph',
+    'cr-lcrvillasisgovph': 'lcr@villasis.gov.ph',
     'cr-legal-process-to-legitimize-children-born-out-of':
       'Legal process to legitimize children born out of wedlock',
     'cr-legitimation': 'Legitimation',
     'cr-legitimation-annotation': 'Legitimation Annotation',
     'cr-legitimation-is-the-legal-process-by-which':
       "Legitimation is the legal process by which children born out of wedlock are legitimized by the subsequent marriage of their parents. This is annotated on the child's birth certificate.",
-    'cr-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'cr-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'cr-license-waiting': 'License Waiting',
     'cr-local-civil-registrar': 'Local Civil Registrar',
     'cr-location': 'Location',
@@ -1737,10 +1737,10 @@ const translations = {
     'cr-marriage-license-requirements': 'Marriage License Requirements',
     'cr-municipal-civil-registrar': 'Municipal Civil Registrar',
     'cr-municipal-civil-registrars-office': "Municipal Civil Registrar's Office",
-    'cr-municipal-hall-ground-floor-solano-pangasinan':
+    'cr-municipal-hall-ground-floor-villasis-pangasinan':
       'Municipal Hall, Ground Floor Villasis, Pangasinan 3708',
     'cr-office-hours': 'Office Hours',
-    'cr-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'cr-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'cr-open-data-philippines': 'Open Data Philippines',
     'cr-ordinance-framework': 'Ordinance Framework',
     'cr-ownerrelative': 'Owner/Relative',
@@ -1838,7 +1838,7 @@ const translations = {
     'dc-education': 'Education',
     'dc-embalmer': 'Embalmer',
     'dc-embalmers-certification': "Embalmer's Certification",
-    'dc-empowering-the-people-of-solano-with-transparent':
+    'dc-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'dc-environment': 'Environment',
     'dc-fee': 'Fee',
@@ -1867,17 +1867,17 @@ const translations = {
       'Is there a fee for death certificate registration?',
     'dc-juvy': 'Juvy',
     'dc-legislative': 'Legislative',
-    'dc-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'dc-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'dc-local-civil-registrar': 'Local Civil Registrar',
     'dc-marriage-certificate': 'Marriage Certificate',
     'dc-mho-certification-of-cause-of-death': 'MHO Certification of Cause of Death',
     'dc-mto-collection-officer': 'MTO Collection Officer',
-    'dc-municipal-hall-2nd-floor-solano-pangasinan':
+    'dc-municipal-hall-2nd-floor-villasis-pangasinan':
       'Municipal Hall, 2nd Floor Villasis, Pangasinan',
     'dc-municipal-health-officer': 'Municipal Health Officer',
     'dc-need-help': 'Need Help?',
     'dc-office-information': 'Office Information',
-    'dc-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'dc-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'dc-oliver': 'Oliver',
     'dc-oliver-receiving-officer': 'Oliver - Receiving Officer',
     'dc-open-data-philippines': 'Open Data Philippines',
@@ -1955,7 +1955,7 @@ const translations = {
     'edu-education': 'Education',
     'edu-empowering-filipino-students-and-educators-with':
       'Empowering Filipino students and educators with 1,000+ free and open-source productivity tools across 18 categories — from document processing and design to AI and development.',
-    'edu-empowering-the-people-of-solano-with-transparent':
+    'edu-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'edu-environment': 'Environment',
     'edu-free-tools-for-education': 'Free Tools for Education',
@@ -1966,13 +1966,13 @@ const translations = {
     'edu-higher-educational-institutions': 'Higher Educational Institutions',
     'edu-home': 'Home',
     'edu-infrastructure': 'Infrastructure',
-    'edu-isaiah-christian-academy-of-solano-inc': 'Isaiah Christian Academy of Villasis, Inc.',
+    'edu-isaiah-christian-academy-of-villasis-inc': 'Isaiah Christian Academy of Villasis, Inc.',
     'edu-kids-workshop-learning-center': 'Kids Workshop Learning Center',
     'edu-lactawan-elementary-school': 'Lactawan Elementary School',
-    'edu-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'edu-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'edu-nio-jesus-de-praga-learning': 'Niño Jesus de Praga Learning',
     'edu-pangasinan-caregiver-academy': 'Pangasinan Caregiver Academy',
-    'edu-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'edu-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'edu-open-data-philippines': 'Open Data Philippines',
     'edu-ordinance-framework': 'Ordinance Framework',
     'edu-pilar-d-galima-elementary-school': 'Pilar D. Galima Elementary School',
@@ -1983,7 +1983,7 @@ const translations = {
     'edu-quick-links': 'Quick Links',
     'edu-resolution-framework': 'Resolution Framework',
     'edu-resources': 'Resources',
-    'edu-saint-louis-college-of-solano-inc': 'Saint Louis College of Villasis Inc',
+    'edu-saint-louis-college-of-villasis-inc': 'Saint Louis College of Villasis Inc',
     'edu-saint-louis-school-elementary-department': 'Saint Louis School - Elementary Department',
     'edu-saint-louis-school-high-school-department': 'Saint Louis School - High School Department',
     'edu-san-juan-elementary-school': 'San Juan Elementary School',
@@ -1994,12 +1994,12 @@ const translations = {
     'edu-sitemap': 'Sitemap',
     'edu-skip-to-main-content': 'Skip to main content',
     'edu-social-services': 'Social Services',
-    'edu-solano-east-central-school': 'Villasis East Central School',
-    'edu-solano-high-school': 'Villasis High School',
-    'edu-solano-institute-of-technology': 'Villasis Institute of Technology',
-    'edu-solano-north-elementary-school': 'Villasis North Elementary School',
-    'edu-solano-south-central-school': 'Villasis South Central School',
-    'edu-solano-west-elementary-school': 'Villasis West Elementary School',
+    'edu-villasis-east-central-school': 'Villasis East Central School',
+    'edu-villasis-high-school': 'Villasis High School',
+    'edu-villasis-institute-of-technology': 'Villasis Institute of Technology',
+    'edu-villasis-north-elementary-school': 'Villasis North Elementary School',
+    'edu-villasis-south-central-school': 'Villasis South Central School',
+    'edu-villasis-west-elementary-school': 'Villasis West Elementary School',
     'edu-tax-payments': 'Tax Payments',
     'edu-terms-of-use': 'Terms of Use',
     'edu-tucal-elementary-school': 'Tucal Elementary School',
@@ -2044,7 +2044,7 @@ const translations = {
     'eng-electrical-plans': 'Electrical Plans',
     'eng-electronics-permit': 'Electronics Permit',
     'eng-electronics-plans': 'Electronics Plans',
-    'eng-empowering-the-people-of-solano-with-transparent':
+    'eng-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'eng-engineer-iii': 'Engineer III',
     'eng-engineering': 'Engineering',
@@ -2071,17 +2071,17 @@ const translations = {
       'Key personnel handling building permit applications',
     'eng-latest-real-property-tax-receipt': 'Latest Real Property Tax Receipt',
     'eng-legislative': 'Legislative',
-    'eng-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'eng-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'eng-mechanical-permit': 'Mechanical Permit',
     'eng-mun-engineering': 'Mun. Engineering',
     'eng-municipal-engineer': 'Municipal Engineer',
     'eng-municipal-engineering-office': 'Municipal Engineering Office',
-    'eng-municipal-engineering-office-municipal-hall-solano':
+    'eng-municipal-engineering-office-municipal-hall-villasis':
       'Municipal Engineering Office, Municipal Hall, Villasis',
     'eng-office': 'Office',
     'eng-office-information': 'Office Information',
     'eng-office-personnel': 'Office Personnel',
-    'eng-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'eng-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'eng-open-data-philippines': 'Open Data Philippines',
     'eng-ordinance-framework': 'Ordinance Framework',
     'eng-pay-building-permit-fee-and-other-fees-at-the':
@@ -2147,7 +2147,7 @@ const translations = {
       'Developing a comprehensive system plan to mitigate flooding and protect public health.',
     'env-drainage-sewerage-management': 'Drainage & Sewerage Management',
     'env-education': 'Education',
-    'env-empowering-the-people-of-solano-with-transparent':
+    'env-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'env-environment': 'Environment',
     'env-fee': 'Fee:',
@@ -2162,8 +2162,8 @@ const translations = {
       'Implementing the 10-Year Plan including waste collection, segregation, and environmental protection.',
     'env-infrastructure': 'Infrastructure',
     'env-key-environmental-services-and-initiatives': 'Key Environmental Services and Initiatives',
-    'env-lgu-solano-facebook': 'LGU Villasis Facebook',
-    'env-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'env-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'env-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'env-open-data-philippines': 'Open Data Philippines',
     'env-ordinance-framework': 'Ordinance Framework',
     'env-privacy-policy': 'Privacy Policy',
@@ -2197,15 +2197,15 @@ const translations = {
     'err403-contact-us': 'Contact Us',
     'err403-contribute-code-with-us': 'Contribute code with us',
     'err403-education': 'Education',
-    'err403-empowering-the-people-of-solano-with-transparent':
+    'err403-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'err403-environment': 'Environment',
     'err403-freedom-of-information': 'Freedom of Information',
     'err403-go-to-homepage': 'Go to Homepage',
     'err403-health': 'Health',
     'err403-infrastructure': 'Infrastructure',
-    'err403-lgu-solano-facebook': 'LGU Villasis Facebook',
-    'err403-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'err403-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'err403-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'err403-open-data-philippines': 'Open Data Philippines',
     'err403-ordinance-framework': 'Ordinance Framework',
     'err403-privacy-policy': 'Privacy Policy',
@@ -2232,15 +2232,15 @@ const translations = {
     'err404-cmci-dti-portal': 'CMCI DTI Portal',
     'err404-contribute-code-with-us': 'Contribute code with us',
     'err404-education': 'Education',
-    'err404-empowering-the-people-of-solano-with-transparent':
+    'err404-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'err404-environment': 'Environment',
     'err404-freedom-of-information': 'Freedom of Information',
     'err404-go-to-homepage': 'Go to Homepage',
     'err404-health': 'Health',
     'err404-infrastructure': 'Infrastructure',
-    'err404-lgu-solano-facebook': 'LGU Villasis Facebook',
-    'err404-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'err404-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'err404-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'err404-open-data-philippines': 'Open Data Philippines',
     'err404-ordinance-framework': 'Ordinance Framework',
     'err404-page-not-found': 'Page Not Found',
@@ -2268,15 +2268,15 @@ const translations = {
     'err500-contact-us': 'Contact Us',
     'err500-contribute-code-with-us': 'Contribute code with us',
     'err500-education': 'Education',
-    'err500-empowering-the-people-of-solano-with-transparent':
+    'err500-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'err500-environment': 'Environment',
     'err500-freedom-of-information': 'Freedom of Information',
     'err500-go-to-homepage': 'Go to Homepage',
     'err500-health': 'Health',
     'err500-infrastructure': 'Infrastructure',
-    'err500-lgu-solano-facebook': 'LGU Villasis Facebook',
-    'err500-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'err500-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'err500-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'err500-open-data-philippines': 'Open Data Philippines',
     'err500-ordinance-framework': 'Ordinance Framework',
     'err500-privacy-policy': 'Privacy Policy',
@@ -2326,10 +2326,10 @@ const translations = {
     'faq-dti-registration-for-sole-proprietorship-or-sec':
       'DTI Registration (for sole proprietorship) or SEC Registration (for corporation)',
     'faq-education': 'Education',
-    'faq-empowering-the-people-of-solano-with-transparent':
+    'faq-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'faq-environment': 'Environment',
-    'faq-for-birth-certificates-registered-in-solano-it':
+    'faq-for-birth-certificates-registered-in-villasis-it':
       'For birth certificates registered in Villasis, it typically takes 15-30 minutes while you wait, provided the record is readily available.',
     'faq-freedom-of-information': 'Freedom of Information',
     'faq-go-to-the-municipal-social-welfare-and':
@@ -2348,9 +2348,9 @@ const translations = {
       'I found a broken link or error on this website. How do I report it?',
     'faq-infrastructure': 'Infrastructure',
     'faq-is-this-website-mobilefriendly': 'Is this website mobile-friendly?',
-    'faq-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'faq-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'faq-location-sketchmap': 'Location Sketch/Map',
-    'faq-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'faq-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'faq-open-data-philippines': 'Open Data Philippines',
     'faq-openjs-foundation': 'OpenJS Foundation',
     'faq-ordinance-framework': 'Ordinance Framework',
@@ -2358,7 +2358,7 @@ const translations = {
     'faq-privacy-policy': 'Privacy Policy',
     'faq-public-safety': 'Public Safety',
     'faq-quick-links': 'Quick Links',
-    'faq-ramon-has-made-the-solano-project-open-source':
+    'faq-ramon-has-made-the-villasis-project-open-source':
       'Ramon has made the Villasis Project open source under MIT | CC BY 4.0 to empower community-driven development, and contributions are warmly welcomed from everyone; whether you are a developer, data researcher, designer, content writer, translator, or a concerned citizen of Villasis, your participation helps shape the project for all.',
     'faq-ramon-logan-jr': 'Ramon Logan Jr.',
     'faq-resolution-framework': 'Resolution Framework',
@@ -2384,26 +2384,26 @@ const translations = {
     'faq-what-are-the-office-hours-of-the-municipal-hall':
       'What are the office hours of the Municipal Hall?',
     'faq-what-benefits-do-senior-citizens-receive': 'What benefits do senior citizens receive?',
-    'faq-what-do-i-need-to-start-a-new-business-in-solano':
+    'faq-what-do-i-need-to-start-a-new-business-in-villasis':
       'What do I need to start a new business in Villasis?',
     'faq-what-is-the-difference-between-psa-and-local':
       'What is the difference between PSA and local civil registrar certificates?',
     'faq-what-payment-methods-are-accepted': 'What payment methods are accepted?',
     'faq-when-should-i-renew-my-business-permit': 'When should I renew my business permit?',
-    'faq-who-developed-better-solano': 'Who developed BetterVillasis?',
-    'faq-yes-better-solano-is-fully-responsive-and':
+    'faq-who-developed-better-villasis': 'Who developed BetterVillasis?',
+    'faq-yes-better-villasis-is-fully-responsive-and':
       'Yes! BetterVillasis is fully responsive and optimized for mobile phones, tablets, and desktop computers.',
     'faq-yes-but-they-must-bring': 'Yes, but they must bring:',
     'gov-accessibility': 'Accessibility',
-    'gov-accountingsolanogovph': 'accounting@villasis.gov.ph',
+    'gov-accountingvillasisgovph': 'accounting@villasis.gov.ph',
     'gov-aggub': 'Aggub',
     'gov-agricultural-loans-crop-insurance-fertilizer':
       'Agricultural loans, crop insurance, fertilizer assistance',
     'gov-agriculture': 'Agriculture',
     'gov-agriculture-aquaculture-food-security-overseas':
       'Agriculture, Aquaculture & Food Security, Overseas Filipino Workers Affairs',
-    'gov-agrisolanogovph': 'agri@villasis.gov.ph',
-    'gov-assessorsolanogovph': 'assessor@villasis.gov.ph',
+    'gov-agrivillasisgovph': 'agri@villasis.gov.ph',
+    'gov-assessorvillasisgovph': 'assessor@villasis.gov.ph',
     'gov-bagahabag': 'Bagahabag',
     'gov-bangaan': 'Bangaan',
     'gov-bangar': 'Bangar',
@@ -2412,10 +2412,10 @@ const translations = {
     'gov-bascaran': 'Bascaran',
     'gov-birth-death-marriage-certificates-cenomar': 'Birth, death, marriage certificates, CENOMAR',
     'gov-blgf-portal': 'BLGF Portal',
-    'gov-bplssolanogovph': 'bpls@villasis.gov.ph',
+    'gov-bplsvillasisgovph': 'bpls@villasis.gov.ph',
     'gov-budget-preparation-appropriations-fiscal':
       'Budget preparation, appropriations, fiscal management',
-    'gov-budgetsolanogovph': 'budget@villasis.gov.ph',
+    'gov-budgetvillasisgovph': 'budget@villasis.gov.ph',
     'gov-building-permits-construction-permits':
       'Building permits, construction permits, infrastructure',
     'gov-business': 'Business',
@@ -2424,7 +2424,7 @@ const translations = {
       "Business permits, Mayor's clearance, licensing",
     'gov-certificates': 'Certificates',
     'gov-citizens-charter': "Citizen's Charter",
-    'gov-civilregsolanogovph': 'civilreg@villasis.gov.ph',
+    'gov-civilregvillasisgovph': 'civilreg@villasis.gov.ph',
     'gov-cmci-dti-portal': 'CMCI DTI Portal',
     'gov-communal': 'Communal',
     'gov-concepcion': 'Concepcion',
@@ -2440,9 +2440,9 @@ const translations = {
     'gov-education': 'Education',
     'gov-education-science-technology-transportation':
       'Education, Science & Technology, Transportation, Commerce, Trade & Industry',
-    'gov-empowering-the-people-of-solano-with-transparent':
+    'gov-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
-    'gov-engineersolanogovph': 'engineer@villasis.gov.ph',
+    'gov-engineervillasisgovph': 'engineer@villasis.gov.ph',
     'gov-entrepreneurship-economic-development-historical':
       'Entrepreneurship & Economic Development, Historical Records & Preservation of Heritage, Culture and the Arts',
     'gov-environment': 'Environment',
@@ -2453,7 +2453,7 @@ const translations = {
     'gov-games-entertainment-amusement-internal-affairs':
       'Games, Entertainment & Amusement, Internal Affairs',
     'gov-government': 'Government',
-    'gov-gsosolanogovph': 'gso@villasis.gov.ph',
+    'gov-gsovillasisgovph': 'gso@villasis.gov.ph',
     'gov-health': 'Health',
     'gov-health-sanitation-finance-appropriation-and-budget':
       'Health & Sanitation, Finance Appropriation and Budget',
@@ -2473,7 +2473,7 @@ const translations = {
     'gov-hon-roland-m-carub-jd': 'Hon. Roland M. Carub, J.D.',
     'gov-hon-thomas-dave-c-santos': 'Hon. Thomas Dave C. Santos',
     'gov-hon-walter-d-savedra-sr': 'Hon. Walter D. Savedra, Sr.',
-    'gov-hrmosolanogovph': 'hrmo@villasis.gov.ph',
+    'gov-hrmovillasisgovph': 'hrmo@villasis.gov.ph',
     'gov-human-resource-management': 'Human Resource Management',
     'gov-indigenous-people-affairs': 'Indigenous People Affairs',
     'gov-infrastructure': 'Infrastructure',
@@ -2505,15 +2505,15 @@ const translations = {
     'gov-legal-good-governance-justice-human-rights':
       'Legal, Good Governance, Justice, Human Rights, Environmental Management',
     'gov-legislative-branch': 'Legislative Branch',
-    'gov-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'gov-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'gov-liga-ng-mga-barangay-president': 'Liga ng mga Barangay President',
     'gov-market-clearance-entrance-fees-vendor-services-ctc':
       'Market clearance, entrance fees, vendor services, CTC',
-    'gov-mayorsolanogovph': 'mayor@villasis.gov.ph',
-    'gov-mdrrmosolanogovph': 'mdrrmo@villasis.gov.ph',
-    'gov-mhosolanogovph': 'mho@villasis.gov.ph',
-    'gov-mpdosolanogovph': 'mpdo@villasis.gov.ph',
-    'gov-mswdosolanogovph': 'mswdo@villasis.gov.ph',
+    'gov-mayorvillasisgovph': 'mayor@villasis.gov.ph',
+    'gov-mdrrmovillasisgovph': 'mdrrmo@villasis.gov.ph',
+    'gov-mhovillasisgovph': 'mho@villasis.gov.ph',
+    'gov-mpdovillasisgovph': 'mpdo@villasis.gov.ph',
+    'gov-mswdovillasisgovph': 'mswdo@villasis.gov.ph',
     'gov-municipal-accounting-office': 'Municipal Accounting Office',
     'gov-municipal-agriculture-office': 'Municipal Agriculture Office',
     'gov-municipal-assessors-office': "Municipal Assessor's Office",
@@ -2525,7 +2525,7 @@ const translations = {
     'gov-municipal-offices': 'Municipal Offices',
     'gov-municipal-planning-development': 'Municipal Planning & Development',
     'gov-municipal-treasurers-office': "Municipal Treasurer's Office",
-    'gov-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'gov-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'gov-open-data-philippines': 'Open Data Philippines',
     'gov-ordinance-framework': 'Ordinance Framework',
     'gov-osmea': 'Osmeña',
@@ -2564,14 +2564,14 @@ const translations = {
     'gov-tax-payments-real-property-tax-revenue-collection':
       'Tax payments, real property tax, revenue collection',
     'gov-terms-of-use': 'Terms of Use',
-    'gov-the-executive-officials-leading-solanos-governance':
+    'gov-the-executive-officials-leading-villasiss-governance':
       "The executive officials leading Villasis's governance",
-    'gov-treasurersolanogovph': 'treasurer@villasis.gov.ph',
+    'gov-treasurervillasisgovph': 'treasurer@villasis.gov.ph',
     'gov-tucal': 'Tucal',
     'gov-uddiawan': 'Uddiawan',
     'gov-vaccination-health-certificates-medical-assistance':
       'Vaccination, health certificates, medical assistance',
-    'gov-vicemayorsolanogovph': 'vicemayor@villasis.gov.ph',
+    'gov-vicemayorvillasisgovph': 'vicemayor@villasis.gov.ph',
     'gov-view-job-vacancies': 'View Job Vacancies',
     'gov-view-services': 'View Services',
     'gov-volunteer-with-us': 'Volunteer with us',
@@ -2630,7 +2630,7 @@ const translations = {
     'gs-education': 'Education',
     'gs-email': 'Email',
     'gs-emergency-medical-services': 'Emergency Medical Services',
-    'gs-empowering-the-people-of-solano-with-transparent':
+    'gs-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'gs-emtdriver': 'EMT/Driver',
     'gs-environment': 'Environment',
@@ -2649,7 +2649,7 @@ const translations = {
     'gs-gso-head': 'GSO Head',
     'gs-gso-personnel': 'GSO Personnel',
     'gs-gso-staff': 'GSO Staff',
-    'gs-gsosolanogovph': 'gso@villasis.gov.ph',
+    'gs-gsovillasisgovph': 'gso@villasis.gov.ph',
     'gs-health': 'Health',
     'gs-heavy-duty': 'Heavy Duty',
     'gs-heavy-equipment-operator': 'Heavy Equipment Operator',
@@ -2659,7 +2659,7 @@ const translations = {
     'gs-industrial': 'Industrial',
     'gs-infrastructure': 'Infrastructure',
     'gs-issuance-of-purchase-order-po': 'Issuance of Purchase Order (PO)',
-    'gs-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'gs-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'gs-light-vehicle-driver': 'Light Vehicle Driver',
     'gs-location': 'Location',
     'gs-mayors-office': "Mayor's Office",
@@ -2669,7 +2669,7 @@ const translations = {
     'gs-municipal-accounting': 'Municipal Accounting',
     'gs-municipal-engineering': 'Municipal Engineering',
     'gs-municipal-general-services-office': 'Municipal General Services Office',
-    'gs-municipal-hall-ground-floor-solano-pangasinan':
+    'gs-municipal-hall-ground-floor-villasis-pangasinan':
       'Municipal Hall, Ground Floor Villasis, Pangasinan 3708',
     'gs-municipal-treasurer': 'Municipal Treasurer',
     'gs-municipal-vehicles-available-for-official-use-and':
@@ -2679,7 +2679,7 @@ const translations = {
     'gs-office-hours': 'Office Hours',
     'gs-office-personnel': 'Office Personnel',
     'gs-office-staff-and-service-personnel': 'Office staff and service personnel',
-    'gs-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'gs-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'gs-official-receipt-approved-request': 'Official Receipt, Approved Request',
     'gs-open-data-philippines': 'Open Data Philippines',
     'gs-operator': 'Operator',
@@ -2773,7 +2773,7 @@ const translations = {
     'health-curifang-bhs': 'Curifang BHS',
     'health-dadap-bhs': 'Dadap BHS',
     'health-education': 'Education',
-    'health-empowering-the-people-of-solano-with-transparent':
+    'health-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'health-environment': 'Environment',
     'health-freedom-of-information': 'Freedom of Information',
@@ -2781,13 +2781,13 @@ const translations = {
     'health-home': 'Home',
     'health-infrastructure': 'Infrastructure',
     'health-lactawan-bhs': 'Lactawan BHS',
-    'health-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'health-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'health-medical-mission-group-hospital-health-services':
       'Medical Mission Group Hospital & Health Services Cooperative',
     'health-nangalisan-bhs': 'Nangalisan BHS',
-    'health-national-highway-solano': 'National Highway, Villasis',
+    'health-national-highway-villasis': 'National Highway, Villasis',
     'health-ocapon-bhs': 'Ocapon BHS',
-    'health-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'health-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'health-open-data-philippines': 'Open Data Philippines',
     'health-ordinance-framework': 'Ordinance Framework',
     'health-osmea-bhs': 'Osmeña BHS',
@@ -2838,7 +2838,7 @@ const translations = {
     'home-bintauan': 'Bintauan',
     'home-birth-certificate': 'Birth Certificate',
     'home-blgf-portal': 'BLGF Portal',
-    'home-brief-history-of-solano': 'Brief History of Villasis',
+    'home-brief-history-of-villasis': 'Brief History of Villasis',
     'home-browse-complete-directory': 'Browse complete directory',
     'home-browse-services': 'Browse Services',
     'home-business': 'Business',
@@ -2849,11 +2849,11 @@ const translations = {
     'home-contact-us': 'Contact Us',
     'home-create-account': 'Create Account',
     'home-education': 'Education',
-    'home-empowering-the-people-of-solano-with-transparent':
+    'home-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'home-environment': 'Environment',
     'home-father-alejandro-vidal': 'Father Alejandro Vidal',
-    'home-fetching-the-latest-news-from-solano': 'Fetching the latest news from Villasis.',
+    'home-fetching-the-latest-news-from-villasis': 'Fetching the latest news from Villasis.',
     'home-find-a-service': 'Find a Service',
     'home-freedom-of-information': 'Freedom of Information',
     'home-governor-general-antonio-urbiztondo-declared':
@@ -2876,20 +2876,20 @@ const translations = {
     'home-ilocanos-arrived': 'Ilocanos arrived',
     'home-income-classification': 'Income Classification',
     'home-infrastructure': 'Infrastructure',
-    'home-interactive-map-showing-the-location-of-solano':
+    'home-interactive-map-showing-the-location-of-villasis':
       'Interactive map showing the location of Villasis Municipal Hall in Pangasinan, Philippines. The map is centered at coordinates 16.5167°N, 121.1833°E. Use the plus and minus buttons or keyboard arrows to navigate the map.',
     'home-javascript-is-required-to-view-the-interactive-map':
       'JavaScript is required to view the interactive map.',
     'home-land-area': 'Land Area',
-    'home-lgu-solano-facebook': 'LGU Villasis Facebook',
-    'home-lgusolanonvgmailcom': 'ilovevillasis@gmail.com',
+    'home-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'home-lguvillasisnvgmailcom': 'ilovevillasis@gmail.com',
     'home-loading': 'Loading',
     'home-loading-updates': 'Loading updates...',
     'home-lungab': 'lungab',
     'home-lungabang': 'Lungabang',
-    'home-mayorsolanogovph': 'mayor@villasis.gov.ph',
+    'home-mayorvillasisgovph': 'mayor@villasis.gov.ph',
     'home-municipality': 'Municipality',
-    'home-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'home-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'home-once-the-largest': 'Once the Largest',
     'home-open-data-philippines': 'Open Data Philippines',
     'home-ordinance-framework': 'Ordinance Framework',
@@ -2900,7 +2900,7 @@ const translations = {
     'home-quick-access-to-frequently-requested-municipal':
       'Quick access to frequently requested municipal services',
     'home-quick-links': 'Quick Links',
-    'home-ramon-solano-y-llanderal': 'Ramon Villasis y Llanderal',
+    'home-ramon-villasis-y-llanderal': 'Ramon Villasis y Llanderal',
     'home-real-property-tax': 'Real Property Tax',
     'home-resolution-framework': 'Resolution Framework',
     'home-resources': 'Resources',
@@ -2909,11 +2909,11 @@ const translations = {
     'home-sitemap': 'Sitemap',
     'home-skip-to-main-content': 'Skip to main content',
     'home-social-services': 'Social Services',
-    'home-solano': 'Villasis',
-    'home-solano-at-a-glance': 'Villasis at a Glance',
-    'home-solano-municipal-hall-pangasinan-3708': 'Villasis Municipal Hall, Pangasinan 3708',
-    'home-solano-pangasinan-3708': 'Villasis, Pangasinan 3708',
-    'home-solano-was-the-largest-municipality-in-the':
+    'home-villasis': 'Villasis',
+    'home-villasis-at-a-glance': 'Villasis at a Glance',
+    'home-villasis-municipal-hall-pangasinan-3708': 'Villasis Municipal Hall, Pangasinan 3708',
+    'home-villasis-pangasinan-3708': 'Villasis, Pangasinan 3708',
+    'home-villasis-was-the-largest-municipality-in-the':
       'Villasis was the largest municipality in the province until Caliat and Bintawan were separated to become Quezon and Villaverde respectively.',
     'home-tax-payments': 'Tax Payments',
     'home-terms-of-use': 'Terms of Use',
@@ -2921,13 +2921,13 @@ const translations = {
       'The 1889 redevelopment created a grid of 100 square blocks, each with an aggregate area of one hectare, with streets running north-south and east-west.',
     'home-total-municipal-area': 'Total Municipal Area',
     'home-urban-planning': 'Urban Planning',
-    'home-vicemayorsolanogovph': 'vicemayor@villasis.gov.ph',
+    'home-vicemayorvillasisgovph': 'vicemayor@villasis.gov.ph',
     'home-view-all': 'View All',
     'home-view-all-officials': 'View All Officials',
-    'home-view-solano-on-openstreetmap': 'View Villasis on OpenStreetMap',
+    'home-view-villasis-on-openstreetmap': 'View Villasis on OpenStreetMap',
     'home-view-statistics': 'View Statistics',
     'home-villaverde': 'Villaverde',
-    'home-weather-and-map-of-solano': 'Weather and Map of Villasis',
+    'home-weather-and-map-of-villasis': 'Weather and Map of Villasis',
     'hrm-10-minutes': '10 minutes',
     'hrm-105-days-for-female-employees': '105 days for female employees',
     'hrm-12-days': '1-2 days',
@@ -2972,7 +2972,7 @@ const translations = {
     'hrm-education': 'Education',
     'hrm-employee-id': 'Employee ID',
     'hrm-employee-id-for-current-employees': 'Employee ID (for current employees)',
-    'hrm-empowering-the-people-of-solano-with-transparent':
+    'hrm-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'hrm-environment': 'Environment',
     'hrm-fee-free': 'Fee: Free',
@@ -3008,7 +3008,7 @@ const translations = {
     'hrm-leave-processing': 'Leave Processing',
     'hrm-leave-type': 'Leave Type',
     'hrm-legislative': 'Legislative',
-    'hrm-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'hrm-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'hrm-location': 'Location',
     'hrm-maternity-leave': 'Maternity Leave',
     'hrm-mayors-office': "Mayor's Office",
@@ -3023,7 +3023,7 @@ const translations = {
     'hrm-office-personnel': 'Office Personnel',
     'hrm-official-certification-of-current-or-previous':
       'Official certification of current or previous employment status',
-    'hrm-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'hrm-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'hrm-official-record-of-employment-history-for-lgu':
       'Official record of employment history for LGU employees',
     'hrm-official-statement-of-accumulated-leave-credits':
@@ -3105,7 +3105,7 @@ const translations = {
     'infra-cmci-dti-portal': 'CMCI DTI Portal',
     'infra-contribute-code-with-us': 'Contribute code with us',
     'infra-education': 'Education',
-    'infra-empowering-the-people-of-solano-with-transparent':
+    'infra-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'infra-engineering-services': 'Engineering Services',
     'infra-environment': 'Environment',
@@ -3114,12 +3114,12 @@ const translations = {
     'infra-health': 'Health',
     'infra-home': 'Home',
     'infra-infrastructure': 'Infrastructure',
-    'infra-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'infra-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'infra-municipal-engineering-office': 'Municipal Engineering Office',
     'infra-municipal-general-services-office': 'Municipal General Services Office',
     'infra-municipal-planning-development': 'Municipal Planning & Development',
     'infra-occupancy-permit': 'Occupancy Permit',
-    'infra-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'infra-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'infra-open-data-philippines': 'Open Data Philippines',
     'infra-ordinance-framework': 'Ordinance Framework',
     'infra-privacy-policy': 'Privacy Policy',
@@ -3169,7 +3169,7 @@ const translations = {
     'leg-detailed-discussion-and-debate-on-the-proposed':
       'Detailed discussion and debate on the proposed ordinance',
     'leg-education': 'Education',
-    'leg-empowering-the-people-of-solano-with-transparent':
+    'leg-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'leg-environment': 'Environment',
     'leg-expressions-of-the-legislative-bodys-will-or':
@@ -3321,7 +3321,7 @@ const translations = {
     'magri-distribution-of-tilapia-carp-and-other-fingerlings':
       'Distribution of tilapia, carp, and other fingerlings',
     'magri-education': 'Education',
-    'magri-empowering-the-people-of-solano-with-transparent':
+    'magri-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'magri-environment': 'Environment',
     'magri-farm-location-certification': 'Farm Location Certification',
@@ -3360,7 +3360,7 @@ const translations = {
     'magri-land-title-tax-declaration-lease-contract':
       'Land Title / Tax Declaration / Lease Contract',
     'magri-legislative': 'Legislative',
-    'magri-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'magri-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'magri-linkage-to-organic-markets-and-buyers': 'Linkage to organic markets and buyers',
     'magri-livestock': 'Livestock',
     'magri-livestock-program': 'Livestock Program',
@@ -3383,7 +3383,7 @@ const translations = {
     'magri-office-information': 'Office Information',
     'magri-official-certifications-issued-by-the-municipal':
       'Official certifications issued by the Municipal Agriculture Office',
-    'magri-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'magri-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'magri-official-production-records-for-loan-and':
       'Official production records for loan and insurance purposes',
     'magri-old-rsbsa-form-reference-number': 'Old RSBSA Form / Reference Number',
@@ -3445,7 +3445,7 @@ const translations = {
       'Support for organic farming practices and certification',
     'magri-support-for-pgs-and-thirdparty-organic':
       'Support for PGS and third-party organic certification',
-    'magri-support-programs-for-corn-farmers-in-solano':
+    'magri-support-programs-for-corn-farmers-in-villasis':
       'Support programs for corn farmers in Villasis',
     'magri-support-programs-for-rice-farmers-under-the-rice':
       'Support programs for rice farmers under the Rice Competitiveness Enhancement Fund (RCEF)',
@@ -3520,7 +3520,7 @@ const translations = {
     'market-duration': 'Duration',
     'market-economic-enterprise-development-office': 'Economic Enterprise & Development Office',
     'market-education': 'Education',
-    'market-empowering-the-people-of-solano-with-transparent':
+    'market-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'market-entrance-fees': 'Entrance Fees',
     'market-entrance-fees-are-based-on-goods-being-sold':
@@ -3565,7 +3565,7 @@ const translations = {
     'market-key-personnel-handling-public-market-services':
       'Key personnel handling public market services',
     'market-legislative': 'Legislative',
-    'market-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'market-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'market-location': 'Location',
     'market-market-clearance': 'Market Clearance',
     'market-market-collector': 'Market Collector',
@@ -3577,7 +3577,7 @@ const translations = {
     'market-office-head': 'Office Head',
     'market-office-information': 'Office Information',
     'market-office-personnel': 'Office Personnel',
-    'market-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'market-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'market-open-data-philippines': 'Open Data Philippines',
     'market-ordinance-framework': 'Ordinance Framework',
     'market-other-merchandise': 'Other Merchandise',
@@ -3609,7 +3609,7 @@ const translations = {
     'market-secure-and-fill-out-public-market-complaint-form':
       'Secure and fill out Public Market complaint form and submit to the Market Supervisor',
     'market-seedo-head': 'SEEDO Head',
-    'market-seedo-office-public-market-solano-pangasinan':
+    'market-seedo-office-public-market-villasis-pangasinan':
       'SEEDO Office, Public Market, Villasis, Pangasinan',
     'market-seedo-public-market': 'SEEDO - Public Market',
     'market-select-a-service-to-view-the-detailed-process-and':
@@ -3682,7 +3682,7 @@ const translations = {
     'mbudget-documents-required': 'Documents Required',
     'mbudget-duration': 'Duration',
     'mbudget-education': 'Education',
-    'mbudget-empowering-the-people-of-solano-with-transparent':
+    'mbudget-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'mbudget-ensure-all-documents-are-complete-before':
       'Ensure all documents are complete before submission',
@@ -3699,14 +3699,14 @@ const translations = {
     'mbudget-key-personnel-handling-budget-office-services':
       'Key personnel handling budget office services',
     'mbudget-legislative': 'Legislative',
-    'mbudget-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'mbudget-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'mbudget-local-school-board-ordinance': 'Local School Board Ordinance',
     'mbudget-location': 'Location',
     'mbudget-marcial-l-ramos-cpa': 'Marcial L. Ramos, CPA',
     'mbudget-melisa-claire-leal': 'Melisa Claire Leal',
     'mbudget-mun-budget': 'Mun. Budget',
     'mbudget-municipal-budget-office': 'Municipal Budget Office',
-    'mbudget-municipal-budget-office-municipal-hall-solano':
+    'mbudget-municipal-budget-office-municipal-hall-villasis':
       'Municipal Budget Office, Municipal Hall, Villasis, Pangasinan',
     'mbudget-municipal-budget-officer': 'Municipal Budget Officer',
     'mbudget-municipal-hall': 'Municipal Hall',
@@ -3719,7 +3719,7 @@ const translations = {
     'mbudget-office': 'Office',
     'mbudget-office-information': 'Office Information',
     'mbudget-office-personnel': 'Office Personnel',
-    'mbudget-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'mbudget-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'mbudget-official-receipt': 'Official Receipt',
     'mbudget-open-data-philippines': 'Open Data Philippines',
     'mbudget-ordinance-framework': 'Ordinance Framework',
@@ -3845,7 +3845,7 @@ const translations = {
     'mc-duration': 'Duration',
     'mc-edgar-mc': 'Edgar Mc',
     'mc-education': 'Education',
-    'mc-empowering-the-people-of-solano-with-transparent':
+    'mc-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'mc-environment': 'Environment',
     'mc-fee': 'Fee',
@@ -3878,18 +3878,18 @@ const translations = {
     'mc-issuance-of-the-marriage-license': 'Issuance of the marriage license',
     'mc-juvy': 'Juvy',
     'mc-legislative': 'Legislative',
-    'mc-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'mc-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'mc-license-validity': 'License Validity',
     'mc-local-civil-registrar': 'Local Civil Registrar',
     'mc-marriage-certificate-local-registration': 'Marriage Certificate (Local Registration)',
     'mc-mswdo-staff': 'MSWDO Staff',
     'mc-mto-collection-officer': 'MTO Collection Officer',
-    'mc-municipal-hall-2nd-floor-solano-pangasinan':
+    'mc-municipal-hall-2nd-floor-villasis-pangasinan':
       'Municipal Hall, 2nd Floor Villasis, Pangasinan',
     'mc-nationwide': 'Nationwide',
     'mc-need-help': 'Need Help?',
     'mc-office-information': 'Office Information',
-    'mc-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'mc-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'mc-official-receipt': 'Official Receipt',
     'mc-oliver-receiving-officer': 'Oliver - Receiving Officer',
     'mc-open-data-philippines': 'Open Data Philippines',
@@ -4023,7 +4023,7 @@ const translations = {
       'Download the marriage license application form',
     'mcr-duration': 'Duration',
     'mcr-education': 'Education',
-    'mcr-empowering-the-people-of-solano-with-transparent':
+    'mcr-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'mcr-environment': 'Environment',
     'mcr-fee': 'Fee',
@@ -4045,7 +4045,7 @@ const translations = {
     'mcr-legal-capacity-to-contract-marriage-from-embassy':
       'Legal Capacity to Contract Marriage from Embassy',
     'mcr-legislative': 'Legislative',
-    'mcr-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'mcr-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'mcr-location': 'Location',
     'mcr-marriage-certificate': 'Marriage Certificate',
     'mcr-marriage-certificate-of-parents-if-legitimate':
@@ -4075,7 +4075,7 @@ const translations = {
     'mcr-office-head': 'Office Head',
     'mcr-office-information': 'Office Information',
     'mcr-office-personnel': 'Office Personnel',
-    'mcr-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'mcr-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'mcr-official-receipt': 'Official Receipt',
     'mcr-open-data-philippines': 'Open Data Philippines',
     'mcr-order-of-payment': 'Order of Payment',
@@ -4101,7 +4101,7 @@ const translations = {
     'mcr-ra-9048-clerical-error-correction': 'RA 9048 - Clerical Error Correction',
     'mcr-register-births-and-deaths-within-30-days-to':
       'Register births and deaths within 30 days to avoid penalties',
-    'mcr-registration-of-birth-for-children-born-in-solano':
+    'mcr-registration-of-birth-for-children-born-in-villasis':
       'Registration of birth for children born in Villasis, Pangasinan',
     'mcr-registration-of-death': 'Registration of Death',
     'mcr-registration-of-death-for-persons-who-died-in':
@@ -4186,7 +4186,7 @@ const translations = {
     'mgs-duration': 'Duration',
     'mgs-education': 'Education',
     'mgs-electricity': 'Electricity',
-    'mgs-empowering-the-people-of-solano-with-transparent':
+    'mgs-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'mgs-environment': 'Environment',
     'mgs-equipment-accountability-is-strictly-enforced':
@@ -4211,7 +4211,7 @@ const translations = {
     'mgs-key-personnel-handling-general-services-operations':
       'Key personnel handling general services operations',
     'mgs-legislative': 'Legislative',
-    'mgs-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'mgs-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'mgs-light-vehicle': 'Light Vehicle',
     'mgs-light-vehicles': 'Light Vehicles',
     'mgs-location': 'Location',
@@ -4231,7 +4231,7 @@ const translations = {
     'mgs-office': 'Office',
     'mgs-office-information': 'Office Information',
     'mgs-office-personnel': 'Office Personnel',
-    'mgs-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'mgs-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'mgs-open-data-philippines': 'Open Data Philippines',
     'mgs-operators-pool': 'Operators Pool',
     'mgs-ordinance-framework': 'Ordinance Framework',
@@ -4302,7 +4302,7 @@ const translations = {
     'mgs-volunteer-with-us': 'Volunteer with us',
     'mgs-water': 'Water',
     'mpdo-12-days': '1-2 Days',
-    'mpdo-2nd-floor-municipal-hall-solano-pangasinan':
+    'mpdo-2nd-floor-municipal-hall-villasis-pangasinan':
       '2nd Floor, Municipal Hall, Villasis, Pangasinan',
     'mpdo-30-days': '30+ Days',
     'mpdo-510-days': '5-10 Days',
@@ -4349,7 +4349,7 @@ const translations = {
     'mpdo-downloadable-resources': 'Downloadable Resources',
     'mpdo-duly-accomplished-application-form': 'Duly accomplished Application Form',
     'mpdo-education': 'Education',
-    'mpdo-empowering-the-people-of-solano-with-transparent':
+    'mpdo-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'mpdo-environment': 'Environment',
     'mpdo-environmental-compliance-certificate-if-required':
@@ -4372,7 +4372,7 @@ const translations = {
     'mpdo-land-use-reclassification': 'Land Use Reclassification',
     'mpdo-latest-real-property-tax-receipt': 'Latest Real Property Tax Receipt',
     'mpdo-legislative': 'Legislative',
-    'mpdo-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'mpdo-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'mpdo-location': 'Location',
     'mpdo-locational-clearance': 'Locational Clearance',
     'mpdo-locational-clearance-is-required-before-building':
@@ -4382,7 +4382,7 @@ const translations = {
     'mpdo-municipal-planning-and-development-office': 'Municipal Planning and Development Office',
     'mpdo-office': 'Office',
     'mpdo-office-information': 'Office Information',
-    'mpdo-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'mpdo-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'mpdo-ongoing': 'Ongoing',
     'mpdo-open-data-philippines': 'Open Data Philippines',
     'mpdo-ordinance-framework': 'Ordinance Framework',
@@ -4505,7 +4505,7 @@ const translations = {
     'mswdo-emergency-financial-assistance-for-various-needs':
       'Emergency financial assistance for various needs',
     'mswdo-employment-facilitation-ef': 'Employment Facilitation (EF)',
-    'mswdo-empowering-the-people-of-solano-with-transparent':
+    'mswdo-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'mswdo-enrollment-requirements': 'Enrollment Requirements',
     'mswdo-environment': 'Environment',
@@ -4546,7 +4546,7 @@ const translations = {
     'mswdo-infrastructure': 'Infrastructure',
     'mswdo-interest': 'Interest',
     'mswdo-legal-assistance': 'Legal Assistance',
-    'mswdo-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'mswdo-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'mswdo-livelihood': 'Livelihood',
     'mswdo-loan-amount': 'Loan Amount',
     'mswdo-location': 'Location',
@@ -4556,7 +4556,7 @@ const translations = {
     'mswdo-medical-assistance': 'Medical Assistance',
     'mswdo-microenterprise-development-md': 'Microenterprise Development (MD)',
     'mswdo-mswdo-head': 'MSWDO Head',
-    'mswdo-mswdosolanogovph': 'mswdo@villasis.gov.ph',
+    'mswdo-mswdovillasisgovph': 'mswdo@villasis.gov.ph',
     'mswdo-municipal-social-welfare-and-development-office':
       'Municipal Social Welfare and Development Office',
     'mswdo-municipal-social-welfare-officer': 'Municipal Social Welfare Officer',
@@ -4572,7 +4572,7 @@ const translations = {
     'mswdo-nutritious-snacks-and-meals-during-day-care-hours':
       'Nutritious snacks and meals during day care hours.',
     'mswdo-office-hours': 'Office Hours',
-    'mswdo-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'mswdo-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'mswdo-open-data-philippines': 'Open Data Philippines',
     'mswdo-ordinance-framework': 'Ordinance Framework',
     'mswdo-parent-education-on-proper-nutrition-and-child':
@@ -4745,7 +4745,7 @@ const translations = {
     'mswdosvc-education': 'Education',
     'mswdosvc-educational-assistance': 'Educational assistance',
     'mswdosvc-emergency-cases-are-given-priority': 'Emergency cases are given priority',
-    'mswdosvc-empowering-the-people-of-solano-with-transparent':
+    'mswdosvc-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'mswdosvc-encoding-and-processing-of-pwd-id': 'Encoding and processing of PWD ID',
     'mswdosvc-encoding-and-processing-of-senior-citizen-id':
@@ -4788,7 +4788,7 @@ const translations = {
       'Key personnel handling social welfare services',
     'mswdosvc-legal-assistance-referral': 'Legal assistance referral',
     'mswdosvc-legislative': 'Legislative',
-    'mswdosvc-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'mswdosvc-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'mswdosvc-livelihood-assistance-programs': 'Livelihood assistance programs',
     'mswdosvc-location': 'Location',
     'mswdosvc-medical-certificate-indicating-type-of-disability':
@@ -4798,7 +4798,7 @@ const translations = {
     'mswdosvc-medical-certificatehospital-bill-for-medical':
       'Medical Certificate/Hospital Bill (for medical assistance)',
     'mswdosvc-mswdo-head': 'MSWDO Head',
-    'mswdosvc-mswdo-office-2nd-floor-municipal-hall-solano':
+    'mswdosvc-mswdo-office-2nd-floor-municipal-hall-villasis':
       'MSWDO Office, 2nd Floor, Municipal Hall, Villasis, Pangasinan',
     'mswdosvc-mswdo-services': 'MSWDO Services',
     'mswdosvc-municipal-hall-2nd-floor': 'Municipal Hall, 2nd Floor',
@@ -4808,7 +4808,7 @@ const translations = {
     'mswdosvc-office-head-social-welfare-officer': 'Office Head / Social Welfare Officer',
     'mswdosvc-office-information': 'Office Information',
     'mswdosvc-office-personnel': 'Office Personnel',
-    'mswdosvc-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'mswdosvc-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'mswdosvc-open-data-philippines': 'Open Data Philippines',
     'mswdosvc-ordinance-framework': 'Ordinance Framework',
     'mswdosvc-osca-focal-person': 'OSCA Focal Person',
@@ -4823,7 +4823,7 @@ const translations = {
     'mswdosvc-processing-information': 'Processing Information',
     'mswdosvc-programs-and-services-for-womens-welfare-and':
       "Programs and services for women's welfare and protection",
-    'mswdosvc-proof-of-residence-in-solano': 'Proof of residence in Villasis',
+    'mswdosvc-proof-of-residence-in-villasis': 'Proof of residence in Villasis',
     'mswdosvc-provision-of-immediate-interventionassistance':
       'Provision of immediate intervention/assistance',
     'mswdosvc-public-safety': 'Public Safety',
@@ -4917,20 +4917,20 @@ const translations = {
     'news-cmci-dti-portal': 'CMCI DTI Portal',
     'news-contribute-code-with-us': 'Contribute code with us',
     'news-education': 'Education',
-    'news-empowering-the-people-of-solano-with-transparent':
+    'news-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'news-environment': 'Environment',
-    'news-fetching-news-and-updates-from-solano': 'Fetching news and updates from Villasis.',
+    'news-fetching-news-and-updates-from-villasis': 'Fetching news and updates from Villasis.',
     'news-freedom-of-information': 'Freedom of Information',
     'news-health': 'Health',
     'news-home': 'Home',
     'news-infrastructure': 'Infrastructure',
-    'news-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'news-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'news-loading': 'Loading',
     'news-loading-news': 'Loading news...',
     'news-news': 'News',
     'news-news-updates': 'News & Updates',
-    'news-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'news-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'news-open-data-philippines': 'Open Data Philippines',
     'news-ordinance-framework': 'Ordinance Framework',
     'news-privacy-policy': 'Privacy Policy',
@@ -4957,7 +4957,7 @@ const translations = {
     'officials-contribute-code-with-us': 'Contribute code with us',
     'officials-education': 'Education',
     'officials-elected-officials': 'Elected Officials',
-    'officials-empowering-the-people-of-solano-with-transparent':
+    'officials-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'officials-environment': 'Environment',
     'officials-executive-branch': 'Executive Branch',
@@ -4976,13 +4976,13 @@ const translations = {
     'officials-hon-thomas-dave-c-santos': 'Hon. Thomas Dave C. Santos',
     'officials-hon-walter-d-savedra-sr': 'Hon. Walter D. Savedra, Sr.',
     'officials-infrastructure': 'Infrastructure',
-    'officials-lgu-solano-facebook': 'LGU Villasis Facebook',
-    'officials-mayorsolanogovph': 'mayor@villasis.gov.ph',
+    'officials-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'officials-mayorvillasisgovph': 'mayor@villasis.gov.ph',
     'officials-meet-the-leaders-serving-the-municipality-of':
       'Meet the leaders serving the Municipality of Villasis',
     'officials-municipal-mayor': 'Municipal Mayor',
     'officials-municipal-vice-mayor': 'Municipal Vice Mayor',
-    'officials-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'officials-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'officials-open-data-philippines': 'Open Data Philippines',
     'officials-ordinance-framework': 'Ordinance Framework',
     'officials-privacy-policy': 'Privacy Policy',
@@ -4998,9 +4998,9 @@ const translations = {
     'officials-social-services': 'Social Services',
     'officials-tax-payments': 'Tax Payments',
     'officials-terms-of-use': 'Terms of Use',
-    'officials-vicemayorsolanogovph': 'vicemayor@villasis.gov.ph',
+    'officials-vicemayorvillasisgovph': 'vicemayor@villasis.gov.ph',
     'officials-volunteer-with-us': 'Volunteer with us',
-    'offline-emergency-hotlines-solano-pangasinan': 'Emergency Hotlines - Villasis, Pangasinan',
+    'offline-emergency-hotlines-villasis-pangasinan': 'Emergency Hotlines - Villasis, Pangasinan',
     'offline-fire-bfp': 'Fire (BFP)',
     'offline-municipal-hall': 'Municipal Hall',
     'offline-police-pnp': 'Police (PNP)',
@@ -5018,7 +5018,7 @@ const translations = {
     'ord-cmci-dti-portal': 'CMCI DTI Portal',
     'ord-contribute-code-with-us': 'Contribute code with us',
     'ord-education': 'Education',
-    'ord-empowering-the-people-of-solano-with-transparent':
+    'ord-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'ord-environment': 'Environment',
     'ord-freedom-of-information': 'Freedom of Information',
@@ -5026,8 +5026,8 @@ const translations = {
     'ord-home': 'Home',
     'ord-infrastructure': 'Infrastructure',
     'ord-legislative': 'Legislative',
-    'ord-lgu-solano-facebook': 'LGU Villasis Facebook',
-    'ord-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'ord-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'ord-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'ord-open-data-philippines': 'Open Data Philippines',
     'ord-ordinance-framework': 'Ordinance Framework',
     'ord-privacy-policy': 'Privacy Policy',
@@ -5082,7 +5082,7 @@ const translations = {
     'privacy-education': 'Education',
     'privacy-email-address-when-you-contact-us-or-submit':
       'Email address (when you contact us or submit feedback)',
-    'privacy-empowering-the-people-of-solano-with-transparent':
+    'privacy-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'privacy-environment': 'Environment',
     'privacy-essential-cookies': 'Essential Cookies:',
@@ -5115,7 +5115,7 @@ const translations = {
     'privacy-legal-requirements': 'Legal Requirements:',
     'privacy-legislative': 'Legislative',
     'privacy-legitimate-interest': 'Legitimate Interest:',
-    'privacy-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'privacy-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'privacy-managing-cookies': 'Managing Cookies',
     'privacy-material-changes-may-be-announced-on-our-website':
       'Material changes may be announced on our website',
@@ -5124,7 +5124,7 @@ const translations = {
     'privacy-national-privacy-commission': 'National Privacy Commission',
     'privacy-not': 'not',
     'privacy-number-of-visitors-and-page-views': 'Number of visitors and page views',
-    'privacy-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'privacy-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'privacy-open-data-philippines': 'Open Data Philippines',
     'privacy-ordinance-framework': 'Ordinance Framework',
     'privacy-our-website-may-contain-links-to-external':
@@ -5265,7 +5265,7 @@ const translations = {
     'propdec-education': 'Education',
     'propdec-effectivity-of-assessment': 'Effectivity of Assessment',
     'propdec-effectivity-quarter-and-year': 'Effectivity Quarter and Year',
-    'propdec-empowering-the-people-of-solano-with-transparent':
+    'propdec-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'propdec-environment': 'Environment',
     'propdec-estimated-economic-life': 'Estimated Economic Life',
@@ -5276,7 +5276,7 @@ const translations = {
     'propdec-freedom-of-information': 'Freedom of Information',
     'propdec-full-name-of-owner': 'Full Name of Owner',
     'propdec-government': 'Government',
-    'propdec-ground-floor-municipal-hall-solano': 'Ground Floor, Municipal Hall, Villasis',
+    'propdec-ground-floor-municipal-hall-villasis': 'Ground Floor, Municipal Hall, Villasis',
     'propdec-handles-property-assessment-tax-declaration-and':
       'Handles property assessment, tax declaration, and real property records.',
     'propdec-health': 'Health',
@@ -5291,7 +5291,7 @@ const translations = {
     'propdec-land-declaration': 'Land Declaration',
     'propdec-land-tax-declaration': 'Land Tax Declaration',
     'propdec-legislative': 'Legislative',
-    'propdec-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'propdec-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'propdec-list-of-machineries-with-specifications': 'List of Machineries with Specifications',
     'propdec-location': 'Location',
     'propdec-machinery-declaration': 'Machinery Declaration',
@@ -5304,7 +5304,7 @@ const translations = {
     'propdec-occupancy-permit': 'Occupancy Permit',
     'propdec-octtctcloa-no': 'OCT/TCT/CLOA No.',
     'propdec-office': 'Office',
-    'propdec-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'propdec-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'propdec-open-data-philippines': 'Open Data Philippines',
     'propdec-ordinance-framework': 'Ordinance Framework',
     'propdec-owner-information': 'Owner Information',
@@ -5354,7 +5354,7 @@ const translations = {
     'reso-cmci-dti-portal': 'CMCI DTI Portal',
     'reso-contribute-code-with-us': 'Contribute code with us',
     'reso-education': 'Education',
-    'reso-empowering-the-people-of-solano-with-transparent':
+    'reso-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'reso-environment': 'Environment',
     'reso-freedom-of-information': 'Freedom of Information',
@@ -5362,8 +5362,8 @@ const translations = {
     'reso-home': 'Home',
     'reso-infrastructure': 'Infrastructure',
     'reso-legislative': 'Legislative',
-    'reso-lgu-solano-facebook': 'LGU Villasis Facebook',
-    'reso-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'reso-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'reso-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'reso-open-data-philippines': 'Open Data Philippines',
     'reso-ordinance-framework': 'Ordinance Framework',
     'reso-privacy-policy': 'Privacy Policy',
@@ -5381,16 +5381,16 @@ const translations = {
     'reso-volunteer-with-us': 'Volunteer with us',
     'safety-accessibility': 'Accessibility',
     'safety-agriculture': 'Agriculture',
-    'safety-bfp-solano': 'BFP Villasis',
-    'safety-bfp-solano-0936-062-0305': 'BFP Villasis 0936 062 0305',
+    'safety-bfp-villasis': 'BFP Villasis',
+    'safety-bfp-villasis-0936-062-0305': 'BFP Villasis 0936 062 0305',
     'safety-blgf-portal': 'BLGF Portal',
     'safety-business': 'Business',
     'safety-certificates': 'Certificates',
     'safety-citizens-charter': "Citizen's Charter",
     'safety-cmci-dti-portal': 'CMCI DTI Portal',
     'safety-contribute-code-with-us': 'Contribute code with us',
-    'safety-dilg-solano': 'DILG Villasis',
-    'safety-dilg-solano-0906-188-0868': 'DILG Villasis 0906 188 0868',
+    'safety-dilg-villasis': 'DILG Villasis',
+    'safety-dilg-villasis-0906-188-0868': 'DILG Villasis 0906 188 0868',
     'safety-disaster-assistance': 'Disaster Assistance',
     'safety-disaster-preparedness': 'Disaster Preparedness',
     'safety-education': 'Education',
@@ -5398,7 +5398,7 @@ const translations = {
     'safety-emergency-hotlines': 'Emergency Hotlines',
     'safety-emergency-response-and-disaster-preparedness':
       'Emergency response and disaster preparedness programs.',
-    'safety-empowering-the-people-of-solano-with-transparent':
+    'safety-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'safety-environment': 'Environment',
     'safety-fee': 'Fee:',
@@ -5412,31 +5412,31 @@ const translations = {
     'safety-infrastructure': 'Infrastructure',
     'safety-kabalikat-civicom': 'KABALIKAT Civicom',
     'safety-kabalikat-civicom-0905-447-1061': 'KABALIKAT Civicom 0905 447 1061',
-    'safety-lgu-solano-facebook': 'LGU Villasis Facebook',
-    'safety-magro-solano': 'MAGRO Villasis',
-    'safety-magro-solano-0916-174-4979': 'MAGRO Villasis 0916 174 4979',
+    'safety-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'safety-magro-villasis': 'MAGRO Villasis',
+    'safety-magro-villasis-0916-174-4979': 'MAGRO Villasis 0916 174 4979',
     'safety-mayors-office': "Mayor's Office",
     'safety-mayors-office-0917-595-1931': "Mayor's Office 0917 595 1931",
-    'safety-mdrrmo-solano': 'MDRRMO Villasis',
-    'safety-mdrrmo-solano-0926-383-3744': 'MDRRMO Villasis 0926 383 3744',
+    'safety-mdrrmo-villasis': 'MDRRMO Villasis',
+    'safety-mdrrmo-villasis-0926-383-3744': 'MDRRMO Villasis 0926 383 3744',
     'safety-medical': 'Medical',
     'safety-medical-emergency-hotlines': 'Medical Emergency Hotlines',
     'safety-mmg-hospital': 'MMG Hospital',
     'safety-mmg-hospital-0947-498-1746': 'MMG Hospital 0947 498 1746',
-    'safety-mswdo-solano': 'MSWDO Villasis',
-    'safety-mswdo-solano-0916-284-0885': 'MSWDO Villasis 0916 284 0885',
-    'safety-nuvelco-solano': 'NUVELCO Villasis',
-    'safety-nuvelco-solano-0935-812-1081': 'NUVELCO Villasis 0935 812 1081',
+    'safety-mswdo-villasis': 'MSWDO Villasis',
+    'safety-mswdo-villasis-0916-284-0885': 'MSWDO Villasis 0916 284 0885',
+    'safety-nuvelco-villasis': 'NUVELCO Villasis',
+    'safety-nuvelco-villasis-0935-812-1081': 'NUVELCO Villasis 0935 812 1081',
     'safety-office': 'Office:',
-    'safety-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'safety-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'safety-open-data-philippines': 'Open Data Philippines',
     'safety-ordinance-framework': 'Ordinance Framework',
     'safety-pdrrmo-n-vizcaya': 'PDRRMO N. Vizcaya',
     'safety-pdrrmo-n-vizcaya-0917-122-7150': 'PDRRMO N. Vizcaya 0917 122 7150',
     'safety-plt-hospital': 'PLT Hospital',
     'safety-plt-hospital-0920-833-5766': 'PLT Hospital 0920 833 5766',
-    'safety-pnp-solano': 'PNP Villasis',
-    'safety-pnp-solano-0927-400-8033': 'PNP Villasis 0927 400 8033',
+    'safety-pnp-villasis': 'PNP Villasis',
+    'safety-pnp-villasis-0927-400-8033': 'PNP Villasis 0927 400 8033',
     'safety-privacy-policy': 'Privacy Policy',
     'safety-public-safety': 'Public Safety',
     'safety-public-safety-services': 'Public Safety Services',
@@ -5448,8 +5448,8 @@ const translations = {
     'safety-relief-goods-and-evacuation-support': 'Relief goods and evacuation support',
     'safety-resolution-framework': 'Resolution Framework',
     'safety-resources': 'Resources',
-    'safety-rhu-solano': 'RHU Villasis',
-    'safety-rhu-solano-0967-910-3054': 'RHU Villasis 0967 910 3054',
+    'safety-rhu-villasis': 'RHU Villasis',
+    'safety-rhu-villasis-0967-910-3054': 'RHU Villasis 0967 910 3054',
     'safety-salubris-hospital': 'Salubris Hospital',
     'safety-salubris-hospital-0917-108-0452': 'Salubris Hospital 0917 108 0452',
     'safety-sangguniang-bayan': 'Sangguniang Bayan',
@@ -5484,7 +5484,7 @@ const translations = {
     'sitemap-contribute-code-with-us': 'Contribute code with us',
     'sitemap-education': 'Education',
     'sitemap-elected-officials': 'Elected Officials',
-    'sitemap-empowering-the-people-of-solano-with-transparent':
+    'sitemap-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'sitemap-engineering-office': 'Engineering Office',
     'sitemap-environment': 'Environment',
@@ -5502,17 +5502,17 @@ const translations = {
     'sitemap-infrastructure': 'Infrastructure',
     'sitemap-legislative': 'Legislative',
     'sitemap-legislative-documents': 'Legislative Documents',
-    'sitemap-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'sitemap-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'sitemap-local-civil-registrar': 'Local Civil Registrar',
     'sitemap-main-navigation': 'Main Navigation',
     'sitemap-municipal-offices': 'Municipal Offices',
-    'sitemap-navigate-all-pages-and-services-of-better-solano':
+    'sitemap-navigate-all-pages-and-services-of-better-villasis':
       'Navigate all pages and services of BetterVillasis',
     'sitemap-navigation': 'Navigation',
     'sitemap-new-business-application': 'New Business Application',
     'sitemap-news': 'News',
-    'sitemap-official-lgu-solano-portal': 'Official LGU Villasis Portal',
-    'sitemap-official-solano-website': 'Official Villasis Website',
+    'sitemap-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'sitemap-official-villasis-website': 'Official Villasis Website',
     'sitemap-online-payment-order': 'Online Payment Order',
     'sitemap-online-services': 'Online Services',
     'sitemap-open-data-philippines': 'Open Data Philippines',
@@ -5594,7 +5594,7 @@ const translations = {
     'slaughter-duration': 'Duration',
     'slaughter-economic-enterprise-development-office': 'Economic Enterprise & Development Office',
     'slaughter-education': 'Education',
-    'slaughter-empowering-the-people-of-solano-with-transparent':
+    'slaughter-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'slaughter-environment': 'Environment',
     'slaughter-facility-maintenance': 'Facility Maintenance',
@@ -5618,7 +5618,7 @@ const translations = {
     'slaughter-large': 'Large',
     'slaughter-large-cattle-registration-certificate': 'Large Cattle Registration Certificate',
     'slaughter-legislative': 'Legislative',
-    'slaughter-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'slaughter-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'slaughter-location': 'Location',
     'slaughter-meat-inspection-certificate-is-required-for-meat':
       'Meat Inspection Certificate is required for meat transport',
@@ -5629,7 +5629,7 @@ const translations = {
     'slaughter-office-head': 'Office Head',
     'slaughter-office-information': 'Office Information',
     'slaughter-office-personnel': 'Office Personnel',
-    'slaughter-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'slaughter-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'slaughter-open-data-philippines': 'Open Data Philippines',
     'slaughter-operations-management': 'Operations Management',
     'slaughter-ordinance-framework': 'Ordinance Framework',
@@ -5656,7 +5656,7 @@ const translations = {
     'slaughter-see-fee-schedule': 'See fee schedule',
     'slaughter-seedo-head': 'SEEDO Head',
     'slaughter-seedo-slaughterhouse': 'SEEDO - Slaughterhouse',
-    'slaughter-seedo-slaughterhouse-solano-pangasinan':
+    'slaughter-seedo-slaughterhouse-villasis-pangasinan':
       'SEEDO Slaughterhouse, Villasis, Pangasinan',
     'slaughter-select-a-service-to-view-the-detailed-process':
       'Select a service to view the detailed process, requirements, and fees',
@@ -5705,7 +5705,7 @@ const translations = {
     'social-cmci-dti-portal': 'CMCI DTI Portal',
     'social-contribute-code-with-us': 'Contribute code with us',
     'social-education': 'Education',
-    'social-empowering-the-people-of-solano-with-transparent':
+    'social-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'social-environment': 'Environment',
     'social-fee': 'Fee:',
@@ -5713,9 +5713,9 @@ const translations = {
     'social-health': 'Health',
     'social-home': 'Home',
     'social-infrastructure': 'Infrastructure',
-    'social-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'social-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'social-mswdo-services': 'MSWDO Services',
-    'social-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'social-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'social-open-data-philippines': 'Open Data Philippines',
     'social-ordinance-framework': 'Ordinance Framework',
     'social-privacy-policy': 'Privacy Policy',
@@ -5772,7 +5772,7 @@ const translations = {
     'stats-economic-sectors': 'Economic Sectors',
     'stats-economy': 'Economy',
     'stats-education': 'Education',
-    'stats-empowering-the-people-of-solano-with-transparent':
+    'stats-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'stats-environment': 'Environment',
     'stats-finance': 'Finance',
@@ -5797,11 +5797,11 @@ const translations = {
     'stats-key-economic-data-and-business-statistics': 'Key economic data and business statistics',
     'stats-key-indicators-trend-20162024': 'Key Indicators Trend (2016-2024)',
     'stats-lactawan': 'Lactawan',
-    'stats-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'stats-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'stats-local-4055': 'Local 40.55%',
     'stats-municipal-data': 'Municipal Data',
     'stats-municipal-income': 'Municipal Income',
-    'stats-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'stats-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'stats-ordinance-framework': 'Ordinance Framework',
     'stats-osmea': 'Osmeña',
     'stats-overview': 'Overview',
@@ -5831,7 +5831,7 @@ const translations = {
     'stats-sitemap': 'Sitemap',
     'stats-skip-to-main-content': 'Skip to main content',
     'stats-social-services': 'Social Services',
-    'stats-solano-competitive-index': 'Villasis Competitive Index',
+    'stats-villasis-competitive-index': 'Villasis Competitive Index',
     'stats-tax-payments': 'Tax Payments',
     'stats-terms-of-use': 'Terms of Use',
     'stats-trade-amp-commerce': 'Trade &amp; Commerce',
@@ -5851,7 +5851,7 @@ const translations = {
     'svc-cmci-dti-portal': 'CMCI DTI Portal',
     'svc-contribute-code-with-us': 'Contribute code with us',
     'svc-education': 'Education',
-    'svc-empowering-the-people-of-solano-with-transparent':
+    'svc-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'svc-environment': 'Environment',
     'svc-freedom-of-information': 'Freedom of Information',
@@ -5861,9 +5861,9 @@ const translations = {
     'svc-health': 'Health',
     'svc-home': 'Home',
     'svc-infrastructure': 'Infrastructure',
-    'svc-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'svc-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'svc-need-financial-help': 'Need Financial Help',
-    'svc-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'svc-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'svc-open-data-philippines': 'Open Data Philippines',
     'svc-ordinance-framework': 'Ordinance Framework',
     'svc-person-with-disability': 'Person with Disability',
@@ -5891,21 +5891,21 @@ const translations = {
     'tax-cmci-dti-portal': 'CMCI DTI Portal',
     'tax-contribute-code-with-us': 'Contribute code with us',
     'tax-education': 'Education',
-    'tax-empowering-the-people-of-solano-with-transparent':
+    'tax-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'tax-environment': 'Environment',
     'tax-freedom-of-information': 'Freedom of Information',
     'tax-health': 'Health',
     'tax-home': 'Home',
     'tax-infrastructure': 'Infrastructure',
-    'tax-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'tax-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'tax-municipal-accounting-office': 'Municipal Accounting Office',
     'tax-municipal-assessors-office': "Municipal Assessor's Office",
     'tax-municipal-budget-office': 'Municipal Budget Office',
     'tax-municipal-treasurers-office': "Municipal Treasurer's Office",
     'tax-obligation-requests-barangay-budget-review-and':
       'Obligation requests, barangay budget review, and SEF budget preparation',
-    'tax-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'tax-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'tax-online-payment-order': 'Online Payment Order',
     'tax-open-data-philippines': 'Open Data Philippines',
     'tax-ordinance-framework': 'Ordinance Framework',
@@ -6001,7 +6001,7 @@ const translations = {
     'terms-editorial-decisions-about-content-rest-with-the':
       'Editorial decisions about content rest with the website team, guided by public interest and civic responsibility.',
     'terms-education': 'Education',
-    'terms-empowering-the-people-of-solano-with-transparent':
+    'terms-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'terms-environment': 'Environment',
     'terms-errorfree-or-uninterrupted': 'Error-free or uninterrupted',
@@ -6042,13 +6042,13 @@ const translations = {
     'terms-legislative': 'Legislative',
     'terms-legitimate-concerns-will-be-reviewed-in-good':
       'Legitimate concerns will be reviewed in good faith by volunteers.',
-    'terms-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'terms-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'terms-limitation-of-liability': 'Limitation of Liability',
     'terms-modifications': 'Modifications',
     'terms-no-professional-advice': 'No Professional Advice',
     'terms-noninfringement-of-intellectual-property-rights':
       'Non-infringement of intellectual property rights',
-    'terms-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'terms-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'terms-open-data-philippines': 'Open Data Philippines',
     'terms-ordinance-framework': 'Ordinance Framework',
     'terms-our-response-process': 'Our Response Process',
@@ -6175,7 +6175,7 @@ const translations = {
     'treas-discount': 'Discount:',
     'treas-discountpenalty': 'Discount/Penalty',
     'treas-education': 'Education',
-    'treas-empowering-the-people-of-solano-with-transparent':
+    'treas-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'treas-environment': 'Environment',
     'treas-fee': 'Fee:',
@@ -6185,7 +6185,7 @@ const translations = {
     'treas-free': 'Free',
     'treas-freedom-of-information': 'Freedom of Information',
     'treas-government': 'Government',
-    'treas-ground-floor-municipal-hall-solano-pangasinan':
+    'treas-ground-floor-municipal-hall-villasis-pangasinan':
       'Ground Floor, Municipal Hall, Villasis, Pangasinan',
     'treas-health': 'Health',
     'treas-home': 'Home',
@@ -6206,7 +6206,7 @@ const translations = {
     'treas-keep-all-official-receipts-for-records': 'Keep all official receipts for records',
     'treas-late-payment': 'Late Payment',
     'treas-legislative': 'Legislative',
-    'treas-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'treas-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'treas-location': 'Location',
     'treas-march-31': 'March 31',
     'treas-maximum-72-36-months': 'Maximum 72% (36 months)',
@@ -6217,7 +6217,7 @@ const translations = {
     'treas-no-discountpenalty': 'No discount/penalty',
     'treas-office': 'Office',
     'treas-office-information': 'Office Information',
-    'treas-official-lgu-solano-portal': 'Official LGU Villasis Portal',
+    'treas-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
     'treas-official-receipt': 'Official Receipt',
     'treas-open-data-philippines': 'Open Data Philippines',
     'treas-ordinance-framework': 'Ordinance Framework',
@@ -6299,7 +6299,7 @@ const translations = {
     'tricycle-contact': 'Contact',
     'tricycle-contribute-code-with-us': 'Contribute code with us',
     'tricycle-education': 'Education',
-    'tricycle-empowering-the-people-of-solano-with-transparent':
+    'tricycle-empowering-the-people-of-villasis-with-transparent':
       'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
     'tricycle-encoding-of-application': 'Encoding of Application',
     'tricycle-environment': 'Environment',
@@ -6320,7 +6320,7 @@ const translations = {
     'tricycle-inspection-of-tricycle-unit': 'Inspection of Tricycle Unit',
     'tricycle-legislative': 'Legislative',
     'tricycle-mayors-approval': "Mayor's Approval",
-    'tricycle-municipal-hall-solano-pangasinan': 'Municipal Hall, Villasis, Pangasinan',
+    'tricycle-municipal-hall-villasis-pangasinan': 'Municipal Hall, Villasis, Pangasinan',
     'tricycle-municipal-mayor-approves-the-application-form':
       'Municipal Mayor approves the application form',
     'tricycle-municipal-treasurers-office-collects-the-fees':
@@ -6410,58 +6410,58 @@ const translations = {
     'tax-property-desc': 'Annual tax on land and improvements',
 
     // Villasis Quiz
-    'accessibility-solano-quiz': 'Villasis Quiz',
-    'acct-solano-quiz': 'Villasis Quiz',
-    'agri-solano-quiz': 'Villasis Quiz',
-    'assessor-solano-quiz': 'Villasis Quiz',
-    'birth-solano-quiz': 'Villasis Quiz',
-    'biz-solano-quiz': 'Villasis Quiz',
-    'bpls-solano-quiz': 'Villasis Quiz',
-    'budget-solano-quiz': 'Villasis Quiz',
-    'cert-solano-quiz': 'Villasis Quiz',
-    'civil-solano-quiz': 'Villasis Quiz',
-    'contact-solano-quiz': 'Villasis Quiz',
-    'death-solano-quiz': 'Villasis Quiz',
-    'edu-solano-quiz': 'Villasis Quiz',
-    'eng-solano-quiz': 'Villasis Quiz',
-    'env-solano-quiz': 'Villasis Quiz',
-    'err403-solano-quiz': 'Villasis Quiz',
-    'err404-solano-quiz': 'Villasis Quiz',
-    'err500-solano-quiz': 'Villasis Quiz',
-    'faq-solano-quiz': 'Villasis Quiz',
-    'gensvc-solano-quiz': 'Villasis Quiz',
-    'gov-solano-quiz': 'Villasis Quiz',
-    'health-solano-quiz': 'Villasis Quiz',
-    'home-solano-quiz': 'Villasis Quiz',
-    'hr-solano-quiz': 'Villasis Quiz',
-    'infra-solano-quiz': 'Villasis Quiz',
-    'legis-solano-quiz': 'Villasis Quiz',
-    'magri-solano-quiz': 'Villasis Quiz',
-    'market-solano-quiz': 'Villasis Quiz',
-    'marriage-solano-quiz': 'Villasis Quiz',
-    'mbudget-solano-quiz': 'Villasis Quiz',
-    'mcivil-solano-quiz': 'Villasis Quiz',
-    'mgensvc-solano-quiz': 'Villasis Quiz',
-    'mswdo-solano-quiz': 'Villasis Quiz',
-    'mswdo-svc-solano-quiz': 'Villasis Quiz',
-    'news-solano-quiz': 'Villasis Quiz',
-    'officials-solano-quiz': 'Villasis Quiz',
-    'ord-solano-quiz': 'Villasis Quiz',
-    'plan-solano-quiz': 'Villasis Quiz',
-    'privacy-solano-quiz': 'Villasis Quiz',
-    'propdec-solano-quiz': 'Villasis Quiz',
-    'reso-solano-quiz': 'Villasis Quiz',
-    'safety-solano-quiz': 'Villasis Quiz',
-    'sitemap-solano-quiz': 'Villasis Quiz',
-    'slaughter-solano-quiz': 'Villasis Quiz',
-    'social-solano-quiz': 'Villasis Quiz',
-    'stats-solano-quiz': 'Villasis Quiz',
-    'svc-solano-quiz': 'Villasis Quiz',
-    'tax-solano-quiz': 'Villasis Quiz',
-    'terms-solano-quiz': 'Villasis Quiz',
-    'treas-solano-quiz': 'Villasis Quiz',
-    'tricycle-solano-quiz': 'Villasis Quiz',
-    'home-how-well-do-you-know-solano-pangasinan': 'How well do you know Villasis, Pangasinan?',
+    'accessibility-villasis-quiz': 'Villasis Quiz',
+    'acct-villasis-quiz': 'Villasis Quiz',
+    'agri-villasis-quiz': 'Villasis Quiz',
+    'assessor-villasis-quiz': 'Villasis Quiz',
+    'birth-villasis-quiz': 'Villasis Quiz',
+    'biz-villasis-quiz': 'Villasis Quiz',
+    'bpls-villasis-quiz': 'Villasis Quiz',
+    'budget-villasis-quiz': 'Villasis Quiz',
+    'cert-villasis-quiz': 'Villasis Quiz',
+    'civil-villasis-quiz': 'Villasis Quiz',
+    'contact-villasis-quiz': 'Villasis Quiz',
+    'death-villasis-quiz': 'Villasis Quiz',
+    'edu-villasis-quiz': 'Villasis Quiz',
+    'eng-villasis-quiz': 'Villasis Quiz',
+    'env-villasis-quiz': 'Villasis Quiz',
+    'err403-villasis-quiz': 'Villasis Quiz',
+    'err404-villasis-quiz': 'Villasis Quiz',
+    'err500-villasis-quiz': 'Villasis Quiz',
+    'faq-villasis-quiz': 'Villasis Quiz',
+    'gensvc-villasis-quiz': 'Villasis Quiz',
+    'gov-villasis-quiz': 'Villasis Quiz',
+    'health-villasis-quiz': 'Villasis Quiz',
+    'home-villasis-quiz': 'Villasis Quiz',
+    'hr-villasis-quiz': 'Villasis Quiz',
+    'infra-villasis-quiz': 'Villasis Quiz',
+    'legis-villasis-quiz': 'Villasis Quiz',
+    'magri-villasis-quiz': 'Villasis Quiz',
+    'market-villasis-quiz': 'Villasis Quiz',
+    'marriage-villasis-quiz': 'Villasis Quiz',
+    'mbudget-villasis-quiz': 'Villasis Quiz',
+    'mcivil-villasis-quiz': 'Villasis Quiz',
+    'mgensvc-villasis-quiz': 'Villasis Quiz',
+    'mswdo-villasis-quiz': 'Villasis Quiz',
+    'mswdo-svc-villasis-quiz': 'Villasis Quiz',
+    'news-villasis-quiz': 'Villasis Quiz',
+    'officials-villasis-quiz': 'Villasis Quiz',
+    'ord-villasis-quiz': 'Villasis Quiz',
+    'plan-villasis-quiz': 'Villasis Quiz',
+    'privacy-villasis-quiz': 'Villasis Quiz',
+    'propdec-villasis-quiz': 'Villasis Quiz',
+    'reso-villasis-quiz': 'Villasis Quiz',
+    'safety-villasis-quiz': 'Villasis Quiz',
+    'sitemap-villasis-quiz': 'Villasis Quiz',
+    'slaughter-villasis-quiz': 'Villasis Quiz',
+    'social-villasis-quiz': 'Villasis Quiz',
+    'stats-villasis-quiz': 'Villasis Quiz',
+    'svc-villasis-quiz': 'Villasis Quiz',
+    'tax-villasis-quiz': 'Villasis Quiz',
+    'terms-villasis-quiz': 'Villasis Quiz',
+    'treas-villasis-quiz': 'Villasis Quiz',
+    'tricycle-villasis-quiz': 'Villasis Quiz',
+    'home-how-well-do-you-know-villasis-pangasinan': 'How well do you know Villasis, Pangasinan?',
     'home-evaluate-your-familiarity-with-the-municipalitys':
       "Evaluate your familiarity with the municipality\'s heritage, cultural identity, and geographic significance through an interactive knowledge assessment designed to showcase one of Pangasinan\'s most prominent localities.",
     'home-take-the-quiz': 'Take the Quiz',
@@ -7059,9 +7059,9 @@ const translations = {
     'a11y-all-functionality-available-using-only-a-keyboard':
       'Lahat ng functionality ay magagamit gamit lamang ang keyboard.',
     'a11y-all-images-have-descriptive-alt-text': 'Lahat ng larawan ay may deskriptibong alt text.',
-    'a11y-better-solano-is-committed-to-ensuring-digital':
+    'a11y-better-villasis-is-committed-to-ensuring-digital':
       'Ang BetterVillasis ay nakatuon sa pagtiyak ng digital na accessibility para sa mga taong maaari kapansanan. Patuloy naming pinapabuti ang karanasan ng gumagamit para sa lahat sa inilalapat ang mga kaugnay na pamantayan ng accessibility.',
-    'a11y-better-solano-is-committed-to-ensuring-that-our':
+    'a11y-better-villasis-is-committed-to-ensuring-that-our':
       'Ang BetterVillasis ay nakatuon sa pagtiyak na ang aming mga digital na serbisyo ay naa-access ng lahat ng mamamayan, anuman ang kakayahan. Kami view accessibility hindi as isang feature, ngunit as isang fundamental right.',
     'a11y-blgf-portal': 'BLGF Portal',
     'a11y-business': 'Negosyo',
@@ -7073,7 +7073,7 @@ const translations = {
     'a11y-conformant': 'Sumusunod',
     'a11y-css3': 'CSS3',
     'a11y-education': 'Edukasyon',
-    'a11y-empowering-the-people-of-solano-with-transparent':
+    'a11y-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'a11y-environment': 'Kapaligiran',
     'a11y-freedom-of-information': 'Kalayaan sa Impormasyon',
@@ -7086,13 +7086,13 @@ const translations = {
     'a11y-javascript': 'JavaScript',
     'a11y-keyboard-navigation': 'Nabigasyon sa Keyboard',
     'a11y-last-updated-november-29-2025': 'Huling na-update: November 29, 2025',
-    'a11y-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'a11y-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'a11y-meets-wcag-aa-contrast-requirements':
       'Natutugunan ang mga kinakailangan sa contrast ng WCAG AA.',
     'a11y-no-time-limits': 'Walang Limitasyon sa Oras',
     'a11y-no-time-limits-on-reading-or-interacting':
       'Walang limitasyon sa oras sa pagbabasa o pakikipag-ugnayan.',
-    'a11y-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'a11y-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'a11y-open-data-philippines': 'Open Data Philippines',
     'a11y-ordinance-framework': 'Balangkas ng Ordinansa',
     'a11y-privacy-policy': 'Patakaran sa Pagkapribado',
@@ -7173,7 +7173,7 @@ const translations = {
     'acct-dtr-leave-forms-ot-authorization': 'DTR, mga form ng Leave, awtorisasyon ng OT',
     'acct-duration': 'Tagal',
     'acct-education': 'Edukasyon',
-    'acct-empowering-the-people-of-solano-with-transparent':
+    'acct-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'acct-environment': 'Kapaligiran',
     'acct-evangeline-b-ramos': 'Evangeline B. Ramos',
@@ -7199,20 +7199,20 @@ const translations = {
     'acct-key-personnel-handling-accounting-services':
       'Key mga tauhan humahawak ng mga serbisyo ng accounting',
     'acct-legislative': 'Lehislatura',
-    'acct-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'acct-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'acct-location': 'Lokasyon',
     'acct-mary-jane-c-salvador': 'Mary Jane C. Salvador',
     'acct-mun-accounting': 'Mun. Accounting',
     'acct-municipal-accountant': 'Accountant ng Munisipalidad',
     'acct-municipal-accounting-office': 'Opisina ng Accounting ng Munisipalidad',
-    'acct-municipal-accounting-office-municipal-hall-solano':
+    'acct-municipal-accounting-office-municipal-hall-villasis':
       'Pangmunisipyo Opisina ng Accounting, Munisipyo, Villasis, Pangasinan',
     'acct-municipal-hall': 'Munisipyo',
     'acct-obligation-request-obr': 'Kahilingan ng Obligasyon (ObR)',
     'acct-office': 'Opisina',
     'acct-office-information': 'Impormasyon ng Opisina',
     'acct-office-personnel': 'Mga Tauhan ng Opisina',
-    'acct-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'acct-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'acct-ongoing': 'Kasalukuyan',
     'acct-open-data-philippines': 'Open Data Philippines',
     'acct-ordinance-framework': 'Balangkas ng Ordinansa',
@@ -7308,15 +7308,15 @@ const translations = {
     'agri-cmci-dti-portal': 'CMCI DTI Portal',
     'agri-contribute-code-with-us': 'Mag-ambag ng code sa amin',
     'agri-education': 'Edukasyon',
-    'agri-empowering-the-people-of-solano-with-transparent':
+    'agri-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'agri-environment': 'Kapaligiran',
     'agri-freedom-of-information': 'Kalayaan sa Impormasyon',
     'agri-health': 'Kalusugan',
     'agri-home': 'Tahanan',
     'agri-infrastructure': 'Imprastraktura',
-    'agri-lgu-solano-facebook': 'LGU Villasis Facebook',
-    'agri-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'agri-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'agri-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'agri-open-data-philippines': 'Open Data Philippines',
     'agri-ordinance-framework': 'Balangkas ng Ordinansa',
     'agri-privacy-policy': 'Patakaran sa Pagkapribado',
@@ -7351,7 +7351,7 @@ const translations = {
       'Pagtatasa at pagpapahalaga ng mga tunay na ari-arian para sa layunin ng pagbubuwis',
     'assessor-assessors-staff-will-conduct-onsite-inspection':
       'Ang kawani ng Tagapagtasa ay magsasagawa ng on-site na inspeksyon at pagsukat ng ari-arian.',
-    'assessor-assessorsolanogovph': 'assessor@villasis.gov.ph',
+    'assessor-assessorvillasisgovph': 'assessor@villasis.gov.ph',
     'assessor-availability': 'Pagkakaroon',
     'assessor-blgf-portal': 'BLGF Portal',
     'assessor-bring-original-documents': 'Dalhin orihinal mga dokumento',
@@ -7379,7 +7379,7 @@ const translations = {
     'assessor-duplicate-copy': 'Duplikadong Kopya',
     'assessor-education': 'Edukasyon',
     'assessor-email': 'Email',
-    'assessor-empowering-the-people-of-solano-with-transparent':
+    'assessor-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'assessor-environment': 'Kapaligiran',
     'assessor-fee': 'Bayad',
@@ -7407,14 +7407,14 @@ const translations = {
     'assessor-land-reclassification': 'Reklasipikasyon ng Lupa',
     'assessor-land-reclassification-changes-the-category-of':
       'Land reclassification mga pagbabago ang category ng lupa para sa pagtatasa mga layunin, na affects ang naaangkop pagtatasa level sa tax rate.',
-    'assessor-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'assessor-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'assessor-lis-pendens': 'Lis Pendens',
     'assessor-list-of-all-properties-declared-under-a-persons':
       'Listahan ng lahat ng ari-ariang idineklara sa pangalan ng isang tao.',
     'assessor-location': 'Lokasyon',
     'assessor-mortgage-annotation': 'Anotasyon ng Mortgage',
     'assessor-municipal-assessors-office': 'Opisina ng Tagapagtasa ng Munisipalidad',
-    'assessor-municipal-hall-ground-floor-solano-pangasinan':
+    'assessor-municipal-hall-ground-floor-villasis-pangasinan':
       'Munisipyo, Unang Palapag, Villasis, Pangasinan 3708',
     'assessor-new-owner': 'Bagong May-ari',
     'assessor-new-tax-declaration': 'Bago Deklarasyon ng Buwis',
@@ -7427,7 +7427,7 @@ const translations = {
     'assessor-office-hours': 'Oras ng Opisina',
     'assessor-official-copy-of-tax-declaration-for-legal-and':
       'Opisyal na kopya ng tax declaration para sa legal at layuning pangbangko.',
-    'assessor-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'assessor-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'assessor-open-data-philippines': 'Open Data Philippines',
     'assessor-ordinance-framework': 'Balangkas ng Ordinansa',
     'assessor-ownercreditor': 'May-ari/Pinagkakautangan',
@@ -7529,7 +7529,7 @@ const translations = {
     'bc-documents-needed-for-your-application':
       'Mga dokumentong kailangan para sa iyong aplikasyon',
     'bc-education': 'Edukasyon',
-    'bc-empowering-the-people-of-solano-with-transparent':
+    'bc-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'bc-environment': 'Kapaligiran',
     'bc-fee': 'Bayad',
@@ -7549,13 +7549,13 @@ const translations = {
     'bc-legislative': 'Lehislatura',
     'bc-local-civil-registrar': 'Lokal na Tagapagrehistro Sibil',
     'bc-marriage-certificate': 'Sertipiko ng Kasal',
-    'bc-municipal-hall-2nd-floor-solano-pangasinan':
+    'bc-municipal-hall-2nd-floor-villasis-pangasinan':
       'Munisipyo, Ikalawang Palapag Villasis, Pangasinan',
     'bc-need-help': 'Kailangan Tulong?',
     'bc-office-information': 'Impormasyon ng Opisina',
     'bc-official-certified-copy-of-birth-certificate':
       'Opisyal na sertipikadong kopya ng sertipiko ng kapanganakan na nakarehistro sa Villasis',
-    'bc-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'bc-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'bc-open-data-philippines': 'Open Data Philippines',
     'bc-ordinance-framework': 'Balangkas ng Ordinansa',
     'bc-ownerrepresentative': 'May-ari/Kinatawan',
@@ -7615,7 +7615,7 @@ const translations = {
     'biz-cmci-dti-portal': 'CMCI DTI Portal',
     'biz-contribute-code-with-us': 'Mag-ambag ng code sa amin',
     'biz-education': 'Edukasyon',
-    'biz-empowering-the-people-of-solano-with-transparent':
+    'biz-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'biz-environment': 'Kapaligiran',
     'biz-freedom-of-information': 'Kalayaan sa Impormasyon',
@@ -7624,13 +7624,13 @@ const translations = {
       'Pagkatay ng baboy, baka, kambing, at kalabaw na may mga serbisyo ng inspeksyon ng karne',
     'biz-home': 'Tahanan',
     'biz-infrastructure': 'Imprastraktura',
-    'biz-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'biz-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'biz-market-clearance-entrance-fees-vendor-services':
       'Market clearance, mga bayad sa pagpasok, mga serbisyo sa vendor, at pagbibigay ng CTC',
     'biz-new-business-application': 'Bago Business Aplikasyon',
     'biz-new-permits-renewals-mayors-clearance-and-other':
       "Bagong mga permiso, mga pag-renew, Mayor's clearance, sa iba pang permiso sa negosyos",
-    'biz-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'biz-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'biz-open-data-philippines': 'Open Data Philippines',
     'biz-ordinance-framework': 'Balangkas ng Ordinansa',
     'biz-privacy-policy': 'Patakaran sa Pagkapribado',
@@ -7714,7 +7714,7 @@ const translations = {
     'bpl-duly-accomplished-application-form': 'Wastong napunang Application Form',
     'bpl-duration': 'Tagal',
     'bpl-education': 'Edukasyon',
-    'bpl-empowering-the-people-of-solano-with-transparent':
+    'bpl-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'bpl-environment': 'Kapaligiran',
     'bpl-fee': 'Bayad',
@@ -7749,7 +7749,7 @@ const translations = {
       'Late renewal incurs 25% karagdagang singil + 2% buwanang interes',
     'bpl-legislative': 'Lehislatura',
     'bpl-letter-of-intent': 'Sulat of Intent',
-    'bpl-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'bpl-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'bpl-licensing-officer': 'Opisyal ng Lisensya',
     'bpl-list-of-activitiesprogram': 'Listahan ng mga aktibidad/programa',
     'bpl-location': 'Lokasyon',
@@ -7771,7 +7771,7 @@ const translations = {
     'bpl-office': 'Opisina',
     'bpl-office-information': 'Impormasyon ng Opisina',
     'bpl-office-personnel': 'Mga Tauhan ng Opisina',
-    'bpl-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'bpl-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'bpl-official-receipt': 'Opisyal na Resibo',
     'bpl-open-data-philippines': 'Open Data Philippines',
     'bpl-order-of-payment': 'Order of Pagbabayad',
@@ -7865,13 +7865,13 @@ const translations = {
     'budget-contractor': 'Kontratista',
     'budget-contribute-code-with-us': 'Mag-ambag ng code sa amin',
     'budget-debt-service': 'Serbisyo sa Utang',
-    'budget-dpwh-infrastructure-projects-in-solano':
+    'budget-dpwh-infrastructure-projects-in-villasis':
       'Mga Proyekto ng Imprastraktura ng DPWH sa Villasis',
     'budget-dpwh-transparency-portal': 'DPWH Transparency Portal',
     'budget-economic-services': 'Mga Serbisyong Pang-ekonomiya',
     'budget-education': 'Edukasyon',
     'budget-egb-construction-corporation': 'EGB Construction Corporation',
-    'budget-empowering-the-people-of-solano-with-transparent':
+    'budget-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'budget-environment': 'Kapaligiran',
     'budget-expenditure-allocation': 'Alokasyon ng Gastusin',
@@ -7897,13 +7897,13 @@ const translations = {
     'budget-interest-charges': 'Interes & Mga singil',
     'budget-jan-mar': 'Ene - Mar',
     'budget-legislative': 'Lehislatura',
-    'budget-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'budget-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'budget-local-sources': 'Mga Lokal na Pinagmumulan',
-    'budget-magat-river-bagahabag-section-solano-pangasinan':
+    'budget-magat-river-bagahabag-section-villasis-pangasinan':
       'Ilog Magat, Seksyon ng Bagahabag, Villasis, Pangasinan',
-    'budget-magat-river-bangar-section-1-brgy-bangar-solano':
+    'budget-magat-river-bangar-section-1-brgy-bangar-villasis':
       'Magat River, Bangar Seksyon 1, Brgy. Bangar, Villasis, Pangasinan',
-    'budget-magat-river-bangar-section-2-brgy-bangar-solano':
+    'budget-magat-river-bangar-section-2-brgy-bangar-villasis':
       'Magat River, Bangar Seksyon 2, Brgy. Bangar, Villasis, Pangasinan',
     'budget-major-development-projects-serving-the-community':
       'Mga pangunahing proyekto ng pagpapaunlad na nagsisilbi sa komunidad',
@@ -7952,15 +7952,15 @@ const translations = {
     'cert-cmci-dti-portal': 'CMCI DTI Portal',
     'cert-contribute-code-with-us': 'Mag-ambag ng code sa amin',
     'cert-education': 'Edukasyon',
-    'cert-empowering-the-people-of-solano-with-transparent':
+    'cert-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'cert-environment': 'Kapaligiran',
     'cert-freedom-of-information': 'Kalayaan sa Impormasyon',
     'cert-health': 'Kalusugan',
     'cert-home': 'Tahanan',
     'cert-infrastructure': 'Imprastraktura',
-    'cert-lgu-solano-facebook': 'LGU Villasis Facebook',
-    'cert-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'cert-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'cert-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'cert-open-data-philippines': 'Open Data Philippines',
     'cert-ordinance-framework': 'Balangkas ng Ordinansa',
     'cert-privacy-policy': 'Patakaran sa Pagkapribado',
@@ -7978,8 +7978,8 @@ const translations = {
     'cert-volunteer-with-us': 'Mag-volunteer sa amin',
     'contact-accessibility': 'Aksesibilidad',
     'contact-agriculture': 'Agrikultura',
-    'contact-bfp-solano': 'BFP Villasis',
-    'contact-bfp-solano-0936-062-0305': 'BFP Villasis 0936 062 0305',
+    'contact-bfp-villasis': 'BFP Villasis',
+    'contact-bfp-villasis-0936-062-0305': 'BFP Villasis 0936 062 0305',
     'contact-blgf-portal': 'BLGF Portal',
     'contact-break': 'Pahinga',
     'contact-business': 'Negosyo',
@@ -7987,10 +7987,10 @@ const translations = {
     'contact-citizens-charter': "Citizen's Charter",
     'contact-cmci-dti-portal': 'CMCI DTI Portal',
     'contact-contact': 'Makipag-ugnayan',
-    'contact-dilg-solano': 'DILG Villasis',
-    'contact-dilg-solano-0906-188-0868': 'DILG Villasis 0906 188 0868',
+    'contact-dilg-villasis': 'DILG Villasis',
+    'contact-dilg-villasis-0906-188-0868': 'DILG Villasis 0906 188 0868',
     'contact-education': 'Edukasyon',
-    'contact-empowering-the-people-of-solano-with-transparent':
+    'contact-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'contact-environment': 'Kapaligiran',
     'contact-for-medical-emergencies-and-hospital-inquiries':
@@ -8001,25 +8001,25 @@ const translations = {
     'contact-infrastructure': 'Imprastraktura',
     'contact-kabalikat-civicom': 'KABALIKAT Civicom',
     'contact-kabalikat-civicom-0905-447-1061': 'KABALIKAT Civicom 0905 447 1061',
-    'contact-lgu-solano-facebook': 'LGU Villasis Facebook',
-    'contact-lgusolanonvgmailcom': 'ilovevillasis@gmail.com',
+    'contact-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'contact-lguvillasisnvgmailcom': 'ilovevillasis@gmail.com',
     'contact-lunch-break': 'Tanghalian',
-    'contact-magro-solano': 'MAGRO Villasis',
-    'contact-magro-solano-0916-174-4979': 'MAGRO Villasis 0916 174 4979',
+    'contact-magro-villasis': 'MAGRO Villasis',
+    'contact-magro-villasis-0916-174-4979': 'MAGRO Villasis 0916 174 4979',
     'contact-mayors-office': 'Opisina ng Punong Bayan',
     'contact-mayors-office-0917-595-1931': 'Opisina ng Punong Bayan 0917 595 1931',
-    'contact-mdrrmo-solano': 'MDRRMO Villasis',
-    'contact-mdrrmo-solano-0926-383-3744': 'MDRRMO Villasis 0926 383 3744',
+    'contact-mdrrmo-villasis': 'MDRRMO Villasis',
+    'contact-mdrrmo-villasis-0926-383-3744': 'MDRRMO Villasis 0926 383 3744',
     'contact-medical-emergency-hotlines': 'Mga Medikal na Emergency Hotline',
     'contact-mmg-hospital': 'MMG Hospital',
     'contact-mmg-hospital-0947-498-1746': 'MMG Hospital 0947 498 1746',
     'contact-mobile': 'Mobile',
-    'contact-mswdo-solano': 'MSWDO Villasis',
-    'contact-mswdo-solano-0916-284-0885': 'MSWDO Villasis 0916 284 0885',
+    'contact-mswdo-villasis': 'MSWDO Villasis',
+    'contact-mswdo-villasis-0916-284-0885': 'MSWDO Villasis 0916 284 0885',
     'contact-national-local-holidays': 'Pambansa & Lokal Holidays',
-    'contact-nuvelco-solano': 'NUVELCO Villasis',
-    'contact-nuvelco-solano-0935-812-1081': 'NUVELCO Villasis 0935 812 1081',
-    'contact-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'contact-nuvelco-villasis': 'NUVELCO Villasis',
+    'contact-nuvelco-villasis-0935-812-1081': 'NUVELCO Villasis 0935 812 1081',
+    'contact-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'contact-open': 'Buksan',
     'contact-open-data-philippines': 'Open Data Philippines',
     'contact-ordinance-framework': 'Balangkas ng Ordinansa',
@@ -8027,8 +8027,8 @@ const translations = {
     'contact-pdrrmo-n-vizcaya-0917-122-7150': 'PDRRMO N. Vizcaya 0917 122 7150',
     'contact-plt-hospital': 'PLT Hospital',
     'contact-plt-hospital-0920-833-5766': 'PLT Hospital 0920 833 5766',
-    'contact-pnp-solano': 'PNP Villasis',
-    'contact-pnp-solano-0927-400-8033': 'PNP Villasis 0927 400 8033',
+    'contact-pnp-villasis': 'PNP Villasis',
+    'contact-pnp-villasis-0927-400-8033': 'PNP Villasis 0927 400 8033',
     'contact-privacy-policy': 'Patakaran sa Pagkapribado',
     'contact-public-safety': 'Kaligtasang Pampubliko',
     'contact-quick-links': 'Mga Mabilisang Link',
@@ -8038,8 +8038,8 @@ const translations = {
     'contact-red-cross-0917-507-9950': 'Red Cross 0917 507 9950',
     'contact-resolution-framework': 'Balangkas ng Resolusyon',
     'contact-resources': 'Mga Mapagkukunan',
-    'contact-rhu-solano': 'RHU Villasis',
-    'contact-rhu-solano-0967-910-3054': 'RHU Villasis 0967 910 3054',
+    'contact-rhu-villasis': 'RHU Villasis',
+    'contact-rhu-villasis-0967-910-3054': 'RHU Villasis 0967 910 3054',
     'contact-salubris-hospital': 'Salubris Hospital',
     'contact-salubris-hospital-0917-108-0452': 'Salubris Hospital 0917 108 0452',
     'contact-sangguniang-bayan': 'Sangguniang Bayan',
@@ -8112,7 +8112,7 @@ const translations = {
     'cr-document-owner': 'May-ari ng Dokumento',
     'cr-education': 'Edukasyon',
     'cr-email': 'Email',
-    'cr-empowering-the-people-of-solano-with-transparent':
+    'cr-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'cr-environment': 'Kapaligiran',
     'cr-fee': 'Bayad',
@@ -8133,14 +8133,14 @@ const translations = {
       'Issuance of kasal mga sertipiko and kasal lisensya',
     'cr-late-registration-of-birth-marriage-or-death':
       'Late registration of kapanganakan, kasal, or kamatayan',
-    'cr-lcrsolanogovph': 'lcr@villasis.gov.ph',
+    'cr-lcrvillasisgovph': 'lcr@villasis.gov.ph',
     'cr-legal-process-to-legitimize-children-born-out-of':
       'Legal na proseso upang gawing lehitimo ang mga batang ipinanganak sa labas ng kasal',
     'cr-legitimation': 'Lehitimasyon',
     'cr-legitimation-annotation': 'Anotasyon ng Lehitimasyon',
     'cr-legitimation-is-the-legal-process-by-which':
       "Legitimation is the legal iproseso by which mga bata born out of wedlock are legitimized by the subsequent kasal of their mga magulang. This is annotated on the child's kapanganakan sertipiko.",
-    'cr-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'cr-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'cr-license-waiting': 'Paghihintay ng Lisensya',
     'cr-local-civil-registrar': 'Lokal na Tagapagrehistro Sibil',
     'cr-location': 'Lokasyon',
@@ -8150,10 +8150,10 @@ const translations = {
     'cr-marriage-license-requirements': 'Lisensya sa Kasal Mga kinakailangan',
     'cr-municipal-civil-registrar': 'Tagapagrehistro Sibil ng Munisipalidad',
     'cr-municipal-civil-registrars-office': 'Pangmunisipyo Opisina ng Tagapagrehistro Sibil',
-    'cr-municipal-hall-ground-floor-solano-pangasinan':
+    'cr-municipal-hall-ground-floor-villasis-pangasinan':
       'Munisipyo, Unang Palapag, Villasis, Pangasinan 3708',
     'cr-office-hours': 'Oras ng Opisina',
-    'cr-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'cr-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'cr-open-data-philippines': 'Open Data Philippines',
     'cr-ordinance-framework': 'Balangkas ng Ordinansa',
     'cr-ownerrelative': 'May-ari/Kamag-anak',
@@ -8253,7 +8253,7 @@ const translations = {
     'dc-education': 'Edukasyon',
     'dc-embalmer': 'Embalmer',
     'dc-embalmers-certification': 'Sertipikasyon ng Embalmer',
-    'dc-empowering-the-people-of-solano-with-transparent':
+    'dc-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'dc-environment': 'Kapaligiran',
     'dc-fee': 'Bayad',
@@ -8283,17 +8283,17 @@ const translations = {
       'Is there a bayad for kamatayan sertipiko registration?',
     'dc-juvy': 'Juvy',
     'dc-legislative': 'Lehislatura',
-    'dc-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'dc-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'dc-local-civil-registrar': 'Lokal na Tagapagrehistro Sibil',
     'dc-marriage-certificate': 'Sertipiko ng Kasal',
     'dc-mho-certification-of-cause-of-death': 'Sertipikasyon ng MHO ng Sanhi ng Pagkamatay',
     'dc-mto-collection-officer': 'MTO Collection Opisyal',
-    'dc-municipal-hall-2nd-floor-solano-pangasinan':
+    'dc-municipal-hall-2nd-floor-villasis-pangasinan':
       'Munisipyo, Ikalawang Palapag Villasis, Pangasinan',
     'dc-municipal-health-officer': 'Opisyal ng Kalusugan ng Munisipalidad',
     'dc-need-help': 'Kailangan Tulong?',
     'dc-office-information': 'Impormasyon ng Opisina',
-    'dc-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'dc-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'dc-oliver': 'Oliver',
     'dc-oliver-receiving-officer': 'Oliver - Receiving Opisyal',
     'dc-open-data-philippines': 'Open Data Philippines',
@@ -8371,7 +8371,7 @@ const translations = {
     'edu-education': 'Edukasyon',
     'edu-empowering-filipino-students-and-educators-with':
       'Empowering Filipino students and educators with 1,000+ libre and open-source productivity tools across 18 categories — from dokumento processing and design to AI and development.',
-    'edu-empowering-the-people-of-solano-with-transparent':
+    'edu-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'edu-environment': 'Kapaligiran',
     'edu-free-tools-for-education': 'Libreng Tools para sa Education',
@@ -8382,13 +8382,13 @@ const translations = {
     'edu-higher-educational-institutions': 'Mga Institusyon ng Mas Mataas na Edukasyon',
     'edu-home': 'Tahanan',
     'edu-infrastructure': 'Imprastraktura',
-    'edu-isaiah-christian-academy-of-solano-inc': 'Isaiah Christian Academy of Villasis, Inc.',
+    'edu-isaiah-christian-academy-of-villasis-inc': 'Isaiah Christian Academy of Villasis, Inc.',
     'edu-kids-workshop-learning-center': 'Kids Workshop Learning Center',
     'edu-lactawan-elementary-school': 'Lactawan Elementary School',
-    'edu-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'edu-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'edu-nio-jesus-de-praga-learning': 'Niño Jesus de Praga Learning',
     'edu-pangasinan-caregiver-academy': 'Pangasinan Caregiver Academy',
-    'edu-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'edu-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'edu-open-data-philippines': 'Open Data Philippines',
     'edu-ordinance-framework': 'Balangkas ng Ordinansa',
     'edu-pilar-d-galima-elementary-school': 'Pilar D. Galima Elementary School',
@@ -8399,7 +8399,7 @@ const translations = {
     'edu-quick-links': 'Mga Mabilisang Link',
     'edu-resolution-framework': 'Balangkas ng Resolusyon',
     'edu-resources': 'Mga Mapagkukunan',
-    'edu-saint-louis-college-of-solano-inc': 'Saint Louis College of Villasis Inc',
+    'edu-saint-louis-college-of-villasis-inc': 'Saint Louis College of Villasis Inc',
     'edu-saint-louis-school-elementary-department': 'Saint Louis School - Elementary Kagawaran',
     'edu-saint-louis-school-high-school-department': 'Saint Louis School - Mataas School Kagawaran',
     'edu-san-juan-elementary-school': 'San Juan Elementary School',
@@ -8410,12 +8410,12 @@ const translations = {
     'edu-sitemap': 'Mapa ng Site',
     'edu-skip-to-main-content': 'Lumaktaw sa pangunahing nilalaman',
     'edu-social-services': 'Serbisyong Panlipunan',
-    'edu-solano-east-central-school': 'Villasis East Central School',
-    'edu-solano-high-school': 'Villasis Mataas School',
-    'edu-solano-institute-of-technology': 'Villasis Institute of Technology',
-    'edu-solano-north-elementary-school': 'Villasis North Elementary School',
-    'edu-solano-south-central-school': 'Villasis South Central School',
-    'edu-solano-west-elementary-school': 'Villasis West Elementary School',
+    'edu-villasis-east-central-school': 'Villasis East Central School',
+    'edu-villasis-high-school': 'Villasis Mataas School',
+    'edu-villasis-institute-of-technology': 'Villasis Institute of Technology',
+    'edu-villasis-north-elementary-school': 'Villasis North Elementary School',
+    'edu-villasis-south-central-school': 'Villasis South Central School',
+    'edu-villasis-west-elementary-school': 'Villasis West Elementary School',
     'edu-tax-payments': 'Pagbabayad ng Buwis',
     'edu-terms-of-use': 'Mga Tuntunin ng Paggamit',
     'edu-tucal-elementary-school': 'Tucal Elementary School',
@@ -8460,7 +8460,7 @@ const translations = {
     'eng-electrical-plans': 'Mga Plano ng Elektrikal',
     'eng-electronics-permit': 'Permiso sa Elektroniks',
     'eng-electronics-plans': 'Mga Plano ng Elektroniks',
-    'eng-empowering-the-people-of-solano-with-transparent':
+    'eng-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'eng-engineer-iii': 'Inhinyero III',
     'eng-engineering': 'Inhinyeriya',
@@ -8487,17 +8487,17 @@ const translations = {
       'Key tauhan handling gusali permiso mga aplikasyon',
     'eng-latest-real-property-tax-receipt': 'Latest Buwis sa Ari-arian Resibo',
     'eng-legislative': 'Lehislatura',
-    'eng-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'eng-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'eng-mechanical-permit': 'Permit sa Mekanikal',
     'eng-mun-engineering': 'Mun. Inhinyeriya',
     'eng-municipal-engineer': 'Inhinyero ng Munisipalidad',
     'eng-municipal-engineering-office': 'Opisina ng Inhinyero ng Munisipalidad',
-    'eng-municipal-engineering-office-municipal-hall-solano':
+    'eng-municipal-engineering-office-municipal-hall-villasis':
       'Pangmunisipyo Opisina ng Inhinyero, Munisipyo, Villasis',
     'eng-office': 'Opisina',
     'eng-office-information': 'Impormasyon ng Opisina',
     'eng-office-personnel': 'Mga Tauhan ng Opisina',
-    'eng-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'eng-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'eng-open-data-philippines': 'Open Data Philippines',
     'eng-ordinance-framework': 'Balangkas ng Ordinansa',
     'eng-pay-building-permit-fee-and-other-fees-at-the':
@@ -8563,7 +8563,7 @@ const translations = {
       'Pagbuo ng komprehensibong plano ng sistema upang mapagaan ang pagbaha at protektahan ang kalusugan ng publiko.',
     'env-drainage-sewerage-management': 'Pamamahala ng Drainage at Alkantarilya',
     'env-education': 'Edukasyon',
-    'env-empowering-the-people-of-solano-with-transparent':
+    'env-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'env-environment': 'Kapaligiran',
     'env-fee': 'Bayad:',
@@ -8579,8 +8579,8 @@ const translations = {
     'env-infrastructure': 'Imprastraktura',
     'env-key-environmental-services-and-initiatives':
       'Mga Pangunahing Serbisyo at Inisyatiba sa Kapaligiran',
-    'env-lgu-solano-facebook': 'LGU Villasis Facebook',
-    'env-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'env-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'env-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'env-open-data-philippines': 'Open Data Philippines',
     'env-ordinance-framework': 'Balangkas ng Ordinansa',
     'env-privacy-policy': 'Patakaran sa Pagkapribado',
@@ -8614,15 +8614,15 @@ const translations = {
     'err403-contact-us': 'Makipag-ugnayan sa Amin',
     'err403-contribute-code-with-us': 'Mag-ambag ng code sa amin',
     'err403-education': 'Edukasyon',
-    'err403-empowering-the-people-of-solano-with-transparent':
+    'err403-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'err403-environment': 'Kapaligiran',
     'err403-freedom-of-information': 'Kalayaan sa Impormasyon',
     'err403-go-to-homepage': 'Pumunta sa Homepage',
     'err403-health': 'Kalusugan',
     'err403-infrastructure': 'Imprastraktura',
-    'err403-lgu-solano-facebook': 'LGU Villasis Facebook',
-    'err403-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'err403-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'err403-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'err403-open-data-philippines': 'Open Data Philippines',
     'err403-ordinance-framework': 'Balangkas ng Ordinansa',
     'err403-privacy-policy': 'Patakaran sa Pagkapribado',
@@ -8649,15 +8649,15 @@ const translations = {
     'err404-cmci-dti-portal': 'CMCI DTI Portal',
     'err404-contribute-code-with-us': 'Mag-ambag ng code sa amin',
     'err404-education': 'Edukasyon',
-    'err404-empowering-the-people-of-solano-with-transparent':
+    'err404-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'err404-environment': 'Kapaligiran',
     'err404-freedom-of-information': 'Kalayaan sa Impormasyon',
     'err404-go-to-homepage': 'Pumunta sa Homepage',
     'err404-health': 'Kalusugan',
     'err404-infrastructure': 'Imprastraktura',
-    'err404-lgu-solano-facebook': 'LGU Villasis Facebook',
-    'err404-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'err404-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'err404-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'err404-open-data-philippines': 'Open Data Philippines',
     'err404-ordinance-framework': 'Balangkas ng Ordinansa',
     'err404-page-not-found': 'Hindi Nahanap ang Pahina',
@@ -8685,15 +8685,15 @@ const translations = {
     'err500-contact-us': 'Makipag-ugnayan sa Amin',
     'err500-contribute-code-with-us': 'Mag-ambag ng code sa amin',
     'err500-education': 'Edukasyon',
-    'err500-empowering-the-people-of-solano-with-transparent':
+    'err500-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'err500-environment': 'Kapaligiran',
     'err500-freedom-of-information': 'Kalayaan sa Impormasyon',
     'err500-go-to-homepage': 'Pumunta sa Homepage',
     'err500-health': 'Kalusugan',
     'err500-infrastructure': 'Imprastraktura',
-    'err500-lgu-solano-facebook': 'LGU Villasis Facebook',
-    'err500-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'err500-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'err500-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'err500-open-data-philippines': 'Open Data Philippines',
     'err500-ordinance-framework': 'Balangkas ng Ordinansa',
     'err500-privacy-policy': 'Patakaran sa Pagkapribado',
@@ -8743,10 +8743,10 @@ const translations = {
     'faq-dti-registration-for-sole-proprietorship-or-sec':
       'DTI Registration (para sa sole proprietorship) o SEC Registration (para sa korporasyon)',
     'faq-education': 'Edukasyon',
-    'faq-empowering-the-people-of-solano-with-transparent':
+    'faq-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'faq-environment': 'Kapaligiran',
-    'faq-for-birth-certificates-registered-in-solano-it':
+    'faq-for-birth-certificates-registered-in-villasis-it':
       'For kapanganakan mga sertipiko registered in Villasis, it typically takes 15-30 minutes while you maghintay, provided the rekord is readily magagamit.',
     'faq-freedom-of-information': 'Kalayaan sa Impormasyon',
     'faq-go-to-the-municipal-social-welfare-and':
@@ -8765,9 +8765,9 @@ const translations = {
       'I found a broken link or error on this website. How do I ulat it?',
     'faq-infrastructure': 'Imprastraktura',
     'faq-is-this-website-mobilefriendly': 'Ang website ba na ito ay mobile-friendly?',
-    'faq-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'faq-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'faq-location-sketchmap': 'Sketch/Mapa ng Lokasyon',
-    'faq-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'faq-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'faq-open-data-philippines': 'Open Data Philippines',
     'faq-openjs-foundation': 'OpenJS Foundation',
     'faq-ordinance-framework': 'Balangkas ng Ordinansa',
@@ -8775,7 +8775,7 @@ const translations = {
     'faq-privacy-policy': 'Patakaran sa Pagkapribado',
     'faq-public-safety': 'Kaligtasang Pampubliko',
     'faq-quick-links': 'Mga Mabilisang Link',
-    'faq-ramon-has-made-the-solano-project-open-source':
+    'faq-ramon-has-made-the-villasis-project-open-source':
       'Ramon has made the Villasis Project bukas source under MIT | CC BY 4.0 to empower community-driven development, and contributions are warmly welcomed from everyone; whether you are a developer, datos researcher, designer, content writer, translator, or a concerned mamamayan of Villasis, your participation helps shape the project for all.',
     'faq-ramon-logan-jr': 'Ramon Logan Jr.',
     'faq-resolution-framework': 'Balangkas ng Resolusyon',
@@ -8801,27 +8801,27 @@ const translations = {
       'What ay ang office hours ng ang Munisipyo?',
     'faq-what-benefits-do-senior-citizens-receive':
       'What benefits do nakatatanda mga mamamayan tanggapin?',
-    'faq-what-do-i-need-to-start-a-new-business-in-solano':
+    'faq-what-do-i-need-to-start-a-new-business-in-villasis':
       'What do I kailangan to simulan a bago business in Villasis?',
     'faq-what-is-the-difference-between-psa-and-local':
       'What ay ang difference sa pagitan ng PSA sa lokal na civil registrar mga sertipiko?',
     'faq-what-payment-methods-are-accepted': 'What pagbabayad mga pamamaraan ay accepted?',
     'faq-when-should-i-renew-my-business-permit':
       'Kailan ko dapat i-renew ang aking permiso sa negosyo?',
-    'faq-who-developed-better-solano': 'Sino ang gumawa ng BetterVillasis?',
-    'faq-yes-better-solano-is-fully-responsive-and':
+    'faq-who-developed-better-villasis': 'Sino ang gumawa ng BetterVillasis?',
+    'faq-yes-better-villasis-is-fully-responsive-and':
       'Yes! BetterVillasis is fully tumutugon and optimized for mobile phones, tablets, and desktop computers.',
     'faq-yes-but-they-must-bring': 'Yes, ngunit sila dapat bring:',
     'gov-accessibility': 'Aksesibilidad',
-    'gov-accountingsolanogovph': 'accounting@villasis.gov.ph',
+    'gov-accountingvillasisgovph': 'accounting@villasis.gov.ph',
     'gov-aggub': 'Aggub',
     'gov-agricultural-loans-crop-insurance-fertilizer':
       'Mga pautang sa agrikultura, seguro sa pananim, tulong sa pataba',
     'gov-agriculture': 'Agrikultura',
     'gov-agriculture-aquaculture-food-security-overseas':
       'Agrikultura, Akwakultura at Seguridad sa Pagkain, Mga Usapin ng mga Overseas Filipino Worker',
-    'gov-agrisolanogovph': 'agri@villasis.gov.ph',
-    'gov-assessorsolanogovph': 'assessor@villasis.gov.ph',
+    'gov-agrivillasisgovph': 'agri@villasis.gov.ph',
+    'gov-assessorvillasisgovph': 'assessor@villasis.gov.ph',
     'gov-bagahabag': 'Bagahabag',
     'gov-bangaan': 'Bangaan',
     'gov-bangar': 'Bangar',
@@ -8831,10 +8831,10 @@ const translations = {
     'gov-birth-death-marriage-certificates-cenomar':
       'Kapanganakan, kamatayan, kasal mga sertipiko, CENOMAR',
     'gov-blgf-portal': 'BLGF Portal',
-    'gov-bplssolanogovph': 'bpls@villasis.gov.ph',
+    'gov-bplsvillasisgovph': 'bpls@villasis.gov.ph',
     'gov-budget-preparation-appropriations-fiscal':
       'Paghahanda ng badyet, mga appropriasyon, pamamahala ng piskal',
-    'gov-budgetsolanogovph': 'budget@villasis.gov.ph',
+    'gov-budgetvillasisgovph': 'budget@villasis.gov.ph',
     'gov-building-permits-construction-permits':
       'Gusali mga permiso, construction mga permiso, infrastructure',
     'gov-business': 'Negosyo',
@@ -8843,7 +8843,7 @@ const translations = {
       'Mga permiso sa negosyo, clearance ng Alkalde, paglilisensya',
     'gov-certificates': 'Mga Sertipiko',
     'gov-citizens-charter': "Citizen's Charter",
-    'gov-civilregsolanogovph': 'civilreg@villasis.gov.ph',
+    'gov-civilregvillasisgovph': 'civilreg@villasis.gov.ph',
     'gov-cmci-dti-portal': 'CMCI DTI Portal',
     'gov-communal': 'Communal',
     'gov-concepcion': 'Concepcion',
@@ -8859,9 +8859,9 @@ const translations = {
     'gov-education': 'Edukasyon',
     'gov-education-science-technology-transportation':
       'Edukasyon, Agham at Teknolohiya, Transportasyon, Komersyo, Kalakalan at Industriya',
-    'gov-empowering-the-people-of-solano-with-transparent':
+    'gov-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
-    'gov-engineersolanogovph': 'engineer@villasis.gov.ph',
+    'gov-engineervillasisgovph': 'engineer@villasis.gov.ph',
     'gov-entrepreneurship-economic-development-historical':
       'Entrepreneurship & Economic Development, Historical Mga rekord & Preservation of Heritage, Culture and the Arts',
     'gov-environment': 'Kapaligiran',
@@ -8872,7 +8872,7 @@ const translations = {
     'gov-games-entertainment-amusement-internal-affairs':
       'Mga Laro, Libangan at Aliwan, Panloob na Usapin',
     'gov-government': 'Pamahalaan',
-    'gov-gsosolanogovph': 'gso@villasis.gov.ph',
+    'gov-gsovillasisgovph': 'gso@villasis.gov.ph',
     'gov-health': 'Kalusugan',
     'gov-health-sanitation-finance-appropriation-and-budget':
       'Kalusugan at Kalinisan, Paglalaan ng Pananalapi at Badyet',
@@ -8892,7 +8892,7 @@ const translations = {
     'gov-hon-roland-m-carub-jd': 'Hon. Roland M. Carub, J.D.',
     'gov-hon-thomas-dave-c-santos': 'Hon. Thomas Dave C. Santos',
     'gov-hon-walter-d-savedra-sr': 'Hon. Walter D. Savedra, Sr.',
-    'gov-hrmosolanogovph': 'hrmo@villasis.gov.ph',
+    'gov-hrmovillasisgovph': 'hrmo@villasis.gov.ph',
     'gov-human-resource-management': 'Pamamahala ng Yamang Tao',
     'gov-indigenous-people-affairs': 'Indigenous Mga tao Affairs',
     'gov-infrastructure': 'Imprastraktura',
@@ -8924,15 +8924,15 @@ const translations = {
     'gov-legal-good-governance-justice-human-rights':
       'Legal, Mabuting Pamamahala, Hustisya, Karapatang Pantao, Pamamahala ng Kapaligiran',
     'gov-legislative-branch': 'Sangay ng Lehislatura',
-    'gov-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'gov-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'gov-liga-ng-mga-barangay-president': 'Liga ng mga Barangay President',
     'gov-market-clearance-entrance-fees-vendor-services-ctc':
       'Market clearance, mga bayad sa pagpasok, mga serbisyo sa vendor, CTC',
-    'gov-mayorsolanogovph': 'mayor@villasis.gov.ph',
-    'gov-mdrrmosolanogovph': 'mdrrmo@villasis.gov.ph',
-    'gov-mhosolanogovph': 'mho@villasis.gov.ph',
-    'gov-mpdosolanogovph': 'mpdo@villasis.gov.ph',
-    'gov-mswdosolanogovph': 'mswdo@villasis.gov.ph',
+    'gov-mayorvillasisgovph': 'mayor@villasis.gov.ph',
+    'gov-mdrrmovillasisgovph': 'mdrrmo@villasis.gov.ph',
+    'gov-mhovillasisgovph': 'mho@villasis.gov.ph',
+    'gov-mpdovillasisgovph': 'mpdo@villasis.gov.ph',
+    'gov-mswdovillasisgovph': 'mswdo@villasis.gov.ph',
     'gov-municipal-accounting-office': 'Opisina ng Accounting ng Munisipalidad',
     'gov-municipal-agriculture-office': 'Opisina ng Agrikultura ng Munisipalidad',
     'gov-municipal-assessors-office': 'Opisina ng Tagapagtasa ng Munisipalidad',
@@ -8944,7 +8944,7 @@ const translations = {
     'gov-municipal-offices': 'Mga Opisina ng Munisipyo',
     'gov-municipal-planning-development': 'Pangmunisipyo Planning & Development',
     'gov-municipal-treasurers-office': 'Opisina ng Ingat-yaman ng Munisipalidad',
-    'gov-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'gov-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'gov-open-data-philippines': 'Open Data Philippines',
     'gov-ordinance-framework': 'Balangkas ng Ordinansa',
     'gov-osmea': 'Osmeña',
@@ -8983,14 +8983,14 @@ const translations = {
     'gov-tax-payments-real-property-tax-revenue-collection':
       'Tax mga pagbabayad, buwis sa tunay na ari-arian, revenue koleksyon',
     'gov-terms-of-use': 'Mga Tuntunin ng Paggamit',
-    'gov-the-executive-officials-leading-solanos-governance':
+    'gov-the-executive-officials-leading-villasiss-governance':
       "The executive mga opisyal leading Villasis's governance",
-    'gov-treasurersolanogovph': 'treasurer@villasis.gov.ph',
+    'gov-treasurervillasisgovph': 'treasurer@villasis.gov.ph',
     'gov-tucal': 'Tucal',
     'gov-uddiawan': 'Uddiawan',
     'gov-vaccination-health-certificates-medical-assistance':
       'Vaccination, health mga sertipiko, tulong medikal',
-    'gov-vicemayorsolanogovph': 'vicemayor@villasis.gov.ph',
+    'gov-vicemayorvillasisgovph': 'vicemayor@villasis.gov.ph',
     'gov-view-job-vacancies': 'Tingnan Job Vacancies',
     'gov-view-services': 'Tingnan ang mga Serbisyo',
     'gov-volunteer-with-us': 'Mag-volunteer sa amin',
@@ -9049,7 +9049,7 @@ const translations = {
     'gs-education': 'Edukasyon',
     'gs-email': 'Email',
     'gs-emergency-medical-services': 'Emergency Medical Mga serbisyo',
-    'gs-empowering-the-people-of-solano-with-transparent':
+    'gs-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'gs-emtdriver': 'EMT/Driver',
     'gs-environment': 'Kapaligiran',
@@ -9068,7 +9068,7 @@ const translations = {
     'gs-gso-head': 'GSO Pinuno',
     'gs-gso-personnel': 'GSO Tauhan',
     'gs-gso-staff': 'GSO Kawani',
-    'gs-gsosolanogovph': 'gso@villasis.gov.ph',
+    'gs-gsovillasisgovph': 'gso@villasis.gov.ph',
     'gs-health': 'Kalusugan',
     'gs-heavy-duty': 'Mabigat na Trabaho',
     'gs-heavy-equipment-operator': 'Operator ng Mabigat na Kagamitan',
@@ -9078,7 +9078,7 @@ const translations = {
     'gs-industrial': 'Industriyal',
     'gs-infrastructure': 'Imprastraktura',
     'gs-issuance-of-purchase-order-po': 'Pagbibigay ng Purchase Order (PO)',
-    'gs-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'gs-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'gs-light-vehicle-driver': 'Driver ng Magaan na Sasakyan',
     'gs-location': 'Lokasyon',
     'gs-mayors-office': 'Opisina ng Punong Bayan',
@@ -9088,7 +9088,7 @@ const translations = {
     'gs-municipal-accounting': 'Accounting ng Munisipyo',
     'gs-municipal-engineering': 'Inhinyeriya ng Munisipyo',
     'gs-municipal-general-services-office': 'Opisina ng Pangkalahatang Serbisyo ng Munisipalidad',
-    'gs-municipal-hall-ground-floor-solano-pangasinan':
+    'gs-municipal-hall-ground-floor-villasis-pangasinan':
       'Munisipyo, Unang Palapag, Villasis, Pangasinan 3708',
     'gs-municipal-treasurer': 'Ingat-yaman ng Munisipalidad',
     'gs-municipal-vehicles-available-for-official-use-and':
@@ -9098,7 +9098,7 @@ const translations = {
     'gs-office-hours': 'Oras ng Opisina',
     'gs-office-personnel': 'Mga Tauhan ng Opisina',
     'gs-office-staff-and-service-personnel': 'Opisina kawani and serbisyo tauhan',
-    'gs-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'gs-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'gs-official-receipt-approved-request': 'Opisyal Resibo, Naaprubahan Humiling',
     'gs-open-data-philippines': 'Open Data Philippines',
     'gs-operator': 'Operator',
@@ -9193,7 +9193,7 @@ const translations = {
     'health-curifang-bhs': 'Curifang BHS',
     'health-dadap-bhs': 'Dadap BHS',
     'health-education': 'Edukasyon',
-    'health-empowering-the-people-of-solano-with-transparent':
+    'health-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'health-environment': 'Kapaligiran',
     'health-freedom-of-information': 'Kalayaan sa Impormasyon',
@@ -9201,13 +9201,13 @@ const translations = {
     'health-home': 'Tahanan',
     'health-infrastructure': 'Imprastraktura',
     'health-lactawan-bhs': 'Lactawan BHS',
-    'health-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'health-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'health-medical-mission-group-hospital-health-services':
       'Medical Mission Group Hospital & Health Mga serbisyo Cooperative',
     'health-nangalisan-bhs': 'Nangalisan BHS',
-    'health-national-highway-solano': 'Pambansa Highway, Villasis',
+    'health-national-highway-villasis': 'Pambansa Highway, Villasis',
     'health-ocapon-bhs': 'Ocapon BHS',
-    'health-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'health-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'health-open-data-philippines': 'Open Data Philippines',
     'health-ordinance-framework': 'Balangkas ng Ordinansa',
     'health-osmea-bhs': 'Osmeña BHS',
@@ -9258,7 +9258,7 @@ const translations = {
     'home-bintauan': 'Bintauan',
     'home-birth-certificate': 'Sertipiko ng Kapanganakan',
     'home-blgf-portal': 'BLGF Portal',
-    'home-brief-history-of-solano': 'Maikling Kasaysayan ng Villasis',
+    'home-brief-history-of-villasis': 'Maikling Kasaysayan ng Villasis',
     'home-browse-complete-directory': 'Browse kumpleto directory',
     'home-browse-services': 'Mag-browse ng mga Serbisyo',
     'home-business': 'Negosyo',
@@ -9269,11 +9269,11 @@ const translations = {
     'home-contact-us': 'Makipag-ugnayan sa Amin',
     'home-create-account': 'Gumawa ng Account',
     'home-education': 'Edukasyon',
-    'home-empowering-the-people-of-solano-with-transparent':
+    'home-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'home-environment': 'Kapaligiran',
     'home-father-alejandro-vidal': 'Padre Alejandro Vidal',
-    'home-fetching-the-latest-news-from-solano': 'Kinukuha ang pinakabagong balita mula sa Villasis.',
+    'home-fetching-the-latest-news-from-villasis': 'Kinukuha ang pinakabagong balita mula sa Villasis.',
     'home-find-a-service': 'Find a Serbisyo',
     'home-freedom-of-information': 'Kalayaan sa Impormasyon',
     'home-governor-general-antonio-urbiztondo-declared':
@@ -9296,20 +9296,20 @@ const translations = {
     'home-ilocanos-arrived': 'Dumating ang mga Ilocano',
     'home-income-classification': 'Klasipikasyon ng Kita',
     'home-infrastructure': 'Imprastraktura',
-    'home-interactive-map-showing-the-location-of-solano':
+    'home-interactive-map-showing-the-location-of-villasis':
       'Interactive mapa showing the location of Villasis Munisipyo in Pangasinan, Philippines. The mapa is centered at coordinates 16.5167°N, 121.1833 °E. Gamitin the plus and minus buttons or keyboard arrows to navigate the mapa.',
     'home-javascript-is-required-to-view-the-interactive-map':
       'JavaScript is kinakailangan to tingnan the interactive mapa.',
     'home-land-area': 'Lawak ng Lupa',
-    'home-lgu-solano-facebook': 'LGU Villasis Facebook',
-    'home-lgusolanonvgmailcom': 'ilovevillasis@gmail.com',
+    'home-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'home-lguvillasisnvgmailcom': 'ilovevillasis@gmail.com',
     'home-loading': 'Naglo-load',
     'home-loading-updates': 'Naglo-load ng mga update...',
     'home-lungab': 'lungab',
     'home-lungabang': 'Lungabang',
-    'home-mayorsolanogovph': 'mayor@villasis.gov.ph',
+    'home-mayorvillasisgovph': 'mayor@villasis.gov.ph',
     'home-municipality': 'Munisipalidad',
-    'home-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'home-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'home-once-the-largest': 'Dating Pinakamalaki',
     'home-open-data-philippines': 'Open Data Philippines',
     'home-ordinance-framework': 'Balangkas ng Ordinansa',
@@ -9320,7 +9320,7 @@ const translations = {
     'home-quick-access-to-frequently-requested-municipal':
       'Quick i-access to frequently requested pangmunisipyo mga serbisyo',
     'home-quick-links': 'Mga Mabilisang Link',
-    'home-ramon-solano-y-llanderal': 'Ramon Villasis y Llanderal',
+    'home-ramon-villasis-y-llanderal': 'Ramon Villasis y Llanderal',
     'home-real-property-tax': 'Buwis sa Tunay na Ari-arian',
     'home-resolution-framework': 'Balangkas ng Resolusyon',
     'home-resources': 'Mga Mapagkukunan',
@@ -9329,12 +9329,12 @@ const translations = {
     'home-sitemap': 'Mapa ng Site',
     'home-skip-to-main-content': 'Lumaktaw sa pangunahing nilalaman',
     'home-social-services': 'Serbisyong Panlipunan',
-    'home-solano': 'Villasis',
-    'home-solano-at-a-glance': 'Villasis sa Isang Tingin',
-    'home-solano-municipal-hall-pangasinan-3708':
+    'home-villasis': 'Villasis',
+    'home-villasis-at-a-glance': 'Villasis sa Isang Tingin',
+    'home-villasis-municipal-hall-pangasinan-3708':
       'Villasis Pangmunisipyo Hall, Pangasinan 3708',
-    'home-solano-pangasinan-3708': 'Villasis, Pangasinan 3708',
-    'home-solano-was-the-largest-municipality-in-the':
+    'home-villasis-pangasinan-3708': 'Villasis, Pangasinan 3708',
+    'home-villasis-was-the-largest-municipality-in-the':
       'Ang Villasis ang pinakamalaking munisipalidad sa probinsya hanggang sa pinaghiwalay ang Caliat at Bintawan upang maging Quezon at Villaverde.',
     'home-tax-payments': 'Pagbabayad ng Buwis',
     'home-terms-of-use': 'Mga Tuntunin ng Paggamit',
@@ -9342,13 +9342,13 @@ const translations = {
       'Ang muling pagbuo noong 1889 ay lumikha ng grid na may 100 parisukat na bloke, bawat isa ay may kabuuang lawak na isang ektarya, na may mga kalye na patungo sa hilaga-timog at silangan-kanluran.',
     'home-total-municipal-area': 'Kabuuang Lawak ng Munisipalidad',
     'home-urban-planning': 'Pagpaplano ng Lungsod',
-    'home-vicemayorsolanogovph': 'vicemayor@villasis.gov.ph',
+    'home-vicemayorvillasisgovph': 'vicemayor@villasis.gov.ph',
     'home-view-all': 'Tingnan Lahat',
     'home-view-all-officials': 'Tingnan All Mga opisyal',
-    'home-view-solano-on-openstreetmap': 'Tingnan Villasis on OpenStreetMap',
+    'home-view-villasis-on-openstreetmap': 'Tingnan Villasis on OpenStreetMap',
     'home-view-statistics': 'Tingnan ang mga Estadistika',
     'home-villaverde': 'Villaverde',
-    'home-weather-and-map-of-solano': 'Weather and Mapa of Villasis',
+    'home-weather-and-map-of-villasis': 'Weather and Mapa of Villasis',
     'hrm-10-minutes': '10 minuto',
     'hrm-105-days-for-female-employees': '105 araw para sa mga babaeng empleyado',
     'hrm-12-days': '1-2 araw',
@@ -9393,7 +9393,7 @@ const translations = {
     'hrm-education': 'Edukasyon',
     'hrm-employee-id': 'Empleyado ID',
     'hrm-employee-id-for-current-employees': 'Empleyado ID (for kasalukuyang mga empleyado)',
-    'hrm-empowering-the-people-of-solano-with-transparent':
+    'hrm-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'hrm-environment': 'Kapaligiran',
     'hrm-fee-free': 'Bayad: Libre',
@@ -9431,7 +9431,7 @@ const translations = {
     'hrm-leave-processing': 'Pagproseso ng Leave',
     'hrm-leave-type': 'Uri ng Leave',
     'hrm-legislative': 'Lehislatura',
-    'hrm-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'hrm-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'hrm-location': 'Lokasyon',
     'hrm-maternity-leave': 'Maternity Leave',
     'hrm-mayors-office': 'Opisina ng Punong Bayan',
@@ -9446,7 +9446,7 @@ const translations = {
     'hrm-office-personnel': 'Mga Tauhan ng Opisina',
     'hrm-official-certification-of-current-or-previous':
       'Opisyal certification of kasalukuyang or nakaraang employment status',
-    'hrm-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'hrm-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'hrm-official-record-of-employment-history-for-lgu':
       'Opisyal na rekord ng kasaysayan ng trabaho para sa mga empleyado ng LGU',
     'hrm-official-statement-of-accumulated-leave-credits':
@@ -9528,7 +9528,7 @@ const translations = {
     'infra-cmci-dti-portal': 'CMCI DTI Portal',
     'infra-contribute-code-with-us': 'Mag-ambag ng code sa amin',
     'infra-education': 'Edukasyon',
-    'infra-empowering-the-people-of-solano-with-transparent':
+    'infra-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'infra-engineering-services': 'Mga Serbisyo sa Inhinyeriya',
     'infra-environment': 'Kapaligiran',
@@ -9537,13 +9537,13 @@ const translations = {
     'infra-health': 'Kalusugan',
     'infra-home': 'Tahanan',
     'infra-infrastructure': 'Imprastraktura',
-    'infra-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'infra-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'infra-municipal-engineering-office': 'Opisina ng Inhinyero ng Munisipalidad',
     'infra-municipal-general-services-office':
       'Opisina ng Pangkalahatang Serbisyo ng Munisipalidad',
     'infra-municipal-planning-development': 'Pangmunisipyo Planning & Development',
     'infra-occupancy-permit': 'Permit sa Paninirahan',
-    'infra-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'infra-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'infra-open-data-philippines': 'Open Data Philippines',
     'infra-ordinance-framework': 'Balangkas ng Ordinansa',
     'infra-privacy-policy': 'Patakaran sa Pagkapribado',
@@ -9593,7 +9593,7 @@ const translations = {
     'leg-detailed-discussion-and-debate-on-the-proposed':
       'Detalyadong talakayan at debate sa iminumungkahing ordinansa',
     'leg-education': 'Edukasyon',
-    'leg-empowering-the-people-of-solano-with-transparent':
+    'leg-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'leg-environment': 'Kapaligiran',
     'leg-expressions-of-the-legislative-bodys-will-or':
@@ -9744,7 +9744,7 @@ const translations = {
     'magri-distribution-of-tilapia-carp-and-other-fingerlings':
       'Pamamahagi ng mga tilapia, karpa, at iba pang fingerling',
     'magri-education': 'Edukasyon',
-    'magri-empowering-the-people-of-solano-with-transparent':
+    'magri-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'magri-environment': 'Kapaligiran',
     'magri-farm-location-certification': 'Sertipikasyon ng Lokasyon ng Bukid',
@@ -9785,7 +9785,7 @@ const translations = {
     'magri-land-title-tax-declaration-lease-contract':
       'Land Title / Tax Declaration / Kontrata ng Pag-upa',
     'magri-legislative': 'Lehislatura',
-    'magri-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'magri-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'magri-linkage-to-organic-markets-and-buyers':
       'Koneksyon sa mga organikong pamilihan at mamimili',
     'magri-livestock': 'Mga Hayop',
@@ -9809,7 +9809,7 @@ const translations = {
     'magri-office-information': 'Impormasyon ng Opisina',
     'magri-official-certifications-issued-by-the-municipal':
       'Mga opisyal na sertipikasyon na ibinibigay ng Opisina ng Agrikultura ng Munisipyo',
-    'magri-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'magri-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'magri-official-production-records-for-loan-and':
       'Mga opisyal na rekord ng produksyon para sa layunin ng pautang at seguro',
     'magri-old-rsbsa-form-reference-number': 'Luma RSBSA Form / Reference Number',
@@ -9876,7 +9876,7 @@ const translations = {
       'Suporta para sa mga kasanayan sa organikong pagsasaka at sertipikasyon',
     'magri-support-for-pgs-and-thirdparty-organic':
       'Suporta para sa PGS at third-party na organikong sertipikasyon',
-    'magri-support-programs-for-corn-farmers-in-solano':
+    'magri-support-programs-for-corn-farmers-in-villasis':
       'Mga programa ng suporta para sa mga magsasaka ng mais sa Villasis',
     'magri-support-programs-for-rice-farmers-under-the-rice':
       'Mga programa ng suporta para sa mga magsasaka ng bigas sa ilalim ng Rice Competitiveness Enhancement Fund (RCEF)',
@@ -9954,7 +9954,7 @@ const translations = {
     'market-duration': 'Tagal',
     'market-economic-enterprise-development-office': 'Economic Enterprise & Development Opisina',
     'market-education': 'Edukasyon',
-    'market-empowering-the-people-of-solano-with-transparent':
+    'market-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'market-entrance-fees': 'Mga Bayad sa Pagpasok',
     'market-entrance-fees-are-based-on-goods-being-sold':
@@ -9999,7 +9999,7 @@ const translations = {
     'market-key-personnel-handling-public-market-services':
       'Key tauhan handling pampubliko market mga serbisyo',
     'market-legislative': 'Lehislatura',
-    'market-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'market-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'market-location': 'Lokasyon',
     'market-market-clearance': 'Clearance ng Pamilihan',
     'market-market-collector': 'Kolektor ng Pamilihan',
@@ -10011,7 +10011,7 @@ const translations = {
     'market-office-head': 'Pinuno ng Opisina',
     'market-office-information': 'Impormasyon ng Opisina',
     'market-office-personnel': 'Mga Tauhan ng Opisina',
-    'market-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'market-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'market-open-data-philippines': 'Open Data Philippines',
     'market-ordinance-framework': 'Balangkas ng Ordinansa',
     'market-other-merchandise': 'Iba pang Paninda',
@@ -10043,7 +10043,7 @@ const translations = {
     'market-secure-and-fill-out-public-market-complaint-form':
       'Ligtas and punan out Pamilihang Bayan reklamo form and isumite to the Market Supervisor',
     'market-seedo-head': 'SEEDO Pinuno',
-    'market-seedo-office-public-market-solano-pangasinan':
+    'market-seedo-office-public-market-villasis-pangasinan':
       'SEEDO Opisina, Pamilihang Bayan, Villasis, Pangasinan',
     'market-seedo-public-market': 'SEEDO - Pamilihang Bayan',
     'market-select-a-service-to-view-the-detailed-process-and':
@@ -10118,7 +10118,7 @@ const translations = {
     'mbudget-documents-required': 'Mga Dokumentong Kinakailangan',
     'mbudget-duration': 'Tagal',
     'mbudget-education': 'Edukasyon',
-    'mbudget-empowering-the-people-of-solano-with-transparent':
+    'mbudget-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'mbudget-ensure-all-documents-are-complete-before':
       'Ensure lahat ng mga dokumento ay kumpletong bago pagsusumite',
@@ -10135,14 +10135,14 @@ const translations = {
     'mbudget-key-personnel-handling-budget-office-services':
       'Key tauhan handling budget opisina mga serbisyo',
     'mbudget-legislative': 'Lehislatura',
-    'mbudget-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'mbudget-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'mbudget-local-school-board-ordinance': 'Lokal School Lupon Ordinansa',
     'mbudget-location': 'Lokasyon',
     'mbudget-marcial-l-ramos-cpa': 'Marcial L. Ramos, CPA',
     'mbudget-melisa-claire-leal': 'Melisa Claire Leal',
     'mbudget-mun-budget': 'Mun. Badyet',
     'mbudget-municipal-budget-office': 'Opisina ng Badyet ng Munisipalidad',
-    'mbudget-municipal-budget-office-municipal-hall-solano':
+    'mbudget-municipal-budget-office-municipal-hall-villasis':
       'Pangmunisipyo Opisina ng Badyet, Munisipyo, Villasis, Pangasinan',
     'mbudget-municipal-budget-officer': 'Opisyal ng Badyet ng Munisipalidad',
     'mbudget-municipal-hall': 'Munisipyo',
@@ -10155,7 +10155,7 @@ const translations = {
     'mbudget-office': 'Opisina',
     'mbudget-office-information': 'Impormasyon ng Opisina',
     'mbudget-office-personnel': 'Mga Tauhan ng Opisina',
-    'mbudget-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'mbudget-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'mbudget-official-receipt': 'Opisyal na Resibo',
     'mbudget-open-data-philippines': 'Open Data Philippines',
     'mbudget-ordinance-framework': 'Balangkas ng Ordinansa',
@@ -10284,7 +10284,7 @@ const translations = {
     'mc-duration': 'Tagal',
     'mc-edgar-mc': 'Edgar Mc',
     'mc-education': 'Edukasyon',
-    'mc-empowering-the-people-of-solano-with-transparent':
+    'mc-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'mc-environment': 'Kapaligiran',
     'mc-fee': 'Bayad',
@@ -10318,18 +10318,18 @@ const translations = {
     'mc-issuance-of-the-marriage-license': 'Issuance of the kasal lisensya',
     'mc-juvy': 'Juvy',
     'mc-legislative': 'Lehislatura',
-    'mc-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'mc-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'mc-license-validity': 'Bisa ng Lisensya',
     'mc-local-civil-registrar': 'Lokal na Tagapagrehistro Sibil',
     'mc-marriage-certificate-local-registration': 'Sertipiko ng Kasal (Local Registration)',
     'mc-mswdo-staff': 'MSWDO Kawani',
     'mc-mto-collection-officer': 'MTO Collection Opisyal',
-    'mc-municipal-hall-2nd-floor-solano-pangasinan':
+    'mc-municipal-hall-2nd-floor-villasis-pangasinan':
       'Munisipyo, Ikalawang Palapag Villasis, Pangasinan',
     'mc-nationwide': 'Buong Bansa',
     'mc-need-help': 'Kailangan Tulong?',
     'mc-office-information': 'Impormasyon ng Opisina',
-    'mc-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'mc-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'mc-official-receipt': 'Opisyal na Resibo',
     'mc-oliver-receiving-officer': 'Oliver - Receiving Opisyal',
     'mc-open-data-philippines': 'Open Data Philippines',
@@ -10465,7 +10465,7 @@ const translations = {
       'I-download the kasal lisensya aplikasyon form',
     'mcr-duration': 'Tagal',
     'mcr-education': 'Edukasyon',
-    'mcr-empowering-the-people-of-solano-with-transparent':
+    'mcr-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'mcr-environment': 'Kapaligiran',
     'mcr-fee': 'Bayad',
@@ -10487,7 +10487,7 @@ const translations = {
     'mcr-legal-capacity-to-contract-marriage-from-embassy':
       'Legal na Kakayahang Mag-asawa mula sa Embahada',
     'mcr-legislative': 'Lehislatura',
-    'mcr-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'mcr-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'mcr-location': 'Lokasyon',
     'mcr-marriage-certificate': 'Sertipiko ng Kasal',
     'mcr-marriage-certificate-of-parents-if-legitimate':
@@ -10519,7 +10519,7 @@ const translations = {
     'mcr-office-head': 'Pinuno ng Opisina',
     'mcr-office-information': 'Impormasyon ng Opisina',
     'mcr-office-personnel': 'Mga Tauhan ng Opisina',
-    'mcr-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'mcr-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'mcr-official-receipt': 'Opisyal na Resibo',
     'mcr-open-data-philippines': 'Open Data Philippines',
     'mcr-order-of-payment': 'Order of Pagbabayad',
@@ -10546,7 +10546,7 @@ const translations = {
     'mcr-ra-9048-clerical-error-correction': 'RA 9048 - Pagwawasto ng Klerikal na Error',
     'mcr-register-births-and-deaths-within-30-days-to':
       'Irehistro ang mga kapanganakan at pagkamatay sa loob ng 30 araw upang maiwasan ang mga multa',
-    'mcr-registration-of-birth-for-children-born-in-solano':
+    'mcr-registration-of-birth-for-children-born-in-villasis':
       'Pagpaparehistro ng kapanganakan para sa mga batang ipinanganak sa Villasis, Pangasinan',
     'mcr-registration-of-death': 'Registration of Kamatayan',
     'mcr-registration-of-death-for-persons-who-died-in':
@@ -10631,7 +10631,7 @@ const translations = {
     'mgs-duration': 'Tagal',
     'mgs-education': 'Edukasyon',
     'mgs-electricity': 'Kuryente',
-    'mgs-empowering-the-people-of-solano-with-transparent':
+    'mgs-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'mgs-environment': 'Kapaligiran',
     'mgs-equipment-accountability-is-strictly-enforced':
@@ -10656,7 +10656,7 @@ const translations = {
     'mgs-key-personnel-handling-general-services-operations':
       'Key tauhan handling pangkalahatan mga serbisyo operations',
     'mgs-legislative': 'Lehislatura',
-    'mgs-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'mgs-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'mgs-light-vehicle': 'Magaan na Sasakyan',
     'mgs-light-vehicles': 'Mga Magaan na Sasakyan',
     'mgs-location': 'Lokasyon',
@@ -10676,7 +10676,7 @@ const translations = {
     'mgs-office': 'Opisina',
     'mgs-office-information': 'Impormasyon ng Opisina',
     'mgs-office-personnel': 'Mga Tauhan ng Opisina',
-    'mgs-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'mgs-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'mgs-open-data-philippines': 'Open Data Philippines',
     'mgs-operators-pool': 'Pool ng mga Operator',
     'mgs-ordinance-framework': 'Balangkas ng Ordinansa',
@@ -10753,7 +10753,7 @@ const translations = {
     'mgs-volunteer-with-us': 'Mag-volunteer sa amin',
     'mgs-water': 'Tubig',
     'mpdo-12-days': '1-2 Araw',
-    'mpdo-2nd-floor-municipal-hall-solano-pangasinan':
+    'mpdo-2nd-floor-municipal-hall-villasis-pangasinan':
       'Ikalawang Palapag, Munisipyo, Villasis, Pangasinan',
     'mpdo-30-days': '30+ Araw',
     'mpdo-510-days': '5-10 Araw',
@@ -10802,7 +10802,7 @@ const translations = {
     'mpdo-downloadable-resources': 'Mga Nada-download na Mapagkukunan',
     'mpdo-duly-accomplished-application-form': 'Wastong napunang Application Form',
     'mpdo-education': 'Edukasyon',
-    'mpdo-empowering-the-people-of-solano-with-transparent':
+    'mpdo-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'mpdo-environment': 'Kapaligiran',
     'mpdo-environmental-compliance-certificate-if-required':
@@ -10826,7 +10826,7 @@ const translations = {
     'mpdo-land-use-reclassification': 'Lupa Gamitin Reclassification',
     'mpdo-latest-real-property-tax-receipt': 'Latest Buwis sa Ari-arian Resibo',
     'mpdo-legislative': 'Lehislatura',
-    'mpdo-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'mpdo-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'mpdo-location': 'Lokasyon',
     'mpdo-locational-clearance': 'Locational Clearance',
     'mpdo-locational-clearance-is-required-before-building':
@@ -10837,7 +10837,7 @@ const translations = {
       'Opisina ng Pagpaplano at Pagpapaunlad ng Munisipalidad',
     'mpdo-office': 'Opisina',
     'mpdo-office-information': 'Impormasyon ng Opisina',
-    'mpdo-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'mpdo-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'mpdo-ongoing': 'Kasalukuyan',
     'mpdo-open-data-philippines': 'Open Data Philippines',
     'mpdo-ordinance-framework': 'Balangkas ng Ordinansa',
@@ -10960,7 +10960,7 @@ const translations = {
     'mswdo-emergency-financial-assistance-for-various-needs':
       "Emergency na tulong pinansyal para sa iba't ibang pangangailangan",
     'mswdo-employment-facilitation-ef': 'Pagpapadali ng Trabaho (EF)',
-    'mswdo-empowering-the-people-of-solano-with-transparent':
+    'mswdo-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'mswdo-enrollment-requirements': 'Mga Kinakailangan sa Pagpapatala',
     'mswdo-environment': 'Kapaligiran',
@@ -11001,7 +11001,7 @@ const translations = {
     'mswdo-infrastructure': 'Imprastraktura',
     'mswdo-interest': 'Interes',
     'mswdo-legal-assistance': 'Tulong Legal',
-    'mswdo-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'mswdo-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'mswdo-livelihood': 'Kabuhayan',
     'mswdo-loan-amount': 'Halaga ng Pautang',
     'mswdo-location': 'Lokasyon',
@@ -11011,7 +11011,7 @@ const translations = {
     'mswdo-medical-assistance': 'Tulong Medikal',
     'mswdo-microenterprise-development-md': 'Pagpapaunlad ng Microenterprise (MD)',
     'mswdo-mswdo-head': 'MSWDO Pinuno',
-    'mswdo-mswdosolanogovph': 'mswdo@villasis.gov.ph',
+    'mswdo-mswdovillasisgovph': 'mswdo@villasis.gov.ph',
     'mswdo-municipal-social-welfare-and-development-office':
       'Kagawaran ng Kapakanan ng Munisipyo and Development Opisina',
     'mswdo-municipal-social-welfare-officer': 'Opisyal ng Kagalingang Panlipunan ng Munisipalidad',
@@ -11027,7 +11027,7 @@ const translations = {
     'mswdo-nutritious-snacks-and-meals-during-day-care-hours':
       'Masustansyang meryenda at pagkain sa oras ng day care.',
     'mswdo-office-hours': 'Oras ng Opisina',
-    'mswdo-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'mswdo-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'mswdo-open-data-philippines': 'Open Data Philippines',
     'mswdo-ordinance-framework': 'Balangkas ng Ordinansa',
     'mswdo-parent-education-on-proper-nutrition-and-child':
@@ -11204,7 +11204,7 @@ const translations = {
     'mswdosvc-educational-assistance': 'Tulong Pang-edukasyon',
     'mswdosvc-emergency-cases-are-given-priority':
       'Ang mga kaso ng emergency ay binibigyan ng prayoridad',
-    'mswdosvc-empowering-the-people-of-solano-with-transparent':
+    'mswdosvc-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'mswdosvc-encoding-and-processing-of-pwd-id': 'Pag-encode at pagproseso ng PWD ID',
     'mswdosvc-encoding-and-processing-of-senior-citizen-id':
@@ -11248,7 +11248,7 @@ const translations = {
       'Mga pangunahing tauhan na humahawak ng mga serbisyo ng kagalingang panlipunan',
     'mswdosvc-legal-assistance-referral': 'Legal tulong referral',
     'mswdosvc-legislative': 'Lehislatura',
-    'mswdosvc-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'mswdosvc-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'mswdosvc-livelihood-assistance-programs': 'Livelihood tulong programs',
     'mswdosvc-location': 'Lokasyon',
     'mswdosvc-medical-certificate-indicating-type-of-disability':
@@ -11258,7 +11258,7 @@ const translations = {
     'mswdosvc-medical-certificatehospital-bill-for-medical':
       'Medical Certificate/Hospital Bill (for medical tulong)',
     'mswdosvc-mswdo-head': 'MSWDO Pinuno',
-    'mswdosvc-mswdo-office-2nd-floor-municipal-hall-solano':
+    'mswdosvc-mswdo-office-2nd-floor-municipal-hall-villasis':
       'MSWDO Opisina, Ikalawang Palapag, Munisipyo, Villasis, Pangasinan',
     'mswdosvc-mswdo-services': 'Mga Serbisyo ng MSWDO',
     'mswdosvc-municipal-hall-2nd-floor': 'Pangmunisipyo Hall, Ikalawang Palapag',
@@ -11268,7 +11268,7 @@ const translations = {
     'mswdosvc-office-head-social-welfare-officer': 'Pinuno ng Opisina / Social Welfare Officer',
     'mswdosvc-office-information': 'Impormasyon ng Opisina',
     'mswdosvc-office-personnel': 'Mga Tauhan ng Opisina',
-    'mswdosvc-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'mswdosvc-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'mswdosvc-open-data-philippines': 'Open Data Philippines',
     'mswdosvc-ordinance-framework': 'Balangkas ng Ordinansa',
     'mswdosvc-osca-focal-person': 'OSCA Focal Tao',
@@ -11283,7 +11283,7 @@ const translations = {
     'mswdosvc-processing-information': 'Impormasyon sa Pagproseso',
     'mswdosvc-programs-and-services-for-womens-welfare-and':
       'Mga programa at serbisyo para sa kagalingan at proteksyon ng mga kababaihan',
-    'mswdosvc-proof-of-residence-in-solano': 'Patunay ng paninirahan sa Villasis',
+    'mswdosvc-proof-of-residence-in-villasis': 'Patunay ng paninirahan sa Villasis',
     'mswdosvc-provision-of-immediate-interventionassistance':
       'Pagbibigay ng agarang interbensyon/tulong',
     'mswdosvc-public-safety': 'Kaligtasang Pampubliko',
@@ -11379,21 +11379,21 @@ const translations = {
     'news-cmci-dti-portal': 'CMCI DTI Portal',
     'news-contribute-code-with-us': 'Mag-ambag ng code sa amin',
     'news-education': 'Edukasyon',
-    'news-empowering-the-people-of-solano-with-transparent':
+    'news-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'news-environment': 'Kapaligiran',
-    'news-fetching-news-and-updates-from-solano':
+    'news-fetching-news-and-updates-from-villasis':
       'Kinukuha ang mga balita at update mula sa Villasis.',
     'news-freedom-of-information': 'Kalayaan sa Impormasyon',
     'news-health': 'Kalusugan',
     'news-home': 'Tahanan',
     'news-infrastructure': 'Imprastraktura',
-    'news-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'news-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'news-loading': 'Naglo-load',
     'news-loading-news': 'Naglo-load ng balita...',
     'news-news': 'Balita',
     'news-news-updates': 'Balita at mga Update',
-    'news-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'news-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'news-open-data-philippines': 'Open Data Philippines',
     'news-ordinance-framework': 'Balangkas ng Ordinansa',
     'news-privacy-policy': 'Patakaran sa Pagkapribado',
@@ -11420,7 +11420,7 @@ const translations = {
     'officials-contribute-code-with-us': 'Mag-ambag ng code sa amin',
     'officials-education': 'Edukasyon',
     'officials-elected-officials': 'Mga Halal na Opisyal',
-    'officials-empowering-the-people-of-solano-with-transparent':
+    'officials-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'officials-environment': 'Kapaligiran',
     'officials-executive-branch': 'Ehekutibong Sangay',
@@ -11439,13 +11439,13 @@ const translations = {
     'officials-hon-thomas-dave-c-santos': 'Hon. Thomas Dave C. Santos',
     'officials-hon-walter-d-savedra-sr': 'Hon. Walter D. Savedra, Sr.',
     'officials-infrastructure': 'Imprastraktura',
-    'officials-lgu-solano-facebook': 'LGU Villasis Facebook',
-    'officials-mayorsolanogovph': 'mayor@villasis.gov.ph',
+    'officials-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'officials-mayorvillasisgovph': 'mayor@villasis.gov.ph',
     'officials-meet-the-leaders-serving-the-municipality-of':
       'Meet the leaders serving the Munisipyo of Villasis',
     'officials-municipal-mayor': 'Punong Bayan',
     'officials-municipal-vice-mayor': 'Bise Punong Bayan',
-    'officials-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'officials-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'officials-open-data-philippines': 'Open Data Philippines',
     'officials-ordinance-framework': 'Balangkas ng Ordinansa',
     'officials-privacy-policy': 'Patakaran sa Pagkapribado',
@@ -11461,9 +11461,9 @@ const translations = {
     'officials-social-services': 'Serbisyong Panlipunan',
     'officials-tax-payments': 'Pagbabayad ng Buwis',
     'officials-terms-of-use': 'Mga Tuntunin ng Paggamit',
-    'officials-vicemayorsolanogovph': 'vicemayor@villasis.gov.ph',
+    'officials-vicemayorvillasisgovph': 'vicemayor@villasis.gov.ph',
     'officials-volunteer-with-us': 'Mag-volunteer sa amin',
-    'offline-emergency-hotlines-solano-pangasinan':
+    'offline-emergency-hotlines-villasis-pangasinan':
       'Mga Emergency Hotline - Villasis, Pangasinan',
     'offline-fire-bfp': 'Sunog (BFP)',
     'offline-municipal-hall': 'Munisipyo',
@@ -11482,7 +11482,7 @@ const translations = {
     'ord-cmci-dti-portal': 'CMCI DTI Portal',
     'ord-contribute-code-with-us': 'Mag-ambag ng code sa amin',
     'ord-education': 'Edukasyon',
-    'ord-empowering-the-people-of-solano-with-transparent':
+    'ord-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'ord-environment': 'Kapaligiran',
     'ord-freedom-of-information': 'Kalayaan sa Impormasyon',
@@ -11490,8 +11490,8 @@ const translations = {
     'ord-home': 'Tahanan',
     'ord-infrastructure': 'Imprastraktura',
     'ord-legislative': 'Lehislatura',
-    'ord-lgu-solano-facebook': 'LGU Villasis Facebook',
-    'ord-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'ord-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'ord-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'ord-open-data-philippines': 'Open Data Philippines',
     'ord-ordinance-framework': 'Balangkas ng Ordinansa',
     'ord-privacy-policy': 'Patakaran sa Pagkapribado',
@@ -11546,7 +11546,7 @@ const translations = {
     'privacy-education': 'Edukasyon',
     'privacy-email-address-when-you-contact-us-or-submit':
       'Mag-email address (when you makipag-ugnayan us or isumite feedback)',
-    'privacy-empowering-the-people-of-solano-with-transparent':
+    'privacy-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'privacy-environment': 'Kapaligiran',
     'privacy-essential-cookies': 'Mga Mahahalagang Cookie:',
@@ -11580,7 +11580,7 @@ const translations = {
     'privacy-legal-requirements': 'Legal Mga kinakailangan:',
     'privacy-legislative': 'Lehislatura',
     'privacy-legitimate-interest': 'Legitimate Interes:',
-    'privacy-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'privacy-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'privacy-managing-cookies': 'Pamamahala ng mga Cookie',
     'privacy-material-changes-may-be-announced-on-our-website':
       'Ang mga mahahalagang pagbabago ay maaaring ianunsyo sa aming website',
@@ -11589,7 +11589,7 @@ const translations = {
     'privacy-national-privacy-commission': 'Pambansa Privacy Komisyon',
     'privacy-not': 'hindi',
     'privacy-number-of-visitors-and-page-views': 'Bilang ng mga bisita at page view',
-    'privacy-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'privacy-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'privacy-open-data-philippines': 'Open Data Philippines',
     'privacy-ordinance-framework': 'Balangkas ng Ordinansa',
     'privacy-our-website-may-contain-links-to-external':
@@ -11733,7 +11733,7 @@ const translations = {
     'propdec-education': 'Edukasyon',
     'propdec-effectivity-of-assessment': 'Effectivity of Pagtatasa',
     'propdec-effectivity-quarter-and-year': 'Quarter at Taon ng Bisa',
-    'propdec-empowering-the-people-of-solano-with-transparent':
+    'propdec-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'propdec-environment': 'Kapaligiran',
     'propdec-estimated-economic-life': 'Tinatayang Buhay Pang-ekonomiya',
@@ -11744,7 +11744,7 @@ const translations = {
     'propdec-freedom-of-information': 'Kalayaan sa Impormasyon',
     'propdec-full-name-of-owner': 'Buong Name of May-ari',
     'propdec-government': 'Pamahalaan',
-    'propdec-ground-floor-municipal-hall-solano': 'Unang Palapag, Munisipyo, Villasis',
+    'propdec-ground-floor-municipal-hall-villasis': 'Unang Palapag, Munisipyo, Villasis',
     'propdec-handles-property-assessment-tax-declaration-and':
       'Handles ari-arian pagtatasa, buwis declaration, and real ari-arian mga rekord.',
     'propdec-health': 'Kalusugan',
@@ -11760,7 +11760,7 @@ const translations = {
     'propdec-land-declaration': 'Deklarasyon ng Lupa',
     'propdec-land-tax-declaration': 'Lupa Deklarasyon ng Buwis',
     'propdec-legislative': 'Lehislatura',
-    'propdec-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'propdec-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'propdec-list-of-machineries-with-specifications': 'Listahan ng mga Makinarya na may Detalye',
     'propdec-location': 'Lokasyon',
     'propdec-machinery-declaration': 'Deklarasyon ng Makinarya',
@@ -11773,7 +11773,7 @@ const translations = {
     'propdec-occupancy-permit': 'Permit sa Paninirahan',
     'propdec-octtctcloa-no': 'OCT/TCT/CLOA No.',
     'propdec-office': 'Opisina',
-    'propdec-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'propdec-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'propdec-open-data-philippines': 'Open Data Philippines',
     'propdec-ordinance-framework': 'Balangkas ng Ordinansa',
     'propdec-owner-information': 'Impormasyon ng May-ari',
@@ -11823,7 +11823,7 @@ const translations = {
     'reso-cmci-dti-portal': 'CMCI DTI Portal',
     'reso-contribute-code-with-us': 'Mag-ambag ng code sa amin',
     'reso-education': 'Edukasyon',
-    'reso-empowering-the-people-of-solano-with-transparent':
+    'reso-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'reso-environment': 'Kapaligiran',
     'reso-freedom-of-information': 'Kalayaan sa Impormasyon',
@@ -11831,8 +11831,8 @@ const translations = {
     'reso-home': 'Tahanan',
     'reso-infrastructure': 'Imprastraktura',
     'reso-legislative': 'Lehislatura',
-    'reso-lgu-solano-facebook': 'LGU Villasis Facebook',
-    'reso-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'reso-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'reso-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'reso-open-data-philippines': 'Open Data Philippines',
     'reso-ordinance-framework': 'Balangkas ng Ordinansa',
     'reso-privacy-policy': 'Patakaran sa Pagkapribado',
@@ -11850,16 +11850,16 @@ const translations = {
     'reso-volunteer-with-us': 'Mag-volunteer sa amin',
     'safety-accessibility': 'Aksesibilidad',
     'safety-agriculture': 'Agrikultura',
-    'safety-bfp-solano': 'BFP Villasis',
-    'safety-bfp-solano-0936-062-0305': 'BFP Villasis 0936 062 0305',
+    'safety-bfp-villasis': 'BFP Villasis',
+    'safety-bfp-villasis-0936-062-0305': 'BFP Villasis 0936 062 0305',
     'safety-blgf-portal': 'BLGF Portal',
     'safety-business': 'Negosyo',
     'safety-certificates': 'Mga Sertipiko',
     'safety-citizens-charter': "Citizen's Charter",
     'safety-cmci-dti-portal': 'CMCI DTI Portal',
     'safety-contribute-code-with-us': 'Mag-ambag ng code sa amin',
-    'safety-dilg-solano': 'DILG Villasis',
-    'safety-dilg-solano-0906-188-0868': 'DILG Villasis 0906 188 0868',
+    'safety-dilg-villasis': 'DILG Villasis',
+    'safety-dilg-villasis-0906-188-0868': 'DILG Villasis 0906 188 0868',
     'safety-disaster-assistance': 'Tulong sa Sakuna',
     'safety-disaster-preparedness': 'Paghahanda sa Sakuna',
     'safety-education': 'Edukasyon',
@@ -11867,7 +11867,7 @@ const translations = {
     'safety-emergency-hotlines': 'Mga Emergency Hotline',
     'safety-emergency-response-and-disaster-preparedness':
       'Mga programa ng pagtugon sa emergency at paghahanda sa sakuna.',
-    'safety-empowering-the-people-of-solano-with-transparent':
+    'safety-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'safety-environment': 'Kapaligiran',
     'safety-fee': 'Bayad:',
@@ -11881,31 +11881,31 @@ const translations = {
     'safety-infrastructure': 'Imprastraktura',
     'safety-kabalikat-civicom': 'KABALIKAT Civicom',
     'safety-kabalikat-civicom-0905-447-1061': 'KABALIKAT Civicom 0905 447 1061',
-    'safety-lgu-solano-facebook': 'LGU Villasis Facebook',
-    'safety-magro-solano': 'MAGRO Villasis',
-    'safety-magro-solano-0916-174-4979': 'MAGRO Villasis 0916 174 4979',
+    'safety-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'safety-magro-villasis': 'MAGRO Villasis',
+    'safety-magro-villasis-0916-174-4979': 'MAGRO Villasis 0916 174 4979',
     'safety-mayors-office': 'Opisina ng Punong Bayan',
     'safety-mayors-office-0917-595-1931': 'Opisina ng Punong Bayan 0917 595 1931',
-    'safety-mdrrmo-solano': 'MDRRMO Villasis',
-    'safety-mdrrmo-solano-0926-383-3744': 'MDRRMO Villasis 0926 383 3744',
+    'safety-mdrrmo-villasis': 'MDRRMO Villasis',
+    'safety-mdrrmo-villasis-0926-383-3744': 'MDRRMO Villasis 0926 383 3744',
     'safety-medical': 'Medikal',
     'safety-medical-emergency-hotlines': 'Mga Medikal na Emergency Hotline',
     'safety-mmg-hospital': 'MMG Hospital',
     'safety-mmg-hospital-0947-498-1746': 'MMG Hospital 0947 498 1746',
-    'safety-mswdo-solano': 'MSWDO Villasis',
-    'safety-mswdo-solano-0916-284-0885': 'MSWDO Villasis 0916 284 0885',
-    'safety-nuvelco-solano': 'NUVELCO Villasis',
-    'safety-nuvelco-solano-0935-812-1081': 'NUVELCO Villasis 0935 812 1081',
+    'safety-mswdo-villasis': 'MSWDO Villasis',
+    'safety-mswdo-villasis-0916-284-0885': 'MSWDO Villasis 0916 284 0885',
+    'safety-nuvelco-villasis': 'NUVELCO Villasis',
+    'safety-nuvelco-villasis-0935-812-1081': 'NUVELCO Villasis 0935 812 1081',
     'safety-office': 'Opisina:',
-    'safety-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'safety-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'safety-open-data-philippines': 'Open Data Philippines',
     'safety-ordinance-framework': 'Balangkas ng Ordinansa',
     'safety-pdrrmo-n-vizcaya': 'PDRRMO N. Vizcaya',
     'safety-pdrrmo-n-vizcaya-0917-122-7150': 'PDRRMO N. Vizcaya 0917 122 7150',
     'safety-plt-hospital': 'PLT Hospital',
     'safety-plt-hospital-0920-833-5766': 'PLT Hospital 0920 833 5766',
-    'safety-pnp-solano': 'PNP Villasis',
-    'safety-pnp-solano-0927-400-8033': 'PNP Villasis 0927 400 8033',
+    'safety-pnp-villasis': 'PNP Villasis',
+    'safety-pnp-villasis-0927-400-8033': 'PNP Villasis 0927 400 8033',
     'safety-privacy-policy': 'Patakaran sa Pagkapribado',
     'safety-public-safety': 'Kaligtasang Pampubliko',
     'safety-public-safety-services': 'Pampubliko Safety Mga serbisyo',
@@ -11917,8 +11917,8 @@ const translations = {
     'safety-relief-goods-and-evacuation-support': 'Mga relief goods at suporta sa ebakwasyon',
     'safety-resolution-framework': 'Balangkas ng Resolusyon',
     'safety-resources': 'Mga Mapagkukunan',
-    'safety-rhu-solano': 'RHU Villasis',
-    'safety-rhu-solano-0967-910-3054': 'RHU Villasis 0967 910 3054',
+    'safety-rhu-villasis': 'RHU Villasis',
+    'safety-rhu-villasis-0967-910-3054': 'RHU Villasis 0967 910 3054',
     'safety-salubris-hospital': 'Salubris Hospital',
     'safety-salubris-hospital-0917-108-0452': 'Salubris Hospital 0917 108 0452',
     'safety-sangguniang-bayan': 'Sangguniang Bayan',
@@ -11953,7 +11953,7 @@ const translations = {
     'sitemap-contribute-code-with-us': 'Mag-ambag ng code sa amin',
     'sitemap-education': 'Edukasyon',
     'sitemap-elected-officials': 'Mga Halal na Opisyal',
-    'sitemap-empowering-the-people-of-solano-with-transparent':
+    'sitemap-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'sitemap-engineering-office': 'Opisina ng Inhinyero',
     'sitemap-environment': 'Kapaligiran',
@@ -11971,17 +11971,17 @@ const translations = {
     'sitemap-infrastructure': 'Imprastraktura',
     'sitemap-legislative': 'Lehislatura',
     'sitemap-legislative-documents': 'Mga Dokumentong Lehislatibo',
-    'sitemap-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'sitemap-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'sitemap-local-civil-registrar': 'Lokal na Tagapagrehistro Sibil',
     'sitemap-main-navigation': 'Pangunahing Nabigasyon',
     'sitemap-municipal-offices': 'Mga Opisina ng Munisipyo',
-    'sitemap-navigate-all-pages-and-services-of-better-solano':
+    'sitemap-navigate-all-pages-and-services-of-better-villasis':
       'Navigate all pages and mga serbisyo of BetterVillasis',
     'sitemap-navigation': 'Nabigasyon',
     'sitemap-new-business-application': 'Bago Business Aplikasyon',
     'sitemap-news': 'Balita',
-    'sitemap-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
-    'sitemap-official-solano-website': 'Opisyal Villasis Website',
+    'sitemap-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'sitemap-official-villasis-website': 'Opisyal Villasis Website',
     'sitemap-online-payment-order': 'Online Pagbabayad Order',
     'sitemap-online-services': 'Mga Online na Serbisyo',
     'sitemap-open-data-philippines': 'Open Data Philippines',
@@ -12063,7 +12063,7 @@ const translations = {
     'slaughter-duration': 'Tagal',
     'slaughter-economic-enterprise-development-office': 'Economic Enterprise & Development Opisina',
     'slaughter-education': 'Edukasyon',
-    'slaughter-empowering-the-people-of-solano-with-transparent':
+    'slaughter-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'slaughter-environment': 'Kapaligiran',
     'slaughter-facility-maintenance': 'Pagpapanatili ng Pasilidad',
@@ -12087,7 +12087,7 @@ const translations = {
     'slaughter-large': 'Malaki',
     'slaughter-large-cattle-registration-certificate': 'Malaki Cattle Registration Sertipiko',
     'slaughter-legislative': 'Lehislatura',
-    'slaughter-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'slaughter-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'slaughter-location': 'Lokasyon',
     'slaughter-meat-inspection-certificate-is-required-for-meat':
       'Meat Inspeksyon Sertipiko is kinakailangan for meat transport',
@@ -12098,7 +12098,7 @@ const translations = {
     'slaughter-office-head': 'Pinuno ng Opisina',
     'slaughter-office-information': 'Impormasyon ng Opisina',
     'slaughter-office-personnel': 'Mga Tauhan ng Opisina',
-    'slaughter-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'slaughter-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'slaughter-open-data-philippines': 'Open Data Philippines',
     'slaughter-operations-management': 'Pamamahala ng Operasyon',
     'slaughter-ordinance-framework': 'Balangkas ng Ordinansa',
@@ -12125,7 +12125,7 @@ const translations = {
     'slaughter-see-fee-schedule': 'See bayad schedule',
     'slaughter-seedo-head': 'SEEDO Pinuno',
     'slaughter-seedo-slaughterhouse': 'SEEDO - Katayan',
-    'slaughter-seedo-slaughterhouse-solano-pangasinan': 'SEEDO Katayan, Villasis, Pangasinan',
+    'slaughter-seedo-slaughterhouse-villasis-pangasinan': 'SEEDO Katayan, Villasis, Pangasinan',
     'slaughter-select-a-service-to-view-the-detailed-process':
       'Select a serbisyo to tingnan the detailed iproseso, mga kinakailangan, and mga bayad',
     'slaughter-services': 'Mga Serbisyo',
@@ -12175,7 +12175,7 @@ const translations = {
     'social-cmci-dti-portal': 'CMCI DTI Portal',
     'social-contribute-code-with-us': 'Mag-ambag ng code sa amin',
     'social-education': 'Edukasyon',
-    'social-empowering-the-people-of-solano-with-transparent':
+    'social-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'social-environment': 'Kapaligiran',
     'social-fee': 'Bayad:',
@@ -12183,9 +12183,9 @@ const translations = {
     'social-health': 'Kalusugan',
     'social-home': 'Tahanan',
     'social-infrastructure': 'Imprastraktura',
-    'social-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'social-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'social-mswdo-services': 'Mga Serbisyo ng MSWDO',
-    'social-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'social-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'social-open-data-philippines': 'Open Data Philippines',
     'social-ordinance-framework': 'Balangkas ng Ordinansa',
     'social-privacy-policy': 'Patakaran sa Pagkapribado',
@@ -12242,7 +12242,7 @@ const translations = {
     'stats-economic-sectors': 'Mga Sektor ng Ekonomiya',
     'stats-economy': 'Ekonomiya',
     'stats-education': 'Edukasyon',
-    'stats-empowering-the-people-of-solano-with-transparent':
+    'stats-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'stats-environment': 'Kapaligiran',
     'stats-finance': 'Pananalapi',
@@ -12268,11 +12268,11 @@ const translations = {
     'stats-key-economic-data-and-business-statistics': 'Key economic datos and business statistics',
     'stats-key-indicators-trend-20162024': 'Trend ng mga Pangunahing Tagapagpahiwatig (2016-2024)',
     'stats-lactawan': 'Lactawan',
-    'stats-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'stats-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'stats-local-4055': 'Lokal 40.55%',
     'stats-municipal-data': 'Datos ng Munisipyo',
     'stats-municipal-income': 'Kita ng Munisipalidad',
-    'stats-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'stats-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'stats-ordinance-framework': 'Balangkas ng Ordinansa',
     'stats-osmea': 'Osmeña',
     'stats-overview': 'Pangkalahatang-ideya',
@@ -12302,7 +12302,7 @@ const translations = {
     'stats-sitemap': 'Mapa ng Site',
     'stats-skip-to-main-content': 'Lumaktaw sa pangunahing nilalaman',
     'stats-social-services': 'Serbisyong Panlipunan',
-    'stats-solano-competitive-index': 'Competitive Index ng Villasis',
+    'stats-villasis-competitive-index': 'Competitive Index ng Villasis',
     'stats-tax-payments': 'Pagbabayad ng Buwis',
     'stats-terms-of-use': 'Mga Tuntunin ng Paggamit',
     'stats-trade-amp-commerce': 'Kalakalan at Komersyo',
@@ -12322,7 +12322,7 @@ const translations = {
     'svc-cmci-dti-portal': 'CMCI DTI Portal',
     'svc-contribute-code-with-us': 'Mag-ambag ng code sa amin',
     'svc-education': 'Edukasyon',
-    'svc-empowering-the-people-of-solano-with-transparent':
+    'svc-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'svc-environment': 'Kapaligiran',
     'svc-freedom-of-information': 'Kalayaan sa Impormasyon',
@@ -12332,9 +12332,9 @@ const translations = {
     'svc-health': 'Kalusugan',
     'svc-home': 'Tahanan',
     'svc-infrastructure': 'Imprastraktura',
-    'svc-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'svc-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'svc-need-financial-help': 'Kailangan Financial Tulong',
-    'svc-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'svc-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'svc-open-data-philippines': 'Open Data Philippines',
     'svc-ordinance-framework': 'Balangkas ng Ordinansa',
     'svc-person-with-disability': 'Taong may Kapansanan',
@@ -12362,21 +12362,21 @@ const translations = {
     'tax-cmci-dti-portal': 'CMCI DTI Portal',
     'tax-contribute-code-with-us': 'Mag-ambag ng code sa amin',
     'tax-education': 'Edukasyon',
-    'tax-empowering-the-people-of-solano-with-transparent':
+    'tax-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'tax-environment': 'Kapaligiran',
     'tax-freedom-of-information': 'Kalayaan sa Impormasyon',
     'tax-health': 'Kalusugan',
     'tax-home': 'Tahanan',
     'tax-infrastructure': 'Imprastraktura',
-    'tax-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'tax-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'tax-municipal-accounting-office': 'Opisina ng Accounting ng Munisipalidad',
     'tax-municipal-assessors-office': 'Opisina ng Tagapagtasa ng Munisipalidad',
     'tax-municipal-budget-office': 'Opisina ng Badyet ng Munisipalidad',
     'tax-municipal-treasurers-office': 'Opisina ng Ingat-yaman ng Munisipalidad',
     'tax-obligation-requests-barangay-budget-review-and':
       'Obligation mga kahilingan, barangay budget suriin, and SEF budget preparation',
-    'tax-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'tax-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'tax-online-payment-order': 'Online Pagbabayad Order',
     'tax-open-data-philippines': 'Open Data Philippines',
     'tax-ordinance-framework': 'Balangkas ng Ordinansa',
@@ -12474,7 +12474,7 @@ const translations = {
     'terms-editorial-decisions-about-content-rest-with-the':
       'Editorial decisions about content rest with the website team, guided by pampubliko interes and civic responsibility.',
     'terms-education': 'Edukasyon',
-    'terms-empowering-the-people-of-solano-with-transparent':
+    'terms-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'terms-environment': 'Kapaligiran',
     'terms-errorfree-or-uninterrupted': 'Walang error o walang pagkaantala',
@@ -12515,13 +12515,13 @@ const translations = {
     'terms-legislative': 'Lehislatura',
     'terms-legitimate-concerns-will-be-reviewed-in-good':
       'Legitimate concerns will be reviewed in mabuti faith by volunteers.',
-    'terms-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'terms-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'terms-limitation-of-liability': 'Limitasyon ng Pananagutan',
     'terms-modifications': 'Mga Pagbabago',
     'terms-no-professional-advice': 'Walang Propesyonal na Payo',
     'terms-noninfringement-of-intellectual-property-rights':
       'Non-infringement of intellectual ari-arian rights',
-    'terms-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'terms-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'terms-open-data-philippines': 'Open Data Philippines',
     'terms-ordinance-framework': 'Balangkas ng Ordinansa',
     'terms-our-response-process': 'Our Response Iproseso',
@@ -12649,7 +12649,7 @@ const translations = {
     'treas-discount': 'Diskwento:',
     'treas-discountpenalty': 'Diskwento/Multa',
     'treas-education': 'Edukasyon',
-    'treas-empowering-the-people-of-solano-with-transparent':
+    'treas-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'treas-environment': 'Kapaligiran',
     'treas-fee': 'Bayad:',
@@ -12659,7 +12659,7 @@ const translations = {
     'treas-free': 'Libre',
     'treas-freedom-of-information': 'Kalayaan sa Impormasyon',
     'treas-government': 'Pamahalaan',
-    'treas-ground-floor-municipal-hall-solano-pangasinan':
+    'treas-ground-floor-municipal-hall-villasis-pangasinan':
       'Unang Palapag, Munisipyo, Villasis, Pangasinan',
     'treas-health': 'Kalusugan',
     'treas-home': 'Tahanan',
@@ -12680,7 +12680,7 @@ const translations = {
     'treas-keep-all-official-receipts-for-records': 'Itago all opisyal mga resibo for mga rekord',
     'treas-late-payment': 'Huling Pagbabayad',
     'treas-legislative': 'Lehislatura',
-    'treas-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'treas-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'treas-location': 'Lokasyon',
     'treas-march-31': 'Marso 31',
     'treas-maximum-72-36-months': 'Pinakamataas na 72% (36 buwan)',
@@ -12691,7 +12691,7 @@ const translations = {
     'treas-no-discountpenalty': 'Walang diskwento/multa',
     'treas-office': 'Opisina',
     'treas-office-information': 'Impormasyon ng Opisina',
-    'treas-official-lgu-solano-portal': 'Opisyal na Portal ng LGU Villasis',
+    'treas-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
     'treas-official-receipt': 'Opisyal na Resibo',
     'treas-open-data-philippines': 'Open Data Philippines',
     'treas-ordinance-framework': 'Balangkas ng Ordinansa',
@@ -12774,7 +12774,7 @@ const translations = {
     'tricycle-contact': 'Makipag-ugnayan',
     'tricycle-contribute-code-with-us': 'Mag-ambag ng code sa amin',
     'tricycle-education': 'Edukasyon',
-    'tricycle-empowering-the-people-of-solano-with-transparent':
+    'tricycle-empowering-the-people-of-villasis-with-transparent':
       'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
     'tricycle-encoding-of-application': 'Encoding of Aplikasyon',
     'tricycle-environment': 'Kapaligiran',
@@ -12795,7 +12795,7 @@ const translations = {
     'tricycle-inspection-of-tricycle-unit': 'Inspeksyon of Tricycle Yunit',
     'tricycle-legislative': 'Lehislatura',
     'tricycle-mayors-approval': "Mayor's Pag-apruba",
-    'tricycle-municipal-hall-solano-pangasinan': 'Munisipyo, Villasis, Pangasinan',
+    'tricycle-municipal-hall-villasis-pangasinan': 'Munisipyo, Villasis, Pangasinan',
     'tricycle-municipal-mayor-approves-the-application-form':
       'Punong Bayan approves the aplikasyon form',
     'tricycle-municipal-treasurers-office-collects-the-fees':
@@ -12884,58 +12884,58 @@ const translations = {
     'tax-property-desc': 'Taunang buwis sa lupa at mga pagpapabuti',
 
     // Villasis Quiz
-    'accessibility-solano-quiz': 'Villasis Quiz',
-    'acct-solano-quiz': 'Villasis Quiz',
-    'agri-solano-quiz': 'Villasis Quiz',
-    'assessor-solano-quiz': 'Villasis Quiz',
-    'birth-solano-quiz': 'Villasis Quiz',
-    'biz-solano-quiz': 'Villasis Quiz',
-    'bpls-solano-quiz': 'Villasis Quiz',
-    'budget-solano-quiz': 'Villasis Quiz',
-    'cert-solano-quiz': 'Villasis Quiz',
-    'civil-solano-quiz': 'Villasis Quiz',
-    'contact-solano-quiz': 'Villasis Quiz',
-    'death-solano-quiz': 'Villasis Quiz',
-    'edu-solano-quiz': 'Villasis Quiz',
-    'eng-solano-quiz': 'Villasis Quiz',
-    'env-solano-quiz': 'Villasis Quiz',
-    'err403-solano-quiz': 'Villasis Quiz',
-    'err404-solano-quiz': 'Villasis Quiz',
-    'err500-solano-quiz': 'Villasis Quiz',
-    'faq-solano-quiz': 'Villasis Quiz',
-    'gensvc-solano-quiz': 'Villasis Quiz',
-    'gov-solano-quiz': 'Villasis Quiz',
-    'health-solano-quiz': 'Villasis Quiz',
-    'home-solano-quiz': 'Villasis Quiz',
-    'hr-solano-quiz': 'Villasis Quiz',
-    'infra-solano-quiz': 'Villasis Quiz',
-    'legis-solano-quiz': 'Villasis Quiz',
-    'magri-solano-quiz': 'Villasis Quiz',
-    'market-solano-quiz': 'Villasis Quiz',
-    'marriage-solano-quiz': 'Villasis Quiz',
-    'mbudget-solano-quiz': 'Villasis Quiz',
-    'mcivil-solano-quiz': 'Villasis Quiz',
-    'mgensvc-solano-quiz': 'Villasis Quiz',
-    'mswdo-solano-quiz': 'Villasis Quiz',
-    'mswdo-svc-solano-quiz': 'Villasis Quiz',
-    'news-solano-quiz': 'Villasis Quiz',
-    'officials-solano-quiz': 'Villasis Quiz',
-    'ord-solano-quiz': 'Villasis Quiz',
-    'plan-solano-quiz': 'Villasis Quiz',
-    'privacy-solano-quiz': 'Villasis Quiz',
-    'propdec-solano-quiz': 'Villasis Quiz',
-    'reso-solano-quiz': 'Villasis Quiz',
-    'safety-solano-quiz': 'Villasis Quiz',
-    'sitemap-solano-quiz': 'Villasis Quiz',
-    'slaughter-solano-quiz': 'Villasis Quiz',
-    'social-solano-quiz': 'Villasis Quiz',
-    'stats-solano-quiz': 'Villasis Quiz',
-    'svc-solano-quiz': 'Villasis Quiz',
-    'tax-solano-quiz': 'Villasis Quiz',
-    'terms-solano-quiz': 'Villasis Quiz',
-    'treas-solano-quiz': 'Villasis Quiz',
-    'tricycle-solano-quiz': 'Villasis Quiz',
-    'home-how-well-do-you-know-solano-pangasinan':
+    'accessibility-villasis-quiz': 'Villasis Quiz',
+    'acct-villasis-quiz': 'Villasis Quiz',
+    'agri-villasis-quiz': 'Villasis Quiz',
+    'assessor-villasis-quiz': 'Villasis Quiz',
+    'birth-villasis-quiz': 'Villasis Quiz',
+    'biz-villasis-quiz': 'Villasis Quiz',
+    'bpls-villasis-quiz': 'Villasis Quiz',
+    'budget-villasis-quiz': 'Villasis Quiz',
+    'cert-villasis-quiz': 'Villasis Quiz',
+    'civil-villasis-quiz': 'Villasis Quiz',
+    'contact-villasis-quiz': 'Villasis Quiz',
+    'death-villasis-quiz': 'Villasis Quiz',
+    'edu-villasis-quiz': 'Villasis Quiz',
+    'eng-villasis-quiz': 'Villasis Quiz',
+    'env-villasis-quiz': 'Villasis Quiz',
+    'err403-villasis-quiz': 'Villasis Quiz',
+    'err404-villasis-quiz': 'Villasis Quiz',
+    'err500-villasis-quiz': 'Villasis Quiz',
+    'faq-villasis-quiz': 'Villasis Quiz',
+    'gensvc-villasis-quiz': 'Villasis Quiz',
+    'gov-villasis-quiz': 'Villasis Quiz',
+    'health-villasis-quiz': 'Villasis Quiz',
+    'home-villasis-quiz': 'Villasis Quiz',
+    'hr-villasis-quiz': 'Villasis Quiz',
+    'infra-villasis-quiz': 'Villasis Quiz',
+    'legis-villasis-quiz': 'Villasis Quiz',
+    'magri-villasis-quiz': 'Villasis Quiz',
+    'market-villasis-quiz': 'Villasis Quiz',
+    'marriage-villasis-quiz': 'Villasis Quiz',
+    'mbudget-villasis-quiz': 'Villasis Quiz',
+    'mcivil-villasis-quiz': 'Villasis Quiz',
+    'mgensvc-villasis-quiz': 'Villasis Quiz',
+    'mswdo-villasis-quiz': 'Villasis Quiz',
+    'mswdo-svc-villasis-quiz': 'Villasis Quiz',
+    'news-villasis-quiz': 'Villasis Quiz',
+    'officials-villasis-quiz': 'Villasis Quiz',
+    'ord-villasis-quiz': 'Villasis Quiz',
+    'plan-villasis-quiz': 'Villasis Quiz',
+    'privacy-villasis-quiz': 'Villasis Quiz',
+    'propdec-villasis-quiz': 'Villasis Quiz',
+    'reso-villasis-quiz': 'Villasis Quiz',
+    'safety-villasis-quiz': 'Villasis Quiz',
+    'sitemap-villasis-quiz': 'Villasis Quiz',
+    'slaughter-villasis-quiz': 'Villasis Quiz',
+    'social-villasis-quiz': 'Villasis Quiz',
+    'stats-villasis-quiz': 'Villasis Quiz',
+    'svc-villasis-quiz': 'Villasis Quiz',
+    'tax-villasis-quiz': 'Villasis Quiz',
+    'terms-villasis-quiz': 'Villasis Quiz',
+    'treas-villasis-quiz': 'Villasis Quiz',
+    'tricycle-villasis-quiz': 'Villasis Quiz',
+    'home-how-well-do-you-know-villasis-pangasinan':
       'Gaano mo kakilala ang Villasis, Pangasinan?',
     'home-evaluate-your-familiarity-with-the-municipalitys':
       'Suriin ang iyong kaalaman sa pamana, pagkakakilanlan sa kultura, at kahalagahang heograpiko ng munisipalidad sa pamamagitan ng isang interactive na pagtatasa ng kaalaman na idinisenyo upang ipakita ang isa sa mga pinakatanyag na lokalidad ng Pangasinan.',
@@ -13534,9 +13534,9 @@ const translations = {
       'Amin a functionality ket magun-od babaen laeng ti keyboard.',
     'a11y-all-images-have-descriptive-alt-text':
       'Amin a ladawan ket addaan ti deskripsion nga alt text.',
-    'a11y-better-solano-is-committed-to-ensuring-digital':
+    'a11y-better-villasis-is-committed-to-ensuring-digital':
       'Ti BetterVillasis ay nakatuon iti pagtiyak ti digital na accessibility para iti dagiti taong maaari kapansanan. Patuloy naming pinapabuti ti karanasan ti gumagamit para iti lahat iti inilalapat ti dagiti kaugnay na pamantayan ti accessibility.',
-    'a11y-better-solano-is-committed-to-ensuring-that-our':
+    'a11y-better-villasis-is-committed-to-ensuring-that-our':
       'Ti BetterVillasis ay nakatuon iti pagtiyak na ti aming dagiti digital na serbisio ay naa-access ti lahat ti umili, anuman ti kakayahan. Kami view accessibility saan as isang feature, ngunit as isang fundamental right.',
     'a11y-blgf-portal': 'BLGF Portal',
     'a11y-business': 'Negosio',
@@ -13548,7 +13548,7 @@ const translations = {
     'a11y-conformant': 'Sumurot',
     'a11y-css3': 'CSS3',
     'a11y-education': 'Edukasion',
-    'a11y-empowering-the-people-of-solano-with-transparent':
+    'a11y-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'a11y-environment': 'Aglawlaw',
     'a11y-freedom-of-information': 'Wayawaya ti Impormasion',
@@ -13561,13 +13561,13 @@ const translations = {
     'a11y-javascript': 'JavaScript',
     'a11y-keyboard-navigation': 'Nabigasion ti Keyboard',
     'a11y-last-updated-november-29-2025': 'Naudi na-update: November 29, 2025',
-    'a11y-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'a11y-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'a11y-meets-wcag-aa-contrast-requirements':
       'Matungpal dagiti kasapulan ti kontraste ti WCAG AA.',
     'a11y-no-time-limits': 'Awan Limitasion ti Tiempo',
     'a11y-no-time-limits-on-reading-or-interacting':
       'Awan limitasion ti tiempo iti panagbasa wenno panakipaset.',
-    'a11y-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'a11y-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'a11y-open-data-philippines': 'Open Data Philippines',
     'a11y-ordinance-framework': 'Balangkas ti Ordinansa',
     'a11y-privacy-policy': 'Pagannurotan ti Pagkapribado',
@@ -13649,7 +13649,7 @@ const translations = {
     'acct-dtr-leave-forms-ot-authorization': 'DTR, dagiti form ti Leave, awtorisasyon ti OT',
     'acct-duration': 'Kaatiddog',
     'acct-education': 'Edukasion',
-    'acct-empowering-the-people-of-solano-with-transparent':
+    'acct-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'acct-environment': 'Aglawlaw',
     'acct-evangeline-b-ramos': 'Evangeline B. Ramos',
@@ -13676,20 +13676,20 @@ const translations = {
     'acct-key-personnel-handling-accounting-services':
       'Key dagiti tauhan humahawak ti dagiti serbisio ti accounting',
     'acct-legislative': 'Lehislatura',
-    'acct-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'acct-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'acct-location': 'Lokasion',
     'acct-mary-jane-c-salvador': 'Mary Jane C. Salvador',
     'acct-mun-accounting': 'Mun. Accounting',
     'acct-municipal-accountant': 'Accountant ti Munisipalidad',
     'acct-municipal-accounting-office': 'Opisina ti Accounting ti Munisipalidad',
-    'acct-municipal-accounting-office-municipal-hall-solano':
+    'acct-municipal-accounting-office-municipal-hall-villasis':
       'Munisipal Opisina ti Accounting, Munisipalidad, Villasis, Pangasinan',
     'acct-municipal-hall': 'Munisipio',
     'acct-obligation-request-obr': 'Kiddaw ti Obligasyon (ObR)',
     'acct-office': 'Opisina',
     'acct-office-information': 'Impormasion ti Opisina',
     'acct-office-personnel': 'Dagiti Tauhan ti Opisina',
-    'acct-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'acct-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'acct-ongoing': 'Agtultuloy',
     'acct-open-data-philippines': 'Open Data Philippines',
     'acct-ordinance-framework': 'Balangkas ti Ordinansa',
@@ -13785,15 +13785,15 @@ const translations = {
     'agri-cmci-dti-portal': 'CMCI DTI Portal',
     'agri-contribute-code-with-us': 'Ag-ambag ti code kadakami',
     'agri-education': 'Edukasion',
-    'agri-empowering-the-people-of-solano-with-transparent':
+    'agri-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'agri-environment': 'Aglawlaw',
     'agri-freedom-of-information': 'Wayawaya ti Impormasion',
     'agri-health': 'Salun-at',
     'agri-home': 'Pagtaengan',
     'agri-infrastructure': 'Imprastraktura',
-    'agri-lgu-solano-facebook': 'LGU Villasis Facebook',
-    'agri-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'agri-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'agri-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'agri-open-data-philippines': 'Open Data Philippines',
     'agri-ordinance-framework': 'Balangkas ti Ordinansa',
     'agri-privacy-policy': 'Pagannurotan ti Pagkapribado',
@@ -13828,7 +13828,7 @@ const translations = {
       'Panagpatasa ken pagpapahalaga ti dagiti tunay na kukua para iti layunin ti pagbubuwis',
     'assessor-assessors-staff-will-conduct-onsite-inspection':
       'Ti kawani ti Assessor ay magsasagawa ti on-site na inspeksyon ken pagsukat ti kukua.',
-    'assessor-assessorsolanogovph': 'assessor@villasis.gov.ph',
+    'assessor-assessorvillasisgovph': 'assessor@villasis.gov.ph',
     'assessor-availability': 'Pannakagun-od',
     'assessor-blgf-portal': 'BLGF Portal',
     'assessor-bring-original-documents': 'Iyeg orihinal dagiti dokumento',
@@ -13856,7 +13856,7 @@ const translations = {
     'assessor-duplicate-copy': 'Duplikadong Kopya',
     'assessor-education': 'Edukasion',
     'assessor-email': 'Email',
-    'assessor-empowering-the-people-of-solano-with-transparent':
+    'assessor-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'assessor-environment': 'Aglawlaw',
     'assessor-fee': 'Bayad',
@@ -13884,14 +13884,14 @@ const translations = {
     'assessor-land-reclassification': 'Reklasipikasyon ti Daga',
     'assessor-land-reclassification-changes-the-category-of':
       'Land reclassification dagiti pagbabago ti category ti daga para iti panagpatasa dagiti layunin, na affects ti naaangkop panagpatasa level iti tax rate.',
-    'assessor-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'assessor-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'assessor-lis-pendens': 'Lis Pendens',
     'assessor-list-of-all-properties-declared-under-a-persons':
       'Listahan ti lahat ti ari-ariang idineklara iti pangalan ti isang tao.',
     'assessor-location': 'Lokasion',
     'assessor-mortgage-annotation': 'Anotasyon ti Mortgage',
     'assessor-municipal-assessors-office': 'Opisina ti Assessor ti Munisipalidad',
-    'assessor-municipal-hall-ground-floor-solano-pangasinan':
+    'assessor-municipal-hall-ground-floor-villasis-pangasinan':
       'Munisipalidad, Umuna a Kadsaaran, Villasis, Pangasinan 3708',
     'assessor-new-owner': 'Baro a Akinkukua',
     'assessor-new-tax-declaration': 'Baro Deklarasion ti Buwis',
@@ -13904,7 +13904,7 @@ const translations = {
     'assessor-office-hours': 'Oras ti Opisina',
     'assessor-official-copy-of-tax-declaration-for-legal-and':
       'Opisyal na kopya ti tax declaration para iti legal ken layuning pangbangko.',
-    'assessor-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'assessor-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'assessor-open-data-philippines': 'Open Data Philippines',
     'assessor-ordinance-framework': 'Balangkas ti Ordinansa',
     'assessor-ownercreditor': 'Akinkukua/Pinagkakautangan',
@@ -14006,7 +14006,7 @@ const translations = {
     'bc-documents-needed-for-your-application':
       'Dagiti dokumento a kasapulan para iti aplikasionmo',
     'bc-education': 'Edukasion',
-    'bc-empowering-the-people-of-solano-with-transparent':
+    'bc-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'bc-environment': 'Aglawlaw',
     'bc-fee': 'Bayad',
@@ -14026,13 +14026,13 @@ const translations = {
     'bc-legislative': 'Lehislatura',
     'bc-local-civil-registrar': 'Lokal a Civil Registrar',
     'bc-marriage-certificate': 'Sertipiko ti Kasar',
-    'bc-municipal-hall-2nd-floor-solano-pangasinan':
+    'bc-municipal-hall-2nd-floor-villasis-pangasinan':
       'Munisipalidad, Maikadua a Kadsaaran Villasis, Pangasinan',
     'bc-need-help': 'Kasapulan Tulong?',
     'bc-office-information': 'Impormasion ti Opisina',
     'bc-official-certified-copy-of-birth-certificate':
       'Opisial a sertipikado a kopia ti sertipiko ti pannakayanak a nakarehistro idiay Villasis',
-    'bc-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'bc-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'bc-open-data-philippines': 'Open Data Philippines',
     'bc-ordinance-framework': 'Balangkas ti Ordinansa',
     'bc-ownerrepresentative': 'Akinkukua/Pannakabagi',
@@ -14092,7 +14092,7 @@ const translations = {
     'biz-cmci-dti-portal': 'CMCI DTI Portal',
     'biz-contribute-code-with-us': 'Ag-ambag ti code kadakami',
     'biz-education': 'Edukasion',
-    'biz-empowering-the-people-of-solano-with-transparent':
+    'biz-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'biz-environment': 'Aglawlaw',
     'biz-freedom-of-information': 'Wayawaya ti Impormasion',
@@ -14101,13 +14101,13 @@ const translations = {
       'Panagparti ti baboy, baka, kambing, ken kalabaw na may dagiti serbisio ti inspeksyon ti karne',
     'biz-home': 'Pagtaengan',
     'biz-infrastructure': 'Imprastraktura',
-    'biz-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'biz-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'biz-market-clearance-entrance-fees-vendor-services':
       'Market clearance, dagiti bayad iti pagpasok, dagiti serbisio iti vendor, ken panagipaay ti CTC',
     'biz-new-business-application': 'Baro Business Aplikasion',
     'biz-new-permits-renewals-mayors-clearance-and-other':
       "Baro a dagiti permiso, dagiti pag-renew, Mayor's clearance, iti iba pang permiso iti negosyos",
-    'biz-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'biz-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'biz-open-data-philippines': 'Open Data Philippines',
     'biz-ordinance-framework': 'Balangkas ti Ordinansa',
     'biz-privacy-policy': 'Pagannurotan ti Pagkapribado',
@@ -14192,7 +14192,7 @@ const translations = {
     'bpl-duly-accomplished-application-form': 'Wastong napunang Application Form',
     'bpl-duration': 'Kaatiddog',
     'bpl-education': 'Edukasion',
-    'bpl-empowering-the-people-of-solano-with-transparent':
+    'bpl-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'bpl-environment': 'Aglawlaw',
     'bpl-fee': 'Bayad',
@@ -14228,7 +14228,7 @@ const translations = {
       'Late renewal incurs 25% karagdagan a singir + 2% binulan interes',
     'bpl-legislative': 'Lehislatura',
     'bpl-letter-of-intent': 'Surat of Intent',
-    'bpl-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'bpl-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'bpl-licensing-officer': 'Opisyal ti Lisensia',
     'bpl-list-of-activitiesprogram': 'Listahan ti dagiti aktibidad/programa',
     'bpl-location': 'Lokasion',
@@ -14250,7 +14250,7 @@ const translations = {
     'bpl-office': 'Opisina',
     'bpl-office-information': 'Impormasion ti Opisina',
     'bpl-office-personnel': 'Dagiti Tauhan ti Opisina',
-    'bpl-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'bpl-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'bpl-official-receipt': 'Opisial a Resibo',
     'bpl-open-data-philippines': 'Open Data Philippines',
     'bpl-order-of-payment': 'Order of Panagbayad',
@@ -14346,13 +14346,13 @@ const translations = {
     'budget-contractor': 'Kontratista',
     'budget-contribute-code-with-us': 'Ag-ambag ti code kadakami',
     'budget-debt-service': 'Serbisio iti Utang',
-    'budget-dpwh-infrastructure-projects-in-solano':
+    'budget-dpwh-infrastructure-projects-in-villasis':
       'Dagiti Proyekto ti Imprastraktura ti DPWH iti Villasis',
     'budget-dpwh-transparency-portal': 'DPWH Transparency Portal',
     'budget-economic-services': 'Dagiti Serbisio a Pang-ekonomiya',
     'budget-education': 'Edukasion',
     'budget-egb-construction-corporation': 'EGB Construction Corporation',
-    'budget-empowering-the-people-of-solano-with-transparent':
+    'budget-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'budget-environment': 'Aglawlaw',
     'budget-expenditure-allocation': 'Alokasion ti Gastos',
@@ -14378,13 +14378,13 @@ const translations = {
     'budget-interest-charges': 'Interes & Dagiti singir',
     'budget-jan-mar': 'Ene - Mar',
     'budget-legislative': 'Lehislatura',
-    'budget-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'budget-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'budget-local-sources': 'Dagiti Lokal a Pagtaudan',
-    'budget-magat-river-bagahabag-section-solano-pangasinan':
+    'budget-magat-river-bagahabag-section-villasis-pangasinan':
       'Ilog Magat, Seksyon ti Bagahabag, Villasis, Pangasinan',
-    'budget-magat-river-bangar-section-1-brgy-bangar-solano':
+    'budget-magat-river-bangar-section-1-brgy-bangar-villasis':
       'Magat River, Bangar Seksion 1, Brgy. Bangar, Villasis, Pangasinan',
-    'budget-magat-river-bangar-section-2-brgy-bangar-solano':
+    'budget-magat-river-bangar-section-2-brgy-bangar-villasis':
       'Magat River, Bangar Seksion 2, Brgy. Bangar, Villasis, Pangasinan',
     'budget-major-development-projects-serving-the-community':
       'Dagiti kangrunaan a proyekto ti panagrang-ay na nagsisilbi iti komunidad',
@@ -14433,15 +14433,15 @@ const translations = {
     'cert-cmci-dti-portal': 'CMCI DTI Portal',
     'cert-contribute-code-with-us': 'Ag-ambag ti code kadakami',
     'cert-education': 'Edukasion',
-    'cert-empowering-the-people-of-solano-with-transparent':
+    'cert-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'cert-environment': 'Aglawlaw',
     'cert-freedom-of-information': 'Wayawaya ti Impormasion',
     'cert-health': 'Salun-at',
     'cert-home': 'Pagtaengan',
     'cert-infrastructure': 'Imprastraktura',
-    'cert-lgu-solano-facebook': 'LGU Villasis Facebook',
-    'cert-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'cert-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'cert-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'cert-open-data-philippines': 'Open Data Philippines',
     'cert-ordinance-framework': 'Balangkas ti Ordinansa',
     'cert-privacy-policy': 'Pagannurotan ti Pagkapribado',
@@ -14459,8 +14459,8 @@ const translations = {
     'cert-volunteer-with-us': 'Ag-volunteer kadakami',
     'contact-accessibility': 'Aksesibilidad',
     'contact-agriculture': 'Agrikultura',
-    'contact-bfp-solano': 'BFP Villasis',
-    'contact-bfp-solano-0936-062-0305': 'BFP Villasis 0936 062 0305',
+    'contact-bfp-villasis': 'BFP Villasis',
+    'contact-bfp-villasis-0936-062-0305': 'BFP Villasis 0936 062 0305',
     'contact-blgf-portal': 'BLGF Portal',
     'contact-break': 'Inana',
     'contact-business': 'Negosio',
@@ -14468,10 +14468,10 @@ const translations = {
     'contact-citizens-charter': "Citizen's Charter",
     'contact-cmci-dti-portal': 'CMCI DTI Portal',
     'contact-contact': 'Kontaken',
-    'contact-dilg-solano': 'DILG Villasis',
-    'contact-dilg-solano-0906-188-0868': 'DILG Villasis 0906 188 0868',
+    'contact-dilg-villasis': 'DILG Villasis',
+    'contact-dilg-villasis-0906-188-0868': 'DILG Villasis 0906 188 0868',
     'contact-education': 'Edukasion',
-    'contact-empowering-the-people-of-solano-with-transparent':
+    'contact-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'contact-environment': 'Aglawlaw',
     'contact-for-medical-emergencies-and-hospital-inquiries':
@@ -14482,25 +14482,25 @@ const translations = {
     'contact-infrastructure': 'Imprastraktura',
     'contact-kabalikat-civicom': 'KABALIKAT Civicom',
     'contact-kabalikat-civicom-0905-447-1061': 'KABALIKAT Civicom 0905 447 1061',
-    'contact-lgu-solano-facebook': 'LGU Villasis Facebook',
-    'contact-lgusolanonvgmailcom': 'ilovevillasis@gmail.com',
+    'contact-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'contact-lguvillasisnvgmailcom': 'ilovevillasis@gmail.com',
     'contact-lunch-break': 'Tanghalian',
-    'contact-magro-solano': 'MAGRO Villasis',
-    'contact-magro-solano-0916-174-4979': 'MAGRO Villasis 0916 174 4979',
+    'contact-magro-villasis': 'MAGRO Villasis',
+    'contact-magro-villasis-0916-174-4979': 'MAGRO Villasis 0916 174 4979',
     'contact-mayors-office': 'Opisina ti Mayor',
     'contact-mayors-office-0917-595-1931': 'Opisina ti Mayor 0917 595 1931',
-    'contact-mdrrmo-solano': 'MDRRMO Villasis',
-    'contact-mdrrmo-solano-0926-383-3744': 'MDRRMO Villasis 0926 383 3744',
+    'contact-mdrrmo-villasis': 'MDRRMO Villasis',
+    'contact-mdrrmo-villasis-0926-383-3744': 'MDRRMO Villasis 0926 383 3744',
     'contact-medical-emergency-hotlines': 'Dagiti Medikal na Emergency Hotline',
     'contact-mmg-hospital': 'MMG Hospital',
     'contact-mmg-hospital-0947-498-1746': 'MMG Hospital 0947 498 1746',
     'contact-mobile': 'Mobile',
-    'contact-mswdo-solano': 'MSWDO Villasis',
-    'contact-mswdo-solano-0916-284-0885': 'MSWDO Villasis 0916 284 0885',
+    'contact-mswdo-villasis': 'MSWDO Villasis',
+    'contact-mswdo-villasis-0916-284-0885': 'MSWDO Villasis 0916 284 0885',
     'contact-national-local-holidays': 'Nailian & Lokal Holidays',
-    'contact-nuvelco-solano': 'NUVELCO Villasis',
-    'contact-nuvelco-solano-0935-812-1081': 'NUVELCO Villasis 0935 812 1081',
-    'contact-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'contact-nuvelco-villasis': 'NUVELCO Villasis',
+    'contact-nuvelco-villasis-0935-812-1081': 'NUVELCO Villasis 0935 812 1081',
+    'contact-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'contact-open': 'Ilukatan',
     'contact-open-data-philippines': 'Open Data Philippines',
     'contact-ordinance-framework': 'Balangkas ti Ordinansa',
@@ -14508,8 +14508,8 @@ const translations = {
     'contact-pdrrmo-n-vizcaya-0917-122-7150': 'PDRRMO N. Vizcaya 0917 122 7150',
     'contact-plt-hospital': 'PLT Hospital',
     'contact-plt-hospital-0920-833-5766': 'PLT Hospital 0920 833 5766',
-    'contact-pnp-solano': 'PNP Villasis',
-    'contact-pnp-solano-0927-400-8033': 'PNP Villasis 0927 400 8033',
+    'contact-pnp-villasis': 'PNP Villasis',
+    'contact-pnp-villasis-0927-400-8033': 'PNP Villasis 0927 400 8033',
     'contact-privacy-policy': 'Pagannurotan ti Pagkapribado',
     'contact-public-safety': 'Kaligtasan Pampubliko',
     'contact-quick-links': 'Dagiti Napartak a Silpo',
@@ -14519,8 +14519,8 @@ const translations = {
     'contact-red-cross-0917-507-9950': 'Red Cross 0917 507 9950',
     'contact-resolution-framework': 'Balangkas ti Resolusion',
     'contact-resources': 'Dagiti Rekurso',
-    'contact-rhu-solano': 'RHU Villasis',
-    'contact-rhu-solano-0967-910-3054': 'RHU Villasis 0967 910 3054',
+    'contact-rhu-villasis': 'RHU Villasis',
+    'contact-rhu-villasis-0967-910-3054': 'RHU Villasis 0967 910 3054',
     'contact-salubris-hospital': 'Salubris Hospital',
     'contact-salubris-hospital-0917-108-0452': 'Salubris Hospital 0917 108 0452',
     'contact-sangguniang-bayan': 'Sangguniang Bayan',
@@ -14593,7 +14593,7 @@ const translations = {
     'cr-document-owner': 'Akinkukua ti Dokumento',
     'cr-education': 'Edukasion',
     'cr-email': 'Email',
-    'cr-empowering-the-people-of-solano-with-transparent':
+    'cr-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'cr-environment': 'Aglawlaw',
     'cr-fee': 'Bayad',
@@ -14614,14 +14614,14 @@ const translations = {
       'Issuance of kasar dagiti sertipiko and kasar lisensia',
     'cr-late-registration-of-birth-marriage-or-death':
       'Late registration of pannakayanak, kasar, or ipapatay',
-    'cr-lcrsolanogovph': 'lcr@villasis.gov.ph',
+    'cr-lcrvillasisgovph': 'lcr@villasis.gov.ph',
     'cr-legal-process-to-legitimize-children-born-out-of':
       'Legal na proseso upang gawing lehitimo ti dagiti batang ipinanganak iti labas ti kasal',
     'cr-legitimation': 'Lehitimasion',
     'cr-legitimation-annotation': 'Anotasyon ti Lehitimasyon',
     'cr-legitimation-is-the-legal-process-by-which':
       "Legitimation is the legal iproseso by which dagiti ubbing born out of wedlock are legitimized by the subsequent kasar of their dagiti nagannak. This is annotated on the child's pannakayanak sertipiko.",
-    'cr-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'cr-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'cr-license-waiting': 'Paghihintay ti Lisensia',
     'cr-local-civil-registrar': 'Lokal a Civil Registrar',
     'cr-location': 'Lokasion',
@@ -14631,10 +14631,10 @@ const translations = {
     'cr-marriage-license-requirements': 'Lisensia ti Panagkasar Dagiti kasapulan',
     'cr-municipal-civil-registrar': 'Civil Registrar ti Munisipalidad',
     'cr-municipal-civil-registrars-office': 'Munisipal Opisina ti Sibil a Rehistrador',
-    'cr-municipal-hall-ground-floor-solano-pangasinan':
+    'cr-municipal-hall-ground-floor-villasis-pangasinan':
       'Munisipalidad, Umuna a Kadsaaran, Villasis, Pangasinan 3708',
     'cr-office-hours': 'Oras ti Opisina',
-    'cr-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'cr-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'cr-open-data-philippines': 'Open Data Philippines',
     'cr-ordinance-framework': 'Balangkas ti Ordinansa',
     'cr-ownerrelative': 'Akinkukua/Kabagian',
@@ -14734,7 +14734,7 @@ const translations = {
     'dc-education': 'Edukasion',
     'dc-embalmer': 'Embalmer',
     'dc-embalmers-certification': 'Sertipikasion ti Embalmer',
-    'dc-empowering-the-people-of-solano-with-transparent':
+    'dc-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'dc-environment': 'Aglawlaw',
     'dc-fee': 'Bayad',
@@ -14764,17 +14764,17 @@ const translations = {
       'Is there a bayad for ipapatay sertipiko registration?',
     'dc-juvy': 'Juvy',
     'dc-legislative': 'Lehislatura',
-    'dc-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'dc-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'dc-local-civil-registrar': 'Lokal a Civil Registrar',
     'dc-marriage-certificate': 'Sertipiko ti Kasar',
     'dc-mho-certification-of-cause-of-death': 'Sertipikasion ti MHO ti Sanhi ti Pagkamatay',
     'dc-mto-collection-officer': 'MTO Collection Opisyal',
-    'dc-municipal-hall-2nd-floor-solano-pangasinan':
+    'dc-municipal-hall-2nd-floor-villasis-pangasinan':
       'Munisipalidad, Maikadua a Kadsaaran Villasis, Pangasinan',
     'dc-municipal-health-officer': 'Opisial ti Salun-at ti Munisipalidad',
     'dc-need-help': 'Kasapulan Tulong?',
     'dc-office-information': 'Impormasion ti Opisina',
-    'dc-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'dc-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'dc-oliver': 'Oliver',
     'dc-oliver-receiving-officer': 'Oliver - Receiving Opisyal',
     'dc-open-data-philippines': 'Open Data Philippines',
@@ -14853,7 +14853,7 @@ const translations = {
     'edu-education': 'Edukasion',
     'edu-empowering-filipino-students-and-educators-with':
       'Empowering Filipino students and educators with 1,000+ libre and open-source productivity tools across 18 categories — from dokumento processing and design to AI and development.',
-    'edu-empowering-the-people-of-solano-with-transparent':
+    'edu-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'edu-environment': 'Aglawlaw',
     'edu-free-tools-for-education': 'Libreng Tools para iti Education',
@@ -14864,13 +14864,13 @@ const translations = {
     'edu-higher-educational-institutions': 'Dagiti Institusyon ti Mas Mataas na Edukasyon',
     'edu-home': 'Pagtaengan',
     'edu-infrastructure': 'Imprastraktura',
-    'edu-isaiah-christian-academy-of-solano-inc': 'Isaiah Christian Academy of Villasis, Inc.',
+    'edu-isaiah-christian-academy-of-villasis-inc': 'Isaiah Christian Academy of Villasis, Inc.',
     'edu-kids-workshop-learning-center': 'Kids Workshop Learning Center',
     'edu-lactawan-elementary-school': 'Lactawan Elementary School',
-    'edu-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'edu-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'edu-nio-jesus-de-praga-learning': 'Niño Jesus de Praga Learning',
     'edu-pangasinan-caregiver-academy': 'Pangasinan Caregiver Academy',
-    'edu-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'edu-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'edu-open-data-philippines': 'Open Data Philippines',
     'edu-ordinance-framework': 'Balangkas ti Ordinansa',
     'edu-pilar-d-galima-elementary-school': 'Pilar D. Galima Elementary School',
@@ -14881,7 +14881,7 @@ const translations = {
     'edu-quick-links': 'Dagiti Napartak a Silpo',
     'edu-resolution-framework': 'Balangkas ti Resolusion',
     'edu-resources': 'Dagiti Rekurso',
-    'edu-saint-louis-college-of-solano-inc': 'Saint Louis College of Villasis Inc',
+    'edu-saint-louis-college-of-villasis-inc': 'Saint Louis College of Villasis Inc',
     'edu-saint-louis-school-elementary-department': 'Saint Louis School - Elementary Departamento',
     'edu-saint-louis-school-high-school-department':
       'Saint Louis School - Nangato School Departamento',
@@ -14893,12 +14893,12 @@ const translations = {
     'edu-sitemap': 'Mapa ti Site',
     'edu-skip-to-main-content': 'Lumaktaw iti kangrunaan a linaon',
     'edu-social-services': 'Serbisio Sosyal',
-    'edu-solano-east-central-school': 'Villasis East Central School',
-    'edu-solano-high-school': 'Villasis Nangato School',
-    'edu-solano-institute-of-technology': 'Villasis Institute of Technology',
-    'edu-solano-north-elementary-school': 'Villasis North Elementary School',
-    'edu-solano-south-central-school': 'Villasis South Central School',
-    'edu-solano-west-elementary-school': 'Villasis West Elementary School',
+    'edu-villasis-east-central-school': 'Villasis East Central School',
+    'edu-villasis-high-school': 'Villasis Nangato School',
+    'edu-villasis-institute-of-technology': 'Villasis Institute of Technology',
+    'edu-villasis-north-elementary-school': 'Villasis North Elementary School',
+    'edu-villasis-south-central-school': 'Villasis South Central School',
+    'edu-villasis-west-elementary-school': 'Villasis West Elementary School',
     'edu-tax-payments': 'Panagbayad ti Buwis',
     'edu-terms-of-use': 'Dagiti Kondision ti Panagusar',
     'edu-tucal-elementary-school': 'Tucal Elementary School',
@@ -14944,7 +14944,7 @@ const translations = {
     'eng-electrical-plans': 'Dagiti Plano ti Elektrikal',
     'eng-electronics-permit': 'Permiso iti Elektroniks',
     'eng-electronics-plans': 'Dagiti Plano ti Elektroniks',
-    'eng-empowering-the-people-of-solano-with-transparent':
+    'eng-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'eng-engineer-iii': 'Inhinyero III',
     'eng-engineering': 'Inhinyeria',
@@ -14971,17 +14971,17 @@ const translations = {
       'Key tauhan handling pasdek permiso dagiti aplikasion',
     'eng-latest-real-property-tax-receipt': 'Latest Buwis ti Kukua Resibo',
     'eng-legislative': 'Lehislatura',
-    'eng-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'eng-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'eng-mechanical-permit': 'Permit ti Mekanikal',
     'eng-mun-engineering': 'Mun. Inhinyeria',
     'eng-municipal-engineer': 'Inhinyero ti Munisipalidad',
     'eng-municipal-engineering-office': 'Opisina ti Inhinyero ti Munisipalidad',
-    'eng-municipal-engineering-office-municipal-hall-solano':
+    'eng-municipal-engineering-office-municipal-hall-villasis':
       'Munisipal Opisina ti Inhinyero, Munisipalidad, Villasis',
     'eng-office': 'Opisina',
     'eng-office-information': 'Impormasion ti Opisina',
     'eng-office-personnel': 'Dagiti Tauhan ti Opisina',
-    'eng-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'eng-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'eng-open-data-philippines': 'Open Data Philippines',
     'eng-ordinance-framework': 'Balangkas ti Ordinansa',
     'eng-pay-building-permit-fee-and-other-fees-at-the':
@@ -15047,7 +15047,7 @@ const translations = {
       'Pagbuo ti komprehensibong plano ti sistema upang mapagaan ti pagbaha ken protektahan ti kalusugan ti publiko.',
     'env-drainage-sewerage-management': 'Panagtaripato ti Drainage ken Alkantarilya',
     'env-education': 'Edukasion',
-    'env-empowering-the-people-of-solano-with-transparent':
+    'env-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'env-environment': 'Aglawlaw',
     'env-fee': 'Bayad:',
@@ -15063,8 +15063,8 @@ const translations = {
     'env-infrastructure': 'Imprastraktura',
     'env-key-environmental-services-and-initiatives':
       'Dagiti Kangrunaan a Serbisio ken Inisyatiba iti Aglawlaw',
-    'env-lgu-solano-facebook': 'LGU Villasis Facebook',
-    'env-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'env-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'env-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'env-open-data-philippines': 'Open Data Philippines',
     'env-ordinance-framework': 'Balangkas ti Ordinansa',
     'env-privacy-policy': 'Pagannurotan ti Pagkapribado',
@@ -15099,15 +15099,15 @@ const translations = {
     'err403-contact-us': 'Kontaken Dakami',
     'err403-contribute-code-with-us': 'Ag-ambag ti code kadakami',
     'err403-education': 'Edukasion',
-    'err403-empowering-the-people-of-solano-with-transparent':
+    'err403-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'err403-environment': 'Aglawlaw',
     'err403-freedom-of-information': 'Wayawaya ti Impormasion',
     'err403-go-to-homepage': 'Mapan iti Homepage',
     'err403-health': 'Salun-at',
     'err403-infrastructure': 'Imprastraktura',
-    'err403-lgu-solano-facebook': 'LGU Villasis Facebook',
-    'err403-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'err403-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'err403-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'err403-open-data-philippines': 'Open Data Philippines',
     'err403-ordinance-framework': 'Balangkas ti Ordinansa',
     'err403-privacy-policy': 'Pagannurotan ti Pagkapribado',
@@ -15134,15 +15134,15 @@ const translations = {
     'err404-cmci-dti-portal': 'CMCI DTI Portal',
     'err404-contribute-code-with-us': 'Ag-ambag ti code kadakami',
     'err404-education': 'Edukasion',
-    'err404-empowering-the-people-of-solano-with-transparent':
+    'err404-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'err404-environment': 'Aglawlaw',
     'err404-freedom-of-information': 'Wayawaya ti Impormasion',
     'err404-go-to-homepage': 'Mapan iti Homepage',
     'err404-health': 'Salun-at',
     'err404-infrastructure': 'Imprastraktura',
-    'err404-lgu-solano-facebook': 'LGU Villasis Facebook',
-    'err404-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'err404-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'err404-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'err404-open-data-philippines': 'Open Data Philippines',
     'err404-ordinance-framework': 'Balangkas ti Ordinansa',
     'err404-page-not-found': 'Saan a Nasarakan ti Panid',
@@ -15170,15 +15170,15 @@ const translations = {
     'err500-contact-us': 'Kontaken Dakami',
     'err500-contribute-code-with-us': 'Ag-ambag ti code kadakami',
     'err500-education': 'Edukasion',
-    'err500-empowering-the-people-of-solano-with-transparent':
+    'err500-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'err500-environment': 'Aglawlaw',
     'err500-freedom-of-information': 'Wayawaya ti Impormasion',
     'err500-go-to-homepage': 'Mapan iti Homepage',
     'err500-health': 'Salun-at',
     'err500-infrastructure': 'Imprastraktura',
-    'err500-lgu-solano-facebook': 'LGU Villasis Facebook',
-    'err500-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'err500-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'err500-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'err500-open-data-philippines': 'Open Data Philippines',
     'err500-ordinance-framework': 'Balangkas ti Ordinansa',
     'err500-privacy-policy': 'Pagannurotan ti Pagkapribado',
@@ -15228,10 +15228,10 @@ const translations = {
     'faq-dti-registration-for-sole-proprietorship-or-sec':
       'DTI Registration (para iti sole proprietorship) wenno SEC Registration (para iti korporasyon)',
     'faq-education': 'Edukasion',
-    'faq-empowering-the-people-of-solano-with-transparent':
+    'faq-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'faq-environment': 'Aglawlaw',
-    'faq-for-birth-certificates-registered-in-solano-it':
+    'faq-for-birth-certificates-registered-in-villasis-it':
       'For pannakayanak dagiti sertipiko registered in Villasis, it typically takes 15-30 minutes while you aguray, provided the rekord is readily magun-od.',
     'faq-freedom-of-information': 'Wayawaya ti Impormasion',
     'faq-go-to-the-municipal-social-welfare-and':
@@ -15250,9 +15250,9 @@ const translations = {
       'I found a broken link or error on this website. How do I report it?',
     'faq-infrastructure': 'Imprastraktura',
     'faq-is-this-website-mobilefriendly': 'Ti website ba na ito ay mobile-friendly?',
-    'faq-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'faq-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'faq-location-sketchmap': 'Sketch/Mapa ti Lokasion',
-    'faq-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'faq-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'faq-open-data-philippines': 'Open Data Philippines',
     'faq-openjs-foundation': 'OpenJS Foundation',
     'faq-ordinance-framework': 'Balangkas ti Ordinansa',
@@ -15260,7 +15260,7 @@ const translations = {
     'faq-privacy-policy': 'Pagannurotan ti Pagkapribado',
     'faq-public-safety': 'Kaligtasan Pampubliko',
     'faq-quick-links': 'Dagiti Napartak a Silpo',
-    'faq-ramon-has-made-the-solano-project-open-source':
+    'faq-ramon-has-made-the-villasis-project-open-source':
       'Ramon has made the Villasis Project nakalukat source under MIT | CC BY 4.0 to empower community-driven development, and contributions are warmly welcomed from everyone; whether you are a developer, datos researcher, designer, content writer, translator, or a concerned umili of Villasis, your participation helps shape the project for all.',
     'faq-ramon-logan-jr': 'Ramon Logan Jr.',
     'faq-resolution-framework': 'Balangkas ti Resolusion',
@@ -15286,27 +15286,27 @@ const translations = {
       'What ay ti office hours ti ti Munisipalidad?',
     'faq-what-benefits-do-senior-citizens-receive':
       'What benefits do nataengan dagiti umili awaten?',
-    'faq-what-do-i-need-to-start-a-new-business-in-solano':
+    'faq-what-do-i-need-to-start-a-new-business-in-villasis':
       'What do I kasapulan to rugian a baro business in Villasis?',
     'faq-what-is-the-difference-between-psa-and-local':
       'What ay ti difference iti pagitan ti PSA iti lokal na civil registrar dagiti sertipiko?',
     'faq-what-payment-methods-are-accepted': 'What panagbayad dagiti pamamaraan ay accepted?',
     'faq-when-should-i-renew-my-business-permit':
       'Kailan ko dapat i-renew ti aking permiso iti negosio?',
-    'faq-who-developed-better-solano': 'Sino ti gumawa ti BetterVillasis?',
-    'faq-yes-better-solano-is-fully-responsive-and':
+    'faq-who-developed-better-villasis': 'Sino ti gumawa ti BetterVillasis?',
+    'faq-yes-better-villasis-is-fully-responsive-and':
       'Yes! BetterVillasis is fully responsibo and optimized for mobile phones, tablets, and desktop computers.',
     'faq-yes-but-they-must-bring': 'Yes, ngunit sila dapat bring:',
     'gov-accessibility': 'Aksesibilidad',
-    'gov-accountingsolanogovph': 'accounting@villasis.gov.ph',
+    'gov-accountingvillasisgovph': 'accounting@villasis.gov.ph',
     'gov-aggub': 'Aggub',
     'gov-agricultural-loans-crop-insurance-fertilizer':
       'Dagiti pautang iti agrikultura, seguro iti pananim, tulong iti pataba',
     'gov-agriculture': 'Agrikultura',
     'gov-agriculture-aquaculture-food-security-overseas':
       'Agrikultura, Akwakultura ken Seguridad iti Makan, Dagiti Usapin ti dagiti Overseas Filipino Worker',
-    'gov-agrisolanogovph': 'agri@villasis.gov.ph',
-    'gov-assessorsolanogovph': 'assessor@villasis.gov.ph',
+    'gov-agrivillasisgovph': 'agri@villasis.gov.ph',
+    'gov-assessorvillasisgovph': 'assessor@villasis.gov.ph',
     'gov-bagahabag': 'Bagahabag',
     'gov-bangaan': 'Bangaan',
     'gov-bangar': 'Bangar',
@@ -15316,10 +15316,10 @@ const translations = {
     'gov-birth-death-marriage-certificates-cenomar':
       'Pannakayanak, ipapatay, kasar dagiti sertipiko, CENOMAR',
     'gov-blgf-portal': 'BLGF Portal',
-    'gov-bplssolanogovph': 'bpls@villasis.gov.ph',
+    'gov-bplsvillasisgovph': 'bpls@villasis.gov.ph',
     'gov-budget-preparation-appropriations-fiscal':
       'Panagisagana ti badyet, dagiti appropriasyon, panagtaripato ti piskal',
-    'gov-budgetsolanogovph': 'budget@villasis.gov.ph',
+    'gov-budgetvillasisgovph': 'budget@villasis.gov.ph',
     'gov-building-permits-construction-permits':
       'Pasdek dagiti permiso, construction dagiti permiso, infrastructure',
     'gov-business': 'Negosio',
@@ -15328,7 +15328,7 @@ const translations = {
       'Dagiti permiso iti negosio, clearance ti Mayor, paglilisensya',
     'gov-certificates': 'Dagiti Sertipiko',
     'gov-citizens-charter': "Citizen's Charter",
-    'gov-civilregsolanogovph': 'civilreg@villasis.gov.ph',
+    'gov-civilregvillasisgovph': 'civilreg@villasis.gov.ph',
     'gov-cmci-dti-portal': 'CMCI DTI Portal',
     'gov-communal': 'Communal',
     'gov-concepcion': 'Concepcion',
@@ -15344,9 +15344,9 @@ const translations = {
     'gov-education': 'Edukasion',
     'gov-education-science-technology-transportation':
       'Edukasyon, Agham ken Teknolohiya, Transportasyon, Komersyo, Kalakalan ken Industriya',
-    'gov-empowering-the-people-of-solano-with-transparent':
+    'gov-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
-    'gov-engineersolanogovph': 'engineer@villasis.gov.ph',
+    'gov-engineervillasisgovph': 'engineer@villasis.gov.ph',
     'gov-entrepreneurship-economic-development-historical':
       'Entrepreneurship & Economic Development, Historical Dagiti rekord & Preservation of Heritage, Culture and the Arts',
     'gov-environment': 'Aglawlaw',
@@ -15357,7 +15357,7 @@ const translations = {
     'gov-games-entertainment-amusement-internal-affairs':
       'Dagiti Laro, Libangan ken Aliwan, Panloob na Usapin',
     'gov-government': 'Gobierno',
-    'gov-gsosolanogovph': 'gso@villasis.gov.ph',
+    'gov-gsovillasisgovph': 'gso@villasis.gov.ph',
     'gov-health': 'Salun-at',
     'gov-health-sanitation-finance-appropriation-and-budget':
       'Salun-ken ken Kalinisan, Paglalaan ti Pananalapi ken Badyet',
@@ -15377,7 +15377,7 @@ const translations = {
     'gov-hon-roland-m-carub-jd': 'Hon. Roland M. Carub, J.D.',
     'gov-hon-thomas-dave-c-santos': 'Hon. Thomas Dave C. Santos',
     'gov-hon-walter-d-savedra-sr': 'Hon. Walter D. Savedra, Sr.',
-    'gov-hrmosolanogovph': 'hrmo@villasis.gov.ph',
+    'gov-hrmovillasisgovph': 'hrmo@villasis.gov.ph',
     'gov-human-resource-management': 'Panagtaripato ti Tao a Rekurso',
     'gov-indigenous-people-affairs': 'Indigenous Dagiti tao Affairs',
     'gov-infrastructure': 'Imprastraktura',
@@ -15409,15 +15409,15 @@ const translations = {
     'gov-legal-good-governance-justice-human-rights':
       'Legal, Mabuting Panagtaripato, Hustisya, Karapatang Pantao, Panagtaripato ti Aglawlaw',
     'gov-legislative-branch': 'Sanga ti Lehislatura',
-    'gov-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'gov-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'gov-liga-ng-mga-barangay-president': 'Liga ti dagiti Barangay President',
     'gov-market-clearance-entrance-fees-vendor-services-ctc':
       'Market clearance, dagiti bayad iti pagpasok, dagiti serbisio iti vendor, CTC',
-    'gov-mayorsolanogovph': 'mayor@villasis.gov.ph',
-    'gov-mdrrmosolanogovph': 'mdrrmo@villasis.gov.ph',
-    'gov-mhosolanogovph': 'mho@villasis.gov.ph',
-    'gov-mpdosolanogovph': 'mpdo@villasis.gov.ph',
-    'gov-mswdosolanogovph': 'mswdo@villasis.gov.ph',
+    'gov-mayorvillasisgovph': 'mayor@villasis.gov.ph',
+    'gov-mdrrmovillasisgovph': 'mdrrmo@villasis.gov.ph',
+    'gov-mhovillasisgovph': 'mho@villasis.gov.ph',
+    'gov-mpdovillasisgovph': 'mpdo@villasis.gov.ph',
+    'gov-mswdovillasisgovph': 'mswdo@villasis.gov.ph',
     'gov-municipal-accounting-office': 'Opisina ti Accounting ti Munisipalidad',
     'gov-municipal-agriculture-office': 'Opisina ti Agrikultura ti Munisipalidad',
     'gov-municipal-assessors-office': 'Opisina ti Assessor ti Munisipalidad',
@@ -15429,7 +15429,7 @@ const translations = {
     'gov-municipal-offices': 'Dagiti Opisina ti Munisipalidad',
     'gov-municipal-planning-development': 'Munisipal Planning & Development',
     'gov-municipal-treasurers-office': 'Opisina ti Tesorero ti Munisipalidad',
-    'gov-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'gov-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'gov-open-data-philippines': 'Open Data Philippines',
     'gov-ordinance-framework': 'Balangkas ti Ordinansa',
     'gov-osmea': 'Osmeña',
@@ -15468,14 +15468,14 @@ const translations = {
     'gov-tax-payments-real-property-tax-revenue-collection':
       'Tax dagiti panagbayad, buwis iti tunay na kukua, revenue koleksyon',
     'gov-terms-of-use': 'Dagiti Kondision ti Panagusar',
-    'gov-the-executive-officials-leading-solanos-governance':
+    'gov-the-executive-officials-leading-villasiss-governance':
       "The executive dagiti opisyal leading Villasis's governance",
-    'gov-treasurersolanogovph': 'treasurer@villasis.gov.ph',
+    'gov-treasurervillasisgovph': 'treasurer@villasis.gov.ph',
     'gov-tucal': 'Tucal',
     'gov-uddiawan': 'Uddiawan',
     'gov-vaccination-health-certificates-medical-assistance':
       'Vaccination, health dagiti sertipiko, tulong medikal',
-    'gov-vicemayorsolanogovph': 'vicemayor@villasis.gov.ph',
+    'gov-vicemayorvillasisgovph': 'vicemayor@villasis.gov.ph',
     'gov-view-job-vacancies': 'Kitaen Job Vacancies',
     'gov-view-services': 'Kitaen ti dagiti Serbisio',
     'gov-volunteer-with-us': 'Ag-volunteer kadakami',
@@ -15534,7 +15534,7 @@ const translations = {
     'gs-education': 'Edukasion',
     'gs-email': 'Email',
     'gs-emergency-medical-services': 'Emergency Medical Dagiti serbisio',
-    'gs-empowering-the-people-of-solano-with-transparent':
+    'gs-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'gs-emtdriver': 'EMT/Driver',
     'gs-environment': 'Aglawlaw',
@@ -15553,7 +15553,7 @@ const translations = {
     'gs-gso-head': 'GSO Puno',
     'gs-gso-personnel': 'GSO Tauhan',
     'gs-gso-staff': 'GSO Kawani',
-    'gs-gsosolanogovph': 'gso@villasis.gov.ph',
+    'gs-gsovillasisgovph': 'gso@villasis.gov.ph',
     'gs-health': 'Salun-at',
     'gs-heavy-duty': 'Mabigat na Trabaho',
     'gs-heavy-equipment-operator': 'Operator ti Mabigat na Ramit',
@@ -15563,7 +15563,7 @@ const translations = {
     'gs-industrial': 'Industriyal',
     'gs-infrastructure': 'Imprastraktura',
     'gs-issuance-of-purchase-order-po': 'Panagipaay ti Purchase Order (PO)',
-    'gs-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'gs-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'gs-light-vehicle-driver': 'Driver ti Magaan na Lugan',
     'gs-location': 'Lokasion',
     'gs-mayors-office': 'Opisina ti Mayor',
@@ -15573,7 +15573,7 @@ const translations = {
     'gs-municipal-accounting': 'Accounting ti Munisipalidad',
     'gs-municipal-engineering': 'Inhinyeria ti Munisipalidad',
     'gs-municipal-general-services-office': 'Opisina ti Sapasap a Serbisio ti Munisipalidad',
-    'gs-municipal-hall-ground-floor-solano-pangasinan':
+    'gs-municipal-hall-ground-floor-villasis-pangasinan':
       'Munisipalidad, Umuna a Kadsaaran, Villasis, Pangasinan 3708',
     'gs-municipal-treasurer': 'Tesorero ti Munisipalidad',
     'gs-municipal-vehicles-available-for-official-use-and':
@@ -15583,7 +15583,7 @@ const translations = {
     'gs-office-hours': 'Oras ti Opisina',
     'gs-office-personnel': 'Dagiti Tauhan ti Opisina',
     'gs-office-staff-and-service-personnel': 'Opisina kawani and serbisio tauhan',
-    'gs-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'gs-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'gs-official-receipt-approved-request': 'Opisial Resibo, Naaprubaran Agkiddaw',
     'gs-open-data-philippines': 'Open Data Philippines',
     'gs-operator': 'Operator',
@@ -15678,7 +15678,7 @@ const translations = {
     'health-curifang-bhs': 'Curifang BHS',
     'health-dadap-bhs': 'Dadap BHS',
     'health-education': 'Edukasion',
-    'health-empowering-the-people-of-solano-with-transparent':
+    'health-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'health-environment': 'Aglawlaw',
     'health-freedom-of-information': 'Wayawaya ti Impormasion',
@@ -15686,13 +15686,13 @@ const translations = {
     'health-home': 'Pagtaengan',
     'health-infrastructure': 'Imprastraktura',
     'health-lactawan-bhs': 'Lactawan BHS',
-    'health-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'health-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'health-medical-mission-group-hospital-health-services':
       'Medical Mission Group Hospital & Health Dagiti serbisio Cooperative',
     'health-nangalisan-bhs': 'Nangalisan BHS',
-    'health-national-highway-solano': 'Nailian Highway, Villasis',
+    'health-national-highway-villasis': 'Nailian Highway, Villasis',
     'health-ocapon-bhs': 'Ocapon BHS',
-    'health-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'health-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'health-open-data-philippines': 'Open Data Philippines',
     'health-ordinance-framework': 'Balangkas ti Ordinansa',
     'health-osmea-bhs': 'Osmeña BHS',
@@ -15744,7 +15744,7 @@ const translations = {
     'home-bintauan': 'Bintauan',
     'home-birth-certificate': 'Sertipiko ti Pannakayanak',
     'home-blgf-portal': 'BLGF Portal',
-    'home-brief-history-of-solano': 'Ababa a Pakasaritaan ti Villasis',
+    'home-brief-history-of-villasis': 'Ababa a Pakasaritaan ti Villasis',
     'home-browse-complete-directory': 'Browse kompleto directory',
     'home-browse-services': 'Ag-browse kadagiti Serbisio',
     'home-business': 'Negosio',
@@ -15755,11 +15755,11 @@ const translations = {
     'home-contact-us': 'Kontaken Dakami',
     'home-create-account': 'Gumawa ti Account',
     'home-education': 'Edukasion',
-    'home-empowering-the-people-of-solano-with-transparent':
+    'home-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'home-environment': 'Aglawlaw',
     'home-father-alejandro-vidal': 'Padre Alejandro Vidal',
-    'home-fetching-the-latest-news-from-solano':
+    'home-fetching-the-latest-news-from-villasis':
       'Kinukuha ti pinakabagong damag manipud iti Villasis.',
     'home-find-a-service': 'Find a Serbisio',
     'home-freedom-of-information': 'Wayawaya ti Impormasion',
@@ -15783,20 +15783,20 @@ const translations = {
     'home-ilocanos-arrived': 'Dimteng dagiti Ilocano',
     'home-income-classification': 'Klasipikasion ti Kita',
     'home-infrastructure': 'Imprastraktura',
-    'home-interactive-map-showing-the-location-of-solano':
+    'home-interactive-map-showing-the-location-of-villasis':
       'Interactive mapa showing the location of Villasis Munisipalidad in Pangasinan, Philippines. The mapa is centered at coordinates 16.5167°N, 121.1833 °E. Usaren the plus and minus buttons or keyboard arrows to navigate the mapa.',
     'home-javascript-is-required-to-view-the-interactive-map':
       'JavaScript is kasapulan to kitaen the interactive mapa.',
     'home-land-area': 'Kalawa ti Daga',
-    'home-lgu-solano-facebook': 'LGU Villasis Facebook',
-    'home-lgusolanonvgmailcom': 'ilovevillasis@gmail.com',
+    'home-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'home-lguvillasisnvgmailcom': 'ilovevillasis@gmail.com',
     'home-loading': 'Agkarkarga',
     'home-loading-updates': 'Naglo-load ti dagiti update...',
     'home-lungab': 'lungab',
     'home-lungabang': 'Lungabang',
-    'home-mayorsolanogovph': 'mayor@villasis.gov.ph',
+    'home-mayorvillasisgovph': 'mayor@villasis.gov.ph',
     'home-municipality': 'Munisipalidad',
-    'home-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'home-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'home-once-the-largest': 'Idi Kadakkelan',
     'home-open-data-philippines': 'Open Data Philippines',
     'home-ordinance-framework': 'Balangkas ti Ordinansa',
@@ -15807,7 +15807,7 @@ const translations = {
     'home-quick-access-to-frequently-requested-municipal':
       'Quick ag-access to frequently requested munisipal dagiti serbisio',
     'home-quick-links': 'Dagiti Napartak a Silpo',
-    'home-ramon-solano-y-llanderal': 'Ramon Villasis y Llanderal',
+    'home-ramon-villasis-y-llanderal': 'Ramon Villasis y Llanderal',
     'home-real-property-tax': 'Buwis ti Pudno a Sanikua',
     'home-resolution-framework': 'Balangkas ti Resolusion',
     'home-resources': 'Dagiti Rekurso',
@@ -15816,11 +15816,11 @@ const translations = {
     'home-sitemap': 'Mapa ti Site',
     'home-skip-to-main-content': 'Lumaktaw iti kangrunaan a linaon',
     'home-social-services': 'Serbisio Sosyal',
-    'home-solano': 'Villasis',
-    'home-solano-at-a-glance': 'Villasis iti Isang Tingin',
-    'home-solano-municipal-hall-pangasinan-3708': 'Villasis Munisipal Hall, Pangasinan 3708',
-    'home-solano-pangasinan-3708': 'Villasis, Pangasinan 3708',
-    'home-solano-was-the-largest-municipality-in-the':
+    'home-villasis': 'Villasis',
+    'home-villasis-at-a-glance': 'Villasis iti Isang Tingin',
+    'home-villasis-municipal-hall-pangasinan-3708': 'Villasis Munisipal Hall, Pangasinan 3708',
+    'home-villasis-pangasinan-3708': 'Villasis, Pangasinan 3708',
+    'home-villasis-was-the-largest-municipality-in-the':
       'Ti Villasis ti kadakkelan a munisipalidad iti probinsia agingga a naisina ti Caliat ken Bintawan tapno agbalin a Quezon ken Villaverde.',
     'home-tax-payments': 'Panagbayad ti Buwis',
     'home-terms-of-use': 'Dagiti Kondision ti Panagusar',
@@ -15828,13 +15828,13 @@ const translations = {
       'Ti panagpasayaat idi 1889 ket nangaramid iti grid a 100 a kuadrado a bloke, tunggal maysa ket addaan dagup a kalawa a maysa nga ektarya, nga addaan kadagiti kalsada a mapan iti amianan-abagatan ken daya-laud.',
     'home-total-municipal-area': 'Dagup a Kalawa ti Munisipalidad',
     'home-urban-planning': 'Panagplano ti Ili',
-    'home-vicemayorsolanogovph': 'vicemayor@villasis.gov.ph',
+    'home-vicemayorvillasisgovph': 'vicemayor@villasis.gov.ph',
     'home-view-all': 'Kitaen Amin',
     'home-view-all-officials': 'Kitaen All Dagiti opisyal',
-    'home-view-solano-on-openstreetmap': 'Kitaen Villasis on OpenStreetMap',
+    'home-view-villasis-on-openstreetmap': 'Kitaen Villasis on OpenStreetMap',
     'home-view-statistics': 'Kitaen ti dagiti Estadistika',
     'home-villaverde': 'Villaverde',
-    'home-weather-and-map-of-solano': 'Weather and Mapa of Villasis',
+    'home-weather-and-map-of-villasis': 'Weather and Mapa of Villasis',
     'hrm-10-minutes': '10 minuto',
     'hrm-105-days-for-female-employees': '105 aldaw para iti dagiti babaeng empleyado',
     'hrm-12-days': '1-2 aldaw',
@@ -15879,7 +15879,7 @@ const translations = {
     'hrm-education': 'Edukasion',
     'hrm-employee-id': 'Empleado ID',
     'hrm-employee-id-for-current-employees': 'Empleado ID (for agdama dagiti empleado)',
-    'hrm-empowering-the-people-of-solano-with-transparent':
+    'hrm-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'hrm-environment': 'Aglawlaw',
     'hrm-fee-free': 'Bayad: Libre',
@@ -15918,7 +15918,7 @@ const translations = {
     'hrm-leave-processing': 'Panagproseso ti Leave',
     'hrm-leave-type': 'Uri ti Leave',
     'hrm-legislative': 'Lehislatura',
-    'hrm-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'hrm-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'hrm-location': 'Lokasion',
     'hrm-maternity-leave': 'Maternity Leave',
     'hrm-mayors-office': 'Opisina ti Mayor',
@@ -15933,7 +15933,7 @@ const translations = {
     'hrm-office-personnel': 'Dagiti Tauhan ti Opisina',
     'hrm-official-certification-of-current-or-previous':
       'Opisial certification of agdama or napalabas employment status',
-    'hrm-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'hrm-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'hrm-official-record-of-employment-history-for-lgu':
       'Opisyal na rekord ti kasaysayan ti trabaho para iti dagiti empleyado ti LGU',
     'hrm-official-statement-of-accumulated-leave-credits':
@@ -16015,7 +16015,7 @@ const translations = {
     'infra-cmci-dti-portal': 'CMCI DTI Portal',
     'infra-contribute-code-with-us': 'Ag-ambag ti code kadakami',
     'infra-education': 'Edukasion',
-    'infra-empowering-the-people-of-solano-with-transparent':
+    'infra-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'infra-engineering-services': 'Dagiti Serbisio iti Inhinyeria',
     'infra-environment': 'Aglawlaw',
@@ -16024,12 +16024,12 @@ const translations = {
     'infra-health': 'Salun-at',
     'infra-home': 'Pagtaengan',
     'infra-infrastructure': 'Imprastraktura',
-    'infra-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'infra-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'infra-municipal-engineering-office': 'Opisina ti Inhinyero ti Munisipalidad',
     'infra-municipal-general-services-office': 'Opisina ti Sapasap a Serbisio ti Munisipalidad',
     'infra-municipal-planning-development': 'Munisipal Planning & Development',
     'infra-occupancy-permit': 'Permit ti Panagnaed',
-    'infra-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'infra-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'infra-open-data-philippines': 'Open Data Philippines',
     'infra-ordinance-framework': 'Balangkas ti Ordinansa',
     'infra-privacy-policy': 'Pagannurotan ti Pagkapribado',
@@ -16079,7 +16079,7 @@ const translations = {
     'leg-detailed-discussion-and-debate-on-the-proposed':
       'Detalyadong talakayan ken debate iti iminumungkahing ordinansa',
     'leg-education': 'Edukasion',
-    'leg-empowering-the-people-of-solano-with-transparent':
+    'leg-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'leg-environment': 'Aglawlaw',
     'leg-expressions-of-the-legislative-bodys-will-or':
@@ -16230,7 +16230,7 @@ const translations = {
     'magri-distribution-of-tilapia-carp-and-other-fingerlings':
       'Panagipakat ti dagiti tilapia, karpa, ken iba pang fingerling',
     'magri-education': 'Edukasion',
-    'magri-empowering-the-people-of-solano-with-transparent':
+    'magri-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'magri-environment': 'Aglawlaw',
     'magri-farm-location-certification': 'Sertipikasion ti Lokasion ti Bukid',
@@ -16270,7 +16270,7 @@ const translations = {
     'magri-land-title-tax-declaration-lease-contract':
       'Land Title / Tax Declaration / Kontrata ti Panagabang',
     'magri-legislative': 'Lehislatura',
-    'magri-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'magri-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'magri-linkage-to-organic-markets-and-buyers':
       'Koneksyon iti dagiti organikong tiendaan ken mamimili',
     'magri-livestock': 'Dagiti Hayop',
@@ -16294,7 +16294,7 @@ const translations = {
     'magri-office-information': 'Impormasion ti Opisina',
     'magri-official-certifications-issued-by-the-municipal':
       'Dagiti opisyal na sertipikasyon na ibinibigay ti Opisina ti Agrikultura ti Munisipalidad',
-    'magri-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'magri-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'magri-official-production-records-for-loan-and':
       'Dagiti opisyal na rekord ti produksyon para iti layunin ti pautang ken seguro',
     'magri-old-rsbsa-form-reference-number': 'Daan RSBSA Form / Reference Number',
@@ -16361,7 +16361,7 @@ const translations = {
       'Suporta para iti dagiti kasanayan iti organikong pagsasaka ken sertipikasion',
     'magri-support-for-pgs-and-thirdparty-organic':
       'Suporta para iti PGS ken third-party na organikong sertipikasion',
-    'magri-support-programs-for-corn-farmers-in-solano':
+    'magri-support-programs-for-corn-farmers-in-villasis':
       'Dagiti programa ti suporta para iti dagiti mannalon ti mais iti Villasis',
     'magri-support-programs-for-rice-farmers-under-the-rice':
       'Dagiti programa ti suporta para iti dagiti mannalon ti bigas iti ilalim ti Rice Competitiveness Enhancement Fund (RCEF)',
@@ -16438,7 +16438,7 @@ const translations = {
     'market-duration': 'Kaatiddog',
     'market-economic-enterprise-development-office': 'Economic Enterprise & Development Opisina',
     'market-education': 'Edukasion',
-    'market-empowering-the-people-of-solano-with-transparent':
+    'market-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'market-entrance-fees': 'Dagiti Bayad iti Pagpasok',
     'market-entrance-fees-are-based-on-goods-being-sold':
@@ -16483,7 +16483,7 @@ const translations = {
     'market-key-personnel-handling-public-market-services':
       'Key tauhan handling publiko market dagiti serbisio',
     'market-legislative': 'Lehislatura',
-    'market-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'market-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'market-location': 'Lokasion',
     'market-market-clearance': 'Clearance ti Tiendaan',
     'market-market-collector': 'Kolektor ti Tiendaan',
@@ -16495,7 +16495,7 @@ const translations = {
     'market-office-head': 'Pinuno ti Opisina',
     'market-office-information': 'Impormasion ti Opisina',
     'market-office-personnel': 'Dagiti Tauhan ti Opisina',
-    'market-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'market-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'market-open-data-philippines': 'Open Data Philippines',
     'market-ordinance-framework': 'Balangkas ti Ordinansa',
     'market-other-merchandise': 'Iba pang Paninda',
@@ -16527,7 +16527,7 @@ const translations = {
     'market-secure-and-fill-out-public-market-complaint-form':
       'Natalged and punuan out Publiko a Tiendaan reklamo form and isumite to the Market Supervisor',
     'market-seedo-head': 'SEEDO Puno',
-    'market-seedo-office-public-market-solano-pangasinan':
+    'market-seedo-office-public-market-villasis-pangasinan':
       'SEEDO Opisina, Publiko a Tiendaan, Villasis, Pangasinan',
     'market-seedo-public-market': 'SEEDO - Publiko a Tiendaan',
     'market-select-a-service-to-view-the-detailed-process-and':
@@ -16601,7 +16601,7 @@ const translations = {
     'mbudget-documents-required': 'Dagiti Dokumento a Kasapulan',
     'mbudget-duration': 'Kaatiddog',
     'mbudget-education': 'Edukasion',
-    'mbudget-empowering-the-people-of-solano-with-transparent':
+    'mbudget-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'mbudget-ensure-all-documents-are-complete-before':
       'Ensure lahat ti dagiti dokumento ay kumpletong baro panagisumite',
@@ -16618,14 +16618,14 @@ const translations = {
     'mbudget-key-personnel-handling-budget-office-services':
       'Key tauhan handling budget opisina dagiti serbisio',
     'mbudget-legislative': 'Lehislatura',
-    'mbudget-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'mbudget-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'mbudget-local-school-board-ordinance': 'Lokal School Lupon Ordinansa',
     'mbudget-location': 'Lokasion',
     'mbudget-marcial-l-ramos-cpa': 'Marcial L. Ramos, CPA',
     'mbudget-melisa-claire-leal': 'Melisa Claire Leal',
     'mbudget-mun-budget': 'Mun. Badyet',
     'mbudget-municipal-budget-office': 'Opisina ti Badyet ti Munisipalidad',
-    'mbudget-municipal-budget-office-municipal-hall-solano':
+    'mbudget-municipal-budget-office-municipal-hall-villasis':
       'Munisipal Opisina ti Badyet, Munisipalidad, Villasis, Pangasinan',
     'mbudget-municipal-budget-officer': 'Opisial ti Badyet ti Munisipalidad',
     'mbudget-municipal-hall': 'Munisipio',
@@ -16638,7 +16638,7 @@ const translations = {
     'mbudget-office': 'Opisina',
     'mbudget-office-information': 'Impormasion ti Opisina',
     'mbudget-office-personnel': 'Dagiti Tauhan ti Opisina',
-    'mbudget-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'mbudget-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'mbudget-official-receipt': 'Opisial a Resibo',
     'mbudget-open-data-philippines': 'Open Data Philippines',
     'mbudget-ordinance-framework': 'Balangkas ti Ordinansa',
@@ -16767,7 +16767,7 @@ const translations = {
     'mc-duration': 'Kaatiddog',
     'mc-edgar-mc': 'Edgar Mc',
     'mc-education': 'Edukasion',
-    'mc-empowering-the-people-of-solano-with-transparent':
+    'mc-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'mc-environment': 'Aglawlaw',
     'mc-fee': 'Bayad',
@@ -16801,18 +16801,18 @@ const translations = {
     'mc-issuance-of-the-marriage-license': 'Issuance of the kasar lisensia',
     'mc-juvy': 'Juvy',
     'mc-legislative': 'Lehislatura',
-    'mc-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'mc-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'mc-license-validity': 'Bisa ti Lisensia',
     'mc-local-civil-registrar': 'Lokal a Civil Registrar',
     'mc-marriage-certificate-local-registration': 'Sertipiko ti Panagkasar (Local Registration)',
     'mc-mswdo-staff': 'MSWDO Kawani',
     'mc-mto-collection-officer': 'MTO Collection Opisyal',
-    'mc-municipal-hall-2nd-floor-solano-pangasinan':
+    'mc-municipal-hall-2nd-floor-villasis-pangasinan':
       'Munisipalidad, Maikadua a Kadsaaran Villasis, Pangasinan',
     'mc-nationwide': 'Buong Bansa',
     'mc-need-help': 'Kasapulan Tulong?',
     'mc-office-information': 'Impormasion ti Opisina',
-    'mc-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'mc-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'mc-official-receipt': 'Opisial a Resibo',
     'mc-oliver-receiving-officer': 'Oliver - Receiving Opisyal',
     'mc-open-data-philippines': 'Open Data Philippines',
@@ -16949,7 +16949,7 @@ const translations = {
       'I-download the kasar lisensia aplikasion form',
     'mcr-duration': 'Kaatiddog',
     'mcr-education': 'Edukasion',
-    'mcr-empowering-the-people-of-solano-with-transparent':
+    'mcr-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'mcr-environment': 'Aglawlaw',
     'mcr-fee': 'Bayad',
@@ -16971,7 +16971,7 @@ const translations = {
     'mcr-legal-capacity-to-contract-marriage-from-embassy':
       'Legal na Kakayahang Mag-asawa manipud iti Embahada',
     'mcr-legislative': 'Lehislatura',
-    'mcr-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'mcr-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'mcr-location': 'Lokasion',
     'mcr-marriage-certificate': 'Sertipiko ti Kasar',
     'mcr-marriage-certificate-of-parents-if-legitimate':
@@ -17003,7 +17003,7 @@ const translations = {
     'mcr-office-head': 'Pinuno ti Opisina',
     'mcr-office-information': 'Impormasion ti Opisina',
     'mcr-office-personnel': 'Dagiti Tauhan ti Opisina',
-    'mcr-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'mcr-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'mcr-official-receipt': 'Opisial a Resibo',
     'mcr-open-data-philippines': 'Open Data Philippines',
     'mcr-order-of-payment': 'Order of Panagbayad',
@@ -17030,7 +17030,7 @@ const translations = {
     'mcr-ra-9048-clerical-error-correction': 'RA 9048 - Panagkorehir ti Klerikal na Error',
     'mcr-register-births-and-deaths-within-30-days-to':
       'Irehistro ti dagiti kapanganakan ken pagkamatay iti loob ti 30 aldaw upang maiwasan ti dagiti multa',
-    'mcr-registration-of-birth-for-children-born-in-solano':
+    'mcr-registration-of-birth-for-children-born-in-villasis':
       'Panagparehistro ti kapanganakan para iti dagiti batang ipinanganak iti Villasis, Pangasinan',
     'mcr-registration-of-death': 'Registration of Ipapatay',
     'mcr-registration-of-death-for-persons-who-died-in':
@@ -17116,7 +17116,7 @@ const translations = {
     'mgs-duration': 'Kaatiddog',
     'mgs-education': 'Edukasion',
     'mgs-electricity': 'Koriente',
-    'mgs-empowering-the-people-of-solano-with-transparent':
+    'mgs-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'mgs-environment': 'Aglawlaw',
     'mgs-equipment-accountability-is-strictly-enforced':
@@ -17141,7 +17141,7 @@ const translations = {
     'mgs-key-personnel-handling-general-services-operations':
       'Key tauhan handling sapasap dagiti serbisio operations',
     'mgs-legislative': 'Lehislatura',
-    'mgs-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'mgs-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'mgs-light-vehicle': 'Magaan na Lugan',
     'mgs-light-vehicles': 'Dagiti Magaan na Lugan',
     'mgs-location': 'Lokasion',
@@ -17161,7 +17161,7 @@ const translations = {
     'mgs-office': 'Opisina',
     'mgs-office-information': 'Impormasion ti Opisina',
     'mgs-office-personnel': 'Dagiti Tauhan ti Opisina',
-    'mgs-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'mgs-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'mgs-open-data-philippines': 'Open Data Philippines',
     'mgs-operators-pool': 'Pool ti dagiti Operator',
     'mgs-ordinance-framework': 'Balangkas ti Ordinansa',
@@ -17237,7 +17237,7 @@ const translations = {
     'mgs-volunteer-with-us': 'Ag-volunteer kadakami',
     'mgs-water': 'Danum',
     'mpdo-12-days': '1-2 Aldaw',
-    'mpdo-2nd-floor-municipal-hall-solano-pangasinan':
+    'mpdo-2nd-floor-municipal-hall-villasis-pangasinan':
       'Maikadua a Kadsaaran, Munisipalidad, Villasis, Pangasinan',
     'mpdo-30-days': '30+ Aldaw',
     'mpdo-510-days': '5-10 Aldaw',
@@ -17286,7 +17286,7 @@ const translations = {
     'mpdo-downloadable-resources': 'Dagiti Mai-download a Rekurso',
     'mpdo-duly-accomplished-application-form': 'Wastong napunang Application Form',
     'mpdo-education': 'Edukasion',
-    'mpdo-empowering-the-people-of-solano-with-transparent':
+    'mpdo-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'mpdo-environment': 'Aglawlaw',
     'mpdo-environmental-compliance-certificate-if-required':
@@ -17310,7 +17310,7 @@ const translations = {
     'mpdo-land-use-reclassification': 'Daga Usaren Reclassification',
     'mpdo-latest-real-property-tax-receipt': 'Latest Buwis ti Kukua Resibo',
     'mpdo-legislative': 'Lehislatura',
-    'mpdo-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'mpdo-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'mpdo-location': 'Lokasion',
     'mpdo-locational-clearance': 'Locational Clearance',
     'mpdo-locational-clearance-is-required-before-building':
@@ -17321,7 +17321,7 @@ const translations = {
       'Opisina ti Panagplano ken Panagrang-ay ti Munisipalidad',
     'mpdo-office': 'Opisina',
     'mpdo-office-information': 'Impormasion ti Opisina',
-    'mpdo-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'mpdo-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'mpdo-ongoing': 'Agtultuloy',
     'mpdo-open-data-philippines': 'Open Data Philippines',
     'mpdo-ordinance-framework': 'Balangkas ti Ordinansa',
@@ -17444,7 +17444,7 @@ const translations = {
     'mswdo-emergency-financial-assistance-for-various-needs':
       "Emergency na tulong pinansyal para iti iba't ibang pangangailangan",
     'mswdo-employment-facilitation-ef': 'Panagpasimple ti Trabaho (EF)',
-    'mswdo-empowering-the-people-of-solano-with-transparent':
+    'mswdo-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'mswdo-enrollment-requirements': 'Dagiti Kasapulan iti Pagpapatala',
     'mswdo-environment': 'Aglawlaw',
@@ -17485,7 +17485,7 @@ const translations = {
     'mswdo-infrastructure': 'Imprastraktura',
     'mswdo-interest': 'Interes',
     'mswdo-legal-assistance': 'Tulong Legal',
-    'mswdo-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'mswdo-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'mswdo-livelihood': 'Kabuhayan',
     'mswdo-loan-amount': 'Halaga ti Pautang',
     'mswdo-location': 'Lokasion',
@@ -17495,7 +17495,7 @@ const translations = {
     'mswdo-medical-assistance': 'Tulong Medikal',
     'mswdo-microenterprise-development-md': 'Panagrang-ay ti Microenterprise (MD)',
     'mswdo-mswdo-head': 'MSWDO Puno',
-    'mswdo-mswdosolanogovph': 'mswdo@villasis.gov.ph',
+    'mswdo-mswdovillasisgovph': 'mswdo@villasis.gov.ph',
     'mswdo-municipal-social-welfare-and-development-office':
       'Departamento ti Pakasaritaan ti Munisipalidad and Development Opisina',
     'mswdo-municipal-social-welfare-officer': 'Opisial ti Welfare Sosyal ti Munisipalidad',
@@ -17511,7 +17511,7 @@ const translations = {
     'mswdo-nutritious-snacks-and-meals-during-day-care-hours':
       'Masustansyang meryenda ken makan iti oras ti day care.',
     'mswdo-office-hours': 'Oras ti Opisina',
-    'mswdo-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'mswdo-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'mswdo-open-data-philippines': 'Open Data Philippines',
     'mswdo-ordinance-framework': 'Balangkas ti Ordinansa',
     'mswdo-parent-education-on-proper-nutrition-and-child':
@@ -17689,7 +17689,7 @@ const translations = {
     'mswdosvc-educational-assistance': 'Tulong Pang-edukasion',
     'mswdosvc-emergency-cases-are-given-priority':
       'Ti dagiti kaso ti emergency ay binibigyan ti prayoridad',
-    'mswdosvc-empowering-the-people-of-solano-with-transparent':
+    'mswdosvc-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'mswdosvc-encoding-and-processing-of-pwd-id': 'Pag-encode ken panagproseso ti PWD ID',
     'mswdosvc-encoding-and-processing-of-senior-citizen-id':
@@ -17733,7 +17733,7 @@ const translations = {
       'Dagiti kangrunaan a tauhan na humahawak ti dagiti serbisio ti kagalingang panlipunan',
     'mswdosvc-legal-assistance-referral': 'Legal tulong referral',
     'mswdosvc-legislative': 'Lehislatura',
-    'mswdosvc-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'mswdosvc-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'mswdosvc-livelihood-assistance-programs': 'Livelihood tulong programs',
     'mswdosvc-location': 'Lokasion',
     'mswdosvc-medical-certificate-indicating-type-of-disability':
@@ -17743,7 +17743,7 @@ const translations = {
     'mswdosvc-medical-certificatehospital-bill-for-medical':
       'Medical Certificate/Hospital Bill (for medical tulong)',
     'mswdosvc-mswdo-head': 'MSWDO Puno',
-    'mswdosvc-mswdo-office-2nd-floor-municipal-hall-solano':
+    'mswdosvc-mswdo-office-2nd-floor-municipal-hall-villasis':
       'MSWDO Opisina, Maikadua a Kadsaaran, Munisipalidad, Villasis, Pangasinan',
     'mswdosvc-mswdo-services': 'Dagiti Serbisio ti MSWDO',
     'mswdosvc-municipal-hall-2nd-floor': 'Munisipal Hall, Maikadua a Kadsaaran',
@@ -17753,7 +17753,7 @@ const translations = {
     'mswdosvc-office-head-social-welfare-officer': 'Pinuno ti Opisina / Social Welfare Officer',
     'mswdosvc-office-information': 'Impormasion ti Opisina',
     'mswdosvc-office-personnel': 'Dagiti Tauhan ti Opisina',
-    'mswdosvc-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'mswdosvc-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'mswdosvc-open-data-philippines': 'Open Data Philippines',
     'mswdosvc-ordinance-framework': 'Balangkas ti Ordinansa',
     'mswdosvc-osca-focal-person': 'OSCA Focal Tao',
@@ -17769,7 +17769,7 @@ const translations = {
     'mswdosvc-processing-information': 'Impormasion ti Panagproseso',
     'mswdosvc-programs-and-services-for-womens-welfare-and':
       'Dagiti programa ken serbisio para iti kagalingan ken proteksyon ti dagiti kababaihan',
-    'mswdosvc-proof-of-residence-in-solano': 'Patunay ti paninirahan iti Villasis',
+    'mswdosvc-proof-of-residence-in-villasis': 'Patunay ti paninirahan iti Villasis',
     'mswdosvc-provision-of-immediate-interventionassistance':
       'Panagipaay ti agarang interbensyon/tulong',
     'mswdosvc-public-safety': 'Kaligtasan Pampubliko',
@@ -17865,21 +17865,21 @@ const translations = {
     'news-cmci-dti-portal': 'CMCI DTI Portal',
     'news-contribute-code-with-us': 'Ag-ambag ti code kadakami',
     'news-education': 'Edukasion',
-    'news-empowering-the-people-of-solano-with-transparent':
+    'news-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'news-environment': 'Aglawlaw',
-    'news-fetching-news-and-updates-from-solano':
+    'news-fetching-news-and-updates-from-villasis':
       'Kinukuha ti dagiti damag ken update manipud iti Villasis.',
     'news-freedom-of-information': 'Wayawaya ti Impormasion',
     'news-health': 'Salun-at',
     'news-home': 'Pagtaengan',
     'news-infrastructure': 'Imprastraktura',
-    'news-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'news-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'news-loading': 'Agkarkarga',
     'news-loading-news': 'Naglo-load ti damag...',
     'news-news': 'Damag',
     'news-news-updates': 'Damag ken dagiti Update',
-    'news-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'news-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'news-open-data-philippines': 'Open Data Philippines',
     'news-ordinance-framework': 'Balangkas ti Ordinansa',
     'news-privacy-policy': 'Pagannurotan ti Pagkapribado',
@@ -17906,7 +17906,7 @@ const translations = {
     'officials-contribute-code-with-us': 'Ag-ambag ti code kadakami',
     'officials-education': 'Edukasion',
     'officials-elected-officials': 'Dagiti Nahalal nga Opisial',
-    'officials-empowering-the-people-of-solano-with-transparent':
+    'officials-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'officials-environment': 'Aglawlaw',
     'officials-executive-branch': 'Ehekutibo a Sanga',
@@ -17925,13 +17925,13 @@ const translations = {
     'officials-hon-thomas-dave-c-santos': 'Hon. Thomas Dave C. Santos',
     'officials-hon-walter-d-savedra-sr': 'Hon. Walter D. Savedra, Sr.',
     'officials-infrastructure': 'Imprastraktura',
-    'officials-lgu-solano-facebook': 'LGU Villasis Facebook',
-    'officials-mayorsolanogovph': 'mayor@villasis.gov.ph',
+    'officials-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'officials-mayorvillasisgovph': 'mayor@villasis.gov.ph',
     'officials-meet-the-leaders-serving-the-municipality-of':
       'Meet the leaders serving the Munisipalidad of Villasis',
     'officials-municipal-mayor': 'Mayor ti Munisipalidad',
     'officials-municipal-vice-mayor': 'Bise Mayor ti Munisipalidad',
-    'officials-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'officials-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'officials-open-data-philippines': 'Open Data Philippines',
     'officials-ordinance-framework': 'Balangkas ti Ordinansa',
     'officials-privacy-policy': 'Pagannurotan ti Pagkapribado',
@@ -17947,9 +17947,9 @@ const translations = {
     'officials-social-services': 'Serbisio Sosyal',
     'officials-tax-payments': 'Panagbayad ti Buwis',
     'officials-terms-of-use': 'Dagiti Kondision ti Panagusar',
-    'officials-vicemayorsolanogovph': 'vicemayor@villasis.gov.ph',
+    'officials-vicemayorvillasisgovph': 'vicemayor@villasis.gov.ph',
     'officials-volunteer-with-us': 'Ag-volunteer kadakami',
-    'offline-emergency-hotlines-solano-pangasinan':
+    'offline-emergency-hotlines-villasis-pangasinan':
       'Dagiti Emergency Hotline - Villasis, Pangasinan',
     'offline-fire-bfp': 'Apuy (BFP)',
     'offline-municipal-hall': 'Munisipio',
@@ -17968,7 +17968,7 @@ const translations = {
     'ord-cmci-dti-portal': 'CMCI DTI Portal',
     'ord-contribute-code-with-us': 'Ag-ambag ti code kadakami',
     'ord-education': 'Edukasion',
-    'ord-empowering-the-people-of-solano-with-transparent':
+    'ord-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'ord-environment': 'Aglawlaw',
     'ord-freedom-of-information': 'Wayawaya ti Impormasion',
@@ -17976,8 +17976,8 @@ const translations = {
     'ord-home': 'Pagtaengan',
     'ord-infrastructure': 'Imprastraktura',
     'ord-legislative': 'Lehislatura',
-    'ord-lgu-solano-facebook': 'LGU Villasis Facebook',
-    'ord-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'ord-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'ord-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'ord-open-data-philippines': 'Open Data Philippines',
     'ord-ordinance-framework': 'Balangkas ti Ordinansa',
     'ord-privacy-policy': 'Pagannurotan ti Pagkapribado',
@@ -18033,7 +18033,7 @@ const translations = {
     'privacy-education': 'Edukasion',
     'privacy-email-address-when-you-contact-us-or-submit':
       'Ag-email address (when you kontaken us or isumite feedback)',
-    'privacy-empowering-the-people-of-solano-with-transparent':
+    'privacy-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'privacy-environment': 'Aglawlaw',
     'privacy-essential-cookies': 'Dagiti Mahahalagang Cookie:',
@@ -18067,7 +18067,7 @@ const translations = {
     'privacy-legal-requirements': 'Legal Dagiti kasapulan:',
     'privacy-legislative': 'Lehislatura',
     'privacy-legitimate-interest': 'Legitimate Interes:',
-    'privacy-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'privacy-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'privacy-managing-cookies': 'Panagtaripato ti dagiti Cookie',
     'privacy-material-changes-may-be-announced-on-our-website':
       'Ti dagiti mahahalagang pagbabago ay maaaring ianunsyo iti aming website',
@@ -18076,7 +18076,7 @@ const translations = {
     'privacy-national-privacy-commission': 'Nailian Privacy Komisyon',
     'privacy-not': 'saan',
     'privacy-number-of-visitors-and-page-views': 'Bilang ti dagiti bisita ken page view',
-    'privacy-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'privacy-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'privacy-open-data-philippines': 'Open Data Philippines',
     'privacy-ordinance-framework': 'Balangkas ti Ordinansa',
     'privacy-our-website-may-contain-links-to-external':
@@ -18220,7 +18220,7 @@ const translations = {
     'propdec-education': 'Edukasion',
     'propdec-effectivity-of-assessment': 'Effectivity of Panagpatasa',
     'propdec-effectivity-quarter-and-year': 'Quarter ken Tawen ti Bisa',
-    'propdec-empowering-the-people-of-solano-with-transparent':
+    'propdec-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'propdec-environment': 'Aglawlaw',
     'propdec-estimated-economic-life': 'Tinatayang Buhay Pang-ekonomiya',
@@ -18231,7 +18231,7 @@ const translations = {
     'propdec-freedom-of-information': 'Wayawaya ti Impormasion',
     'propdec-full-name-of-owner': 'Naan-anay Name of Akinkukua',
     'propdec-government': 'Gobierno',
-    'propdec-ground-floor-municipal-hall-solano': 'Umuna a Kadsaaran, Munisipalidad, Villasis',
+    'propdec-ground-floor-municipal-hall-villasis': 'Umuna a Kadsaaran, Munisipalidad, Villasis',
     'propdec-handles-property-assessment-tax-declaration-and':
       'Handles kukua panagpatasa, buwis declaration, and real kukua dagiti rekord.',
     'propdec-health': 'Salun-at',
@@ -18247,7 +18247,7 @@ const translations = {
     'propdec-land-declaration': 'Deklarasyon ti Daga',
     'propdec-land-tax-declaration': 'Daga Deklarasion ti Buwis',
     'propdec-legislative': 'Lehislatura',
-    'propdec-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'propdec-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'propdec-list-of-machineries-with-specifications':
       'Listahan ti dagiti Makinarya na may Detalye',
     'propdec-location': 'Lokasion',
@@ -18261,7 +18261,7 @@ const translations = {
     'propdec-occupancy-permit': 'Permit ti Panagnaed',
     'propdec-octtctcloa-no': 'OCT/TCT/CLOA No.',
     'propdec-office': 'Opisina',
-    'propdec-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'propdec-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'propdec-open-data-philippines': 'Open Data Philippines',
     'propdec-ordinance-framework': 'Balangkas ti Ordinansa',
     'propdec-owner-information': 'Impormasion ti Akinkukua',
@@ -18311,7 +18311,7 @@ const translations = {
     'reso-cmci-dti-portal': 'CMCI DTI Portal',
     'reso-contribute-code-with-us': 'Ag-ambag ti code kadakami',
     'reso-education': 'Edukasion',
-    'reso-empowering-the-people-of-solano-with-transparent':
+    'reso-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'reso-environment': 'Aglawlaw',
     'reso-freedom-of-information': 'Wayawaya ti Impormasion',
@@ -18319,8 +18319,8 @@ const translations = {
     'reso-home': 'Pagtaengan',
     'reso-infrastructure': 'Imprastraktura',
     'reso-legislative': 'Lehislatura',
-    'reso-lgu-solano-facebook': 'LGU Villasis Facebook',
-    'reso-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'reso-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'reso-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'reso-open-data-philippines': 'Open Data Philippines',
     'reso-ordinance-framework': 'Balangkas ti Ordinansa',
     'reso-privacy-policy': 'Pagannurotan ti Pagkapribado',
@@ -18338,16 +18338,16 @@ const translations = {
     'reso-volunteer-with-us': 'Ag-volunteer kadakami',
     'safety-accessibility': 'Aksesibilidad',
     'safety-agriculture': 'Agrikultura',
-    'safety-bfp-solano': 'BFP Villasis',
-    'safety-bfp-solano-0936-062-0305': 'BFP Villasis 0936 062 0305',
+    'safety-bfp-villasis': 'BFP Villasis',
+    'safety-bfp-villasis-0936-062-0305': 'BFP Villasis 0936 062 0305',
     'safety-blgf-portal': 'BLGF Portal',
     'safety-business': 'Negosio',
     'safety-certificates': 'Dagiti Sertipiko',
     'safety-citizens-charter': "Citizen's Charter",
     'safety-cmci-dti-portal': 'CMCI DTI Portal',
     'safety-contribute-code-with-us': 'Ag-ambag ti code kadakami',
-    'safety-dilg-solano': 'DILG Villasis',
-    'safety-dilg-solano-0906-188-0868': 'DILG Villasis 0906 188 0868',
+    'safety-dilg-villasis': 'DILG Villasis',
+    'safety-dilg-villasis-0906-188-0868': 'DILG Villasis 0906 188 0868',
     'safety-disaster-assistance': 'Tulong iti Didigra',
     'safety-disaster-preparedness': 'Panagisagana iti Kalamidad',
     'safety-education': 'Edukasion',
@@ -18355,7 +18355,7 @@ const translations = {
     'safety-emergency-hotlines': 'Dagiti Emergency Hotline',
     'safety-emergency-response-and-disaster-preparedness':
       'Dagiti programa ti pagtugon iti emergency ken panagisagana iti didigra.',
-    'safety-empowering-the-people-of-solano-with-transparent':
+    'safety-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'safety-environment': 'Aglawlaw',
     'safety-fee': 'Bayad:',
@@ -18369,31 +18369,31 @@ const translations = {
     'safety-infrastructure': 'Imprastraktura',
     'safety-kabalikat-civicom': 'KABALIKAT Civicom',
     'safety-kabalikat-civicom-0905-447-1061': 'KABALIKAT Civicom 0905 447 1061',
-    'safety-lgu-solano-facebook': 'LGU Villasis Facebook',
-    'safety-magro-solano': 'MAGRO Villasis',
-    'safety-magro-solano-0916-174-4979': 'MAGRO Villasis 0916 174 4979',
+    'safety-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'safety-magro-villasis': 'MAGRO Villasis',
+    'safety-magro-villasis-0916-174-4979': 'MAGRO Villasis 0916 174 4979',
     'safety-mayors-office': 'Opisina ti Mayor',
     'safety-mayors-office-0917-595-1931': 'Opisina ti Mayor 0917 595 1931',
-    'safety-mdrrmo-solano': 'MDRRMO Villasis',
-    'safety-mdrrmo-solano-0926-383-3744': 'MDRRMO Villasis 0926 383 3744',
+    'safety-mdrrmo-villasis': 'MDRRMO Villasis',
+    'safety-mdrrmo-villasis-0926-383-3744': 'MDRRMO Villasis 0926 383 3744',
     'safety-medical': 'Medikal',
     'safety-medical-emergency-hotlines': 'Dagiti Medikal na Emergency Hotline',
     'safety-mmg-hospital': 'MMG Hospital',
     'safety-mmg-hospital-0947-498-1746': 'MMG Hospital 0947 498 1746',
-    'safety-mswdo-solano': 'MSWDO Villasis',
-    'safety-mswdo-solano-0916-284-0885': 'MSWDO Villasis 0916 284 0885',
-    'safety-nuvelco-solano': 'NUVELCO Villasis',
-    'safety-nuvelco-solano-0935-812-1081': 'NUVELCO Villasis 0935 812 1081',
+    'safety-mswdo-villasis': 'MSWDO Villasis',
+    'safety-mswdo-villasis-0916-284-0885': 'MSWDO Villasis 0916 284 0885',
+    'safety-nuvelco-villasis': 'NUVELCO Villasis',
+    'safety-nuvelco-villasis-0935-812-1081': 'NUVELCO Villasis 0935 812 1081',
     'safety-office': 'Opisina:',
-    'safety-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'safety-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'safety-open-data-philippines': 'Open Data Philippines',
     'safety-ordinance-framework': 'Balangkas ti Ordinansa',
     'safety-pdrrmo-n-vizcaya': 'PDRRMO N. Vizcaya',
     'safety-pdrrmo-n-vizcaya-0917-122-7150': 'PDRRMO N. Vizcaya 0917 122 7150',
     'safety-plt-hospital': 'PLT Hospital',
     'safety-plt-hospital-0920-833-5766': 'PLT Hospital 0920 833 5766',
-    'safety-pnp-solano': 'PNP Villasis',
-    'safety-pnp-solano-0927-400-8033': 'PNP Villasis 0927 400 8033',
+    'safety-pnp-villasis': 'PNP Villasis',
+    'safety-pnp-villasis-0927-400-8033': 'PNP Villasis 0927 400 8033',
     'safety-privacy-policy': 'Pagannurotan ti Pagkapribado',
     'safety-public-safety': 'Kaligtasan Pampubliko',
     'safety-public-safety-services': 'Publiko Safety Dagiti serbisio',
@@ -18405,8 +18405,8 @@ const translations = {
     'safety-relief-goods-and-evacuation-support': 'Dagiti relief goods ken suporta iti ebakwasyon',
     'safety-resolution-framework': 'Balangkas ti Resolusion',
     'safety-resources': 'Dagiti Rekurso',
-    'safety-rhu-solano': 'RHU Villasis',
-    'safety-rhu-solano-0967-910-3054': 'RHU Villasis 0967 910 3054',
+    'safety-rhu-villasis': 'RHU Villasis',
+    'safety-rhu-villasis-0967-910-3054': 'RHU Villasis 0967 910 3054',
     'safety-salubris-hospital': 'Salubris Hospital',
     'safety-salubris-hospital-0917-108-0452': 'Salubris Hospital 0917 108 0452',
     'safety-sangguniang-bayan': 'Sangguniang Bayan',
@@ -18441,7 +18441,7 @@ const translations = {
     'sitemap-contribute-code-with-us': 'Ag-ambag ti code kadakami',
     'sitemap-education': 'Edukasion',
     'sitemap-elected-officials': 'Dagiti Nahalal nga Opisial',
-    'sitemap-empowering-the-people-of-solano-with-transparent':
+    'sitemap-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'sitemap-engineering-office': 'Opisina ti Inhinyero',
     'sitemap-environment': 'Aglawlaw',
@@ -18459,17 +18459,17 @@ const translations = {
     'sitemap-infrastructure': 'Imprastraktura',
     'sitemap-legislative': 'Lehislatura',
     'sitemap-legislative-documents': 'Dagiti Dokumentong Lehislatibo',
-    'sitemap-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'sitemap-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'sitemap-local-civil-registrar': 'Lokal a Civil Registrar',
     'sitemap-main-navigation': 'Kangrunaan a Nabigasyon',
     'sitemap-municipal-offices': 'Dagiti Opisina ti Munisipalidad',
-    'sitemap-navigate-all-pages-and-services-of-better-solano':
+    'sitemap-navigate-all-pages-and-services-of-better-villasis':
       'Navigate all pages and dagiti serbisio of BetterVillasis',
     'sitemap-navigation': 'Nabigasyon',
     'sitemap-new-business-application': 'Baro Business Aplikasion',
     'sitemap-news': 'Damag',
-    'sitemap-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
-    'sitemap-official-solano-website': 'Opisial Villasis Website',
+    'sitemap-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'sitemap-official-villasis-website': 'Opisial Villasis Website',
     'sitemap-online-payment-order': 'Online Panagbayad Order',
     'sitemap-online-services': 'Dagiti Online na Serbisio',
     'sitemap-open-data-philippines': 'Open Data Philippines',
@@ -18551,7 +18551,7 @@ const translations = {
     'slaughter-duration': 'Kaatiddog',
     'slaughter-economic-enterprise-development-office': 'Economic Enterprise & Development Opisina',
     'slaughter-education': 'Edukasion',
-    'slaughter-empowering-the-people-of-solano-with-transparent':
+    'slaughter-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'slaughter-environment': 'Aglawlaw',
     'slaughter-facility-maintenance': 'Panagtaginayon ti Pasilidad',
@@ -18575,7 +18575,7 @@ const translations = {
     'slaughter-large': 'Dakkel',
     'slaughter-large-cattle-registration-certificate': 'Dakkel Cattle Registration Sertipiko',
     'slaughter-legislative': 'Lehislatura',
-    'slaughter-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'slaughter-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'slaughter-location': 'Lokasion',
     'slaughter-meat-inspection-certificate-is-required-for-meat':
       'Meat Inspeksion Sertipiko is kasapulan for meat transport',
@@ -18586,7 +18586,7 @@ const translations = {
     'slaughter-office-head': 'Pinuno ti Opisina',
     'slaughter-office-information': 'Impormasion ti Opisina',
     'slaughter-office-personnel': 'Dagiti Tauhan ti Opisina',
-    'slaughter-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'slaughter-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'slaughter-open-data-philippines': 'Open Data Philippines',
     'slaughter-operations-management': 'Panagtaripato ti Operasyon',
     'slaughter-ordinance-framework': 'Balangkas ti Ordinansa',
@@ -18613,7 +18613,7 @@ const translations = {
     'slaughter-see-fee-schedule': 'See bayad schedule',
     'slaughter-seedo-head': 'SEEDO Puno',
     'slaughter-seedo-slaughterhouse': 'SEEDO - Pagpartian',
-    'slaughter-seedo-slaughterhouse-solano-pangasinan':
+    'slaughter-seedo-slaughterhouse-villasis-pangasinan':
       'SEEDO Pagpartian, Villasis, Pangasinan',
     'slaughter-select-a-service-to-view-the-detailed-process':
       'Select a serbisio to kitaen the detailed iproseso, dagiti kasapulan, and dagiti bayad',
@@ -18664,7 +18664,7 @@ const translations = {
     'social-cmci-dti-portal': 'CMCI DTI Portal',
     'social-contribute-code-with-us': 'Ag-ambag ti code kadakami',
     'social-education': 'Edukasion',
-    'social-empowering-the-people-of-solano-with-transparent':
+    'social-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'social-environment': 'Aglawlaw',
     'social-fee': 'Bayad:',
@@ -18672,9 +18672,9 @@ const translations = {
     'social-health': 'Salun-at',
     'social-home': 'Pagtaengan',
     'social-infrastructure': 'Imprastraktura',
-    'social-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'social-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'social-mswdo-services': 'Dagiti Serbisio ti MSWDO',
-    'social-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'social-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'social-open-data-philippines': 'Open Data Philippines',
     'social-ordinance-framework': 'Balangkas ti Ordinansa',
     'social-privacy-policy': 'Pagannurotan ti Pagkapribado',
@@ -18731,7 +18731,7 @@ const translations = {
     'stats-economic-sectors': 'Dagiti Sektor ti Ekonomiya',
     'stats-economy': 'Ekonomiya',
     'stats-education': 'Edukasion',
-    'stats-empowering-the-people-of-solano-with-transparent':
+    'stats-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'stats-environment': 'Aglawlaw',
     'stats-finance': 'Pananalapi',
@@ -18758,11 +18758,11 @@ const translations = {
     'stats-key-indicators-trend-20162024':
       'Trend ti dagiti Kangrunaan a Tagapagpahiwatig (2016-2024)',
     'stats-lactawan': 'Lactawan',
-    'stats-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'stats-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'stats-local-4055': 'Lokal 40.55%',
     'stats-municipal-data': 'Datos ti Munisipalidad',
     'stats-municipal-income': 'Kita ti Munisipalidad',
-    'stats-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'stats-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'stats-ordinance-framework': 'Balangkas ti Ordinansa',
     'stats-osmea': 'Osmeña',
     'stats-overview': 'Pangkabuklan',
@@ -18792,7 +18792,7 @@ const translations = {
     'stats-sitemap': 'Mapa ti Site',
     'stats-skip-to-main-content': 'Lumaktaw iti kangrunaan a linaon',
     'stats-social-services': 'Serbisio Sosyal',
-    'stats-solano-competitive-index': 'Competitive Index ti Villasis',
+    'stats-villasis-competitive-index': 'Competitive Index ti Villasis',
     'stats-tax-payments': 'Panagbayad ti Buwis',
     'stats-terms-of-use': 'Dagiti Kondision ti Panagusar',
     'stats-trade-amp-commerce': 'Kalakalan ken Komersyo',
@@ -18812,7 +18812,7 @@ const translations = {
     'svc-cmci-dti-portal': 'CMCI DTI Portal',
     'svc-contribute-code-with-us': 'Ag-ambag ti code kadakami',
     'svc-education': 'Edukasion',
-    'svc-empowering-the-people-of-solano-with-transparent':
+    'svc-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'svc-environment': 'Aglawlaw',
     'svc-freedom-of-information': 'Wayawaya ti Impormasion',
@@ -18822,9 +18822,9 @@ const translations = {
     'svc-health': 'Salun-at',
     'svc-home': 'Pagtaengan',
     'svc-infrastructure': 'Imprastraktura',
-    'svc-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'svc-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'svc-need-financial-help': 'Kasapulan Financial Tulong',
-    'svc-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'svc-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'svc-open-data-philippines': 'Open Data Philippines',
     'svc-ordinance-framework': 'Balangkas ti Ordinansa',
     'svc-person-with-disability': 'Tao nga Addaan Kapansanan',
@@ -18852,21 +18852,21 @@ const translations = {
     'tax-cmci-dti-portal': 'CMCI DTI Portal',
     'tax-contribute-code-with-us': 'Ag-ambag ti code kadakami',
     'tax-education': 'Edukasion',
-    'tax-empowering-the-people-of-solano-with-transparent':
+    'tax-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'tax-environment': 'Aglawlaw',
     'tax-freedom-of-information': 'Wayawaya ti Impormasion',
     'tax-health': 'Salun-at',
     'tax-home': 'Pagtaengan',
     'tax-infrastructure': 'Imprastraktura',
-    'tax-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'tax-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'tax-municipal-accounting-office': 'Opisina ti Accounting ti Munisipalidad',
     'tax-municipal-assessors-office': 'Opisina ti Assessor ti Munisipalidad',
     'tax-municipal-budget-office': 'Opisina ti Badyet ti Munisipalidad',
     'tax-municipal-treasurers-office': 'Opisina ti Tesorero ti Munisipalidad',
     'tax-obligation-requests-barangay-budget-review-and':
       'Obligation dagiti kiddaw, barangay budget repasuen, and SEF budget preparation',
-    'tax-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'tax-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'tax-online-payment-order': 'Online Panagbayad Order',
     'tax-open-data-philippines': 'Open Data Philippines',
     'tax-ordinance-framework': 'Balangkas ti Ordinansa',
@@ -18963,7 +18963,7 @@ const translations = {
     'terms-editorial-decisions-about-content-rest-with-the':
       'Editorial decisions about content rest with the website team, guided by publiko interes and civic responsibility.',
     'terms-education': 'Edukasion',
-    'terms-empowering-the-people-of-solano-with-transparent':
+    'terms-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'terms-environment': 'Aglawlaw',
     'terms-errorfree-or-uninterrupted': 'Awan ti error wenno walang pagkaantala',
@@ -19004,13 +19004,13 @@ const translations = {
     'terms-legislative': 'Lehislatura',
     'terms-legitimate-concerns-will-be-reviewed-in-good':
       'Legitimate concerns will be reviewed in nasayaat faith by volunteers.',
-    'terms-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'terms-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'terms-limitation-of-liability': 'Limitasion ti Responsabilidad',
     'terms-modifications': 'Dagiti Pagbabago',
     'terms-no-professional-advice': 'Awan ti Propesyonal na Payo',
     'terms-noninfringement-of-intellectual-property-rights':
       'Non-infringement of intellectual kukua rights',
-    'terms-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'terms-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'terms-open-data-philippines': 'Open Data Philippines',
     'terms-ordinance-framework': 'Balangkas ti Ordinansa',
     'terms-our-response-process': 'Our Response Iproseso',
@@ -19138,7 +19138,7 @@ const translations = {
     'treas-discount': 'Diskuento:',
     'treas-discountpenalty': 'Diskwento/Multa',
     'treas-education': 'Edukasion',
-    'treas-empowering-the-people-of-solano-with-transparent':
+    'treas-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'treas-environment': 'Aglawlaw',
     'treas-fee': 'Bayad:',
@@ -19148,7 +19148,7 @@ const translations = {
     'treas-free': 'Libre',
     'treas-freedom-of-information': 'Wayawaya ti Impormasion',
     'treas-government': 'Gobierno',
-    'treas-ground-floor-municipal-hall-solano-pangasinan':
+    'treas-ground-floor-municipal-hall-villasis-pangasinan':
       'Umuna a Kadsaaran, Munisipalidad, Villasis, Pangasinan',
     'treas-health': 'Salun-at',
     'treas-home': 'Pagtaengan',
@@ -19170,7 +19170,7 @@ const translations = {
       'Itago all opisial dagiti resibo for dagiti rekord',
     'treas-late-payment': 'Huling Panagbayad',
     'treas-legislative': 'Lehislatura',
-    'treas-lgu-solano-facebook': 'LGU Villasis Facebook',
+    'treas-lgu-villasis-facebook': 'LGU Villasis Facebook',
     'treas-location': 'Lokasion',
     'treas-march-31': 'Marso 31',
     'treas-maximum-72-36-months': 'Pinakamataas na 72% (36 bulan)',
@@ -19181,7 +19181,7 @@ const translations = {
     'treas-no-discountpenalty': 'Awan ti diskwento/multa',
     'treas-office': 'Opisina',
     'treas-office-information': 'Impormasion ti Opisina',
-    'treas-official-lgu-solano-portal': 'Opisial a Portal ti LGU Villasis',
+    'treas-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
     'treas-official-receipt': 'Opisial a Resibo',
     'treas-open-data-philippines': 'Open Data Philippines',
     'treas-ordinance-framework': 'Balangkas ti Ordinansa',
@@ -19264,7 +19264,7 @@ const translations = {
     'tricycle-contact': 'Kontaken',
     'tricycle-contribute-code-with-us': 'Ag-ambag ti code kadakami',
     'tricycle-education': 'Edukasion',
-    'tricycle-empowering-the-people-of-solano-with-transparent':
+    'tricycle-empowering-the-people-of-villasis-with-transparent':
       'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
     'tricycle-encoding-of-application': 'Encoding of Aplikasion',
     'tricycle-environment': 'Aglawlaw',
@@ -19285,7 +19285,7 @@ const translations = {
     'tricycle-inspection-of-tricycle-unit': 'Inspeksion of Tricycle Yunit',
     'tricycle-legislative': 'Lehislatura',
     'tricycle-mayors-approval': "Mayor's Panag-apruba",
-    'tricycle-municipal-hall-solano-pangasinan': 'Munisipalidad, Villasis, Pangasinan',
+    'tricycle-municipal-hall-villasis-pangasinan': 'Munisipalidad, Villasis, Pangasinan',
     'tricycle-municipal-mayor-approves-the-application-form':
       'Mayor ti Munisipalidad approves the aplikasion form',
     'tricycle-municipal-treasurers-office-collects-the-fees':
@@ -19374,58 +19374,58 @@ const translations = {
     'tax-property-desc': 'Tawenantawen a buwis ti daga ken dagiti pagpasayaat',
 
     // Villasis Quiz
-    'accessibility-solano-quiz': 'Villasis Quiz',
-    'acct-solano-quiz': 'Villasis Quiz',
-    'agri-solano-quiz': 'Villasis Quiz',
-    'assessor-solano-quiz': 'Villasis Quiz',
-    'birth-solano-quiz': 'Villasis Quiz',
-    'biz-solano-quiz': 'Villasis Quiz',
-    'bpls-solano-quiz': 'Villasis Quiz',
-    'budget-solano-quiz': 'Villasis Quiz',
-    'cert-solano-quiz': 'Villasis Quiz',
-    'civil-solano-quiz': 'Villasis Quiz',
-    'contact-solano-quiz': 'Villasis Quiz',
-    'death-solano-quiz': 'Villasis Quiz',
-    'edu-solano-quiz': 'Villasis Quiz',
-    'eng-solano-quiz': 'Villasis Quiz',
-    'env-solano-quiz': 'Villasis Quiz',
-    'err403-solano-quiz': 'Villasis Quiz',
-    'err404-solano-quiz': 'Villasis Quiz',
-    'err500-solano-quiz': 'Villasis Quiz',
-    'faq-solano-quiz': 'Villasis Quiz',
-    'gensvc-solano-quiz': 'Villasis Quiz',
-    'gov-solano-quiz': 'Villasis Quiz',
-    'health-solano-quiz': 'Villasis Quiz',
-    'home-solano-quiz': 'Villasis Quiz',
-    'hr-solano-quiz': 'Villasis Quiz',
-    'infra-solano-quiz': 'Villasis Quiz',
-    'legis-solano-quiz': 'Villasis Quiz',
-    'magri-solano-quiz': 'Villasis Quiz',
-    'market-solano-quiz': 'Villasis Quiz',
-    'marriage-solano-quiz': 'Villasis Quiz',
-    'mbudget-solano-quiz': 'Villasis Quiz',
-    'mcivil-solano-quiz': 'Villasis Quiz',
-    'mgensvc-solano-quiz': 'Villasis Quiz',
-    'mswdo-solano-quiz': 'Villasis Quiz',
-    'mswdo-svc-solano-quiz': 'Villasis Quiz',
-    'news-solano-quiz': 'Villasis Quiz',
-    'officials-solano-quiz': 'Villasis Quiz',
-    'ord-solano-quiz': 'Villasis Quiz',
-    'plan-solano-quiz': 'Villasis Quiz',
-    'privacy-solano-quiz': 'Villasis Quiz',
-    'propdec-solano-quiz': 'Villasis Quiz',
-    'reso-solano-quiz': 'Villasis Quiz',
-    'safety-solano-quiz': 'Villasis Quiz',
-    'sitemap-solano-quiz': 'Villasis Quiz',
-    'slaughter-solano-quiz': 'Villasis Quiz',
-    'social-solano-quiz': 'Villasis Quiz',
-    'stats-solano-quiz': 'Villasis Quiz',
-    'svc-solano-quiz': 'Villasis Quiz',
-    'tax-solano-quiz': 'Villasis Quiz',
-    'terms-solano-quiz': 'Villasis Quiz',
-    'treas-solano-quiz': 'Villasis Quiz',
-    'tricycle-solano-quiz': 'Villasis Quiz',
-    'home-how-well-do-you-know-solano-pangasinan':
+    'accessibility-villasis-quiz': 'Villasis Quiz',
+    'acct-villasis-quiz': 'Villasis Quiz',
+    'agri-villasis-quiz': 'Villasis Quiz',
+    'assessor-villasis-quiz': 'Villasis Quiz',
+    'birth-villasis-quiz': 'Villasis Quiz',
+    'biz-villasis-quiz': 'Villasis Quiz',
+    'bpls-villasis-quiz': 'Villasis Quiz',
+    'budget-villasis-quiz': 'Villasis Quiz',
+    'cert-villasis-quiz': 'Villasis Quiz',
+    'civil-villasis-quiz': 'Villasis Quiz',
+    'contact-villasis-quiz': 'Villasis Quiz',
+    'death-villasis-quiz': 'Villasis Quiz',
+    'edu-villasis-quiz': 'Villasis Quiz',
+    'eng-villasis-quiz': 'Villasis Quiz',
+    'env-villasis-quiz': 'Villasis Quiz',
+    'err403-villasis-quiz': 'Villasis Quiz',
+    'err404-villasis-quiz': 'Villasis Quiz',
+    'err500-villasis-quiz': 'Villasis Quiz',
+    'faq-villasis-quiz': 'Villasis Quiz',
+    'gensvc-villasis-quiz': 'Villasis Quiz',
+    'gov-villasis-quiz': 'Villasis Quiz',
+    'health-villasis-quiz': 'Villasis Quiz',
+    'home-villasis-quiz': 'Villasis Quiz',
+    'hr-villasis-quiz': 'Villasis Quiz',
+    'infra-villasis-quiz': 'Villasis Quiz',
+    'legis-villasis-quiz': 'Villasis Quiz',
+    'magri-villasis-quiz': 'Villasis Quiz',
+    'market-villasis-quiz': 'Villasis Quiz',
+    'marriage-villasis-quiz': 'Villasis Quiz',
+    'mbudget-villasis-quiz': 'Villasis Quiz',
+    'mcivil-villasis-quiz': 'Villasis Quiz',
+    'mgensvc-villasis-quiz': 'Villasis Quiz',
+    'mswdo-villasis-quiz': 'Villasis Quiz',
+    'mswdo-svc-villasis-quiz': 'Villasis Quiz',
+    'news-villasis-quiz': 'Villasis Quiz',
+    'officials-villasis-quiz': 'Villasis Quiz',
+    'ord-villasis-quiz': 'Villasis Quiz',
+    'plan-villasis-quiz': 'Villasis Quiz',
+    'privacy-villasis-quiz': 'Villasis Quiz',
+    'propdec-villasis-quiz': 'Villasis Quiz',
+    'reso-villasis-quiz': 'Villasis Quiz',
+    'safety-villasis-quiz': 'Villasis Quiz',
+    'sitemap-villasis-quiz': 'Villasis Quiz',
+    'slaughter-villasis-quiz': 'Villasis Quiz',
+    'social-villasis-quiz': 'Villasis Quiz',
+    'stats-villasis-quiz': 'Villasis Quiz',
+    'svc-villasis-quiz': 'Villasis Quiz',
+    'tax-villasis-quiz': 'Villasis Quiz',
+    'terms-villasis-quiz': 'Villasis Quiz',
+    'treas-villasis-quiz': 'Villasis Quiz',
+    'tricycle-villasis-quiz': 'Villasis Quiz',
+    'home-how-well-do-you-know-villasis-pangasinan':
       'Kasano ti pannakaammom iti Villasis, Pangasinan?',
     'home-evaluate-your-familiarity-with-the-municipalitys':
       'Evaluaren ti pannakaammom iti tawid, kultural a pagbigbigan, ken heograpiko a kapatgan ti munisipalidad babaen ti maysa nga interactive a panagsubok ti pannakaammo a naidisinio tapno ipakita ti maysa kadagiti kalatakan a lokalidad ti Pangasinan.',
@@ -19537,8 +19537,8 @@ const TranslationEngine = {
       'Infrastructure & Construction': 'Imprastraktura at Konstruksyon',
       'Handling multi-purpose buildings and road works.': 'Namamahala sa mga gusaling pangmaramihan at gawaing kalsada.',
       'Medical & Laboratory Suppliers': 'Mga Tagapagtustos ng Medikal at Laboratoryo',
-      'Supplying essential hospital equipment and lab supplies to the Conrado F. Estrella Regional Medical and Trauma Center.':
-        'Nagbibigay ng mahahalagang kagamitan sa ospital at laboratoryo para sa Conrado F. Estrella Regional Medical and Trauma Center.',
+      'Supplying essential hospital equipment and lab supplies to the Villasis Civic Regional Medical and Trauma Center.':
+        'Nagbibigay ng mahahalagang kagamitan sa ospital at laboratoryo para sa Villasis Civic Regional Medical and Trauma Center.',
       'Heavy Equipment & Fleet Maintenance': 'Mabibigat na Kagamitan at Pagmimintina ng Sasakyan',
       'Handling vehicle repairs and parts for the Villasis LGU and local irrigation administration.':
         'Namamahala sa pagkukumpuni at piyesa ng mga sasakyan para sa LGU Villasis at lokal na irigasyon.',
@@ -20037,8 +20037,8 @@ const TranslationEngine = {
       'Infrastructure & Construction': 'Imprastraktura ken Konstruksion',
       'Handling multi-purpose buildings and road works.': 'Agimaton kadagiti multi-purpose a pasdek ken trabaho ti kalsada.',
       'Medical & Laboratory Suppliers': 'Dagiti Agsuplay ti Medikal ken Laboratorio',
-      'Supplying essential hospital equipment and lab supplies to the Conrado F. Estrella Regional Medical and Trauma Center.':
-        'Mangipapaay kadagiti napateg a ramit ti ospital ken laboratorio para iti Conrado F. Estrella Regional Medical and Trauma Center.',
+      'Supplying essential hospital equipment and lab supplies to the Villasis Civic Regional Medical and Trauma Center.':
+        'Mangipapaay kadagiti napateg a ramit ti ospital ken laboratorio para iti Villasis Civic Regional Medical and Trauma Center.',
       'Heavy Equipment & Fleet Maintenance': 'Dadakkel a Ramit ken Panagtarimaan ti Lugan',
       'Handling vehicle repairs and parts for the Villasis LGU and local irrigation administration.':
         'Agimaton iti panagtarimaan ken piesa dagiti lugan para iti LGU Villasis ken lokal a padanum.',

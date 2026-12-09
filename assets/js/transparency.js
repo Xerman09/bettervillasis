@@ -1,11 +1,11 @@
 /**
  * Transparency Page - Charts & Animations
- * Better Rosales Portal
+ * BetterVillasis Portal
  */
 
 // Brand colors
 const COLORS = {
-  primary: '#0032a0',
+  primary: '#146c43',
   secondary: '#003D82',
   success: '#06A77D',
   danger: '#D62828',

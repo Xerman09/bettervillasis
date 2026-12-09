@@ -1,10 +1,10 @@
-# Contributing to BetterRosales.org
+# Contributing to BetterVillasis.org
 
-Thank you for your interest in contributing to BetterRosales.org! This civic-tech project thrives on community participation. Whether you're a developer, designer, translator, or a concerned citizen of Rosales, Pangasinan, your contributions are welcome.
+Thank you for your interest in contributing to BetterVillasis.org! This civic-tech project thrives on community participation. Whether you're a developer, designer, translator, or a concerned citizen of Villasis, Pangasinan, your contributions are welcome.
 
 ## Choosing a Version
 
-BetterRosales.org has two versions. Choose based on your preference:
+BetterVillasis.org has two versions. Choose based on your preference:
 
 | Version            | Branch             | Best For                                                          |
 | ------------------ | ------------------ | ----------------------------------------------------------------- |
@@ -29,8 +29,8 @@ For detailed differences and migration guidance, see [MIGRATION.md](MIGRATION.md
 #### Setup
 
 ```bash
-git clone https://github.com/Xerman09/betterrosales.git
-cd betterrosales
+git clone https://github.com/Xerman09/bettervillasis.git
+cd bettervillasis
 npm install
 npm run dev
 ```
@@ -48,8 +48,8 @@ Open http://localhost:8000 in your browser.
 #### Setup
 
 ```bash
-git clone https://github.com/Xerman09/betterrosales.git
-cd betterrosales
+git clone https://github.com/Xerman09/bettervillasis.git
+cd bettervillasis
 git checkout react-typescript
 cd react-app
 npm install
@@ -62,7 +62,7 @@ Open http://localhost:3000 in your browser.
 
 ### Reporting Bugs
 
-1. Check existing [issues](https://github.com/Xerman09/betterrosales/issues) to avoid duplicates
+1. Check existing [issues](https://github.com/Xerman09/bettervillasis/issues) to avoid duplicates
 2. Create a new issue with:
    - Clear, descriptive title
    - Steps to reproduce
@@ -183,9 +183,9 @@ Pull requests are reviewed for:
 ## Community
 
 - **Discord:** [Join our community](https://discord.com/invite/qeSu7RJkjQ)
-- **Facebook:** [@betterrosales.org](https://www.facebook.com/betterrosales.org)
-- **LinkedIn:** [Connect with us](https://www.linkedin.com/company/betterrosales)
-- **Email:** volunteer@betterrosales.org
+- **Facebook:** [@bettervillasis.org](https://www.facebook.com/bettervillasis.org)
+- **LinkedIn:** [Connect with us](https://www.linkedin.com/company/bettervillasis)
+- **Email:** volunteer@bettervillasis.org
 
 ## Recognition
 
@@ -197,4 +197,4 @@ Feel free to open an issue or reach out on Discord. We're happy to help!
 
 ---
 
-Thank you for helping make government information accessible to the people of Rosales.
+Thank you for helping make government information accessible to the people of Villasis.

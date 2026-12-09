@@ -1,5 +1,5 @@
 /**
- * Better Rosales - Validation Utilities
+ * BetterVillasis - Validation Utilities
  * Utility functions for validating service pages, links, and data
  */
 

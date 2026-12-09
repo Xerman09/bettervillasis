@@ -1,6 +1,6 @@
 /**
- * BetterRosales "Explore by Barangay" Interactive 37-Barangay SVG Map
- * Renders clipped Voronoi barangay polygons from data/rosales-barangays-map.json
+ * BetterVillasis "Explore by Barangay" Interactive 37-Barangay SVG Map
+ * Renders clipped Voronoi barangay polygons from data/villasis-barangays-map.json
  * and links each barangay to its verified OSM destinations, schools, clinics & halls.
  */
 (function () {
@@ -15,7 +15,7 @@
 
     let data;
     try {
-      const res = await fetch('data/rosales-barangays-map.json');
+      const res = await fetch('data/villasis-barangays-map.json');
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       data = await res.json();
     } catch {
@@ -58,10 +58,10 @@
       if (!dest) return;
 
       catEl.textContent = dest.category || 'Barangay';
-      locEl.textContent = `BRGY. ${brgy.name.toUpperCase()}, ROSALES · ${Number(dest.lat).toFixed(4)}°N, ${Number(dest.lon).toFixed(4)}°E`;
+      locEl.textContent = `BRGY. ${brgy.name.toUpperCase()}, VILLASIS · ${Number(dest.lat).toFixed(4)}°N, ${Number(dest.lon).toFixed(4)}°E`;
       destTitleEl.textContent = dest.name;
       destDescEl.textContent =
-        dest.subtitle || `Verified facility in Barangay ${brgy.name}, Rosales, Pangasinan.`;
+        dest.subtitle || `Verified facility in Barangay ${brgy.name}, Villasis, Pangasinan.`;
       destLinkEl.href = `https://www.google.com/maps/dir/?api=1&destination=${dest.lat},${dest.lon}`;
 
       listEl.querySelectorAll('.brgy-dest-row').forEach((row, i) => {
@@ -80,7 +80,7 @@
         bannerEl.style.backgroundImage = `linear-gradient(180deg, rgba(6,24,68,0.28) 0%, rgba(6,24,68,0.82) 100%), url("${brgy.image}")`;
       } else {
         bannerEl.style.backgroundImage =
-          'linear-gradient(135deg, #061844 0%, #0032a0 65%, #1d4ed8 100%)';
+          'linear-gradient(135deg, #061844 0%, #146c43 65%, #1d4ed8 100%)';
       }
 
       listEl.textContent = '';

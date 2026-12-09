@@ -1,7 +1,7 @@
 /**
- * BetterRosales.org — Tourism Directory
+ * BetterVillasis.org — Tourism Directory
  * Renders the 6-category Browse by Category grid and filterable 3-column
- * Rosales, Pangasinan places & landmarks directory from data/tourism.json.
+ * Villasis, Pangasinan places & landmarks directory from data/tourism.json.
  */
 (function () {
   'use strict';
@@ -79,12 +79,12 @@
     function renderPlaces() {
       const catMeta = data.categories.find((c) => c.id === activeCategory);
       if (activeHeading) {
-        activeHeading.textContent = catMeta ? catMeta.title : 'All Places in Rosales';
+        activeHeading.textContent = catMeta ? catMeta.title : 'All Places in Villasis';
       }
       if (activeSub) {
         activeSub.textContent = catMeta
           ? catMeta.subtitle
-          : 'Verified resorts, dining spots, lodging, heritage landmarks, retail hubs, and recreation in Rosales, Pangasinan.';
+          : 'Verified resorts, dining spots, lodging, heritage landmarks, retail hubs, and recreation in Villasis, Pangasinan.';
       }
 
       const q = query.trim().toLowerCase();
@@ -104,14 +104,14 @@
         placesGrid.innerHTML = (
           `<div class="tour-empty-state">` +
             `<i class="bi bi-compass" aria-hidden="true"></i>` +
-            `<p>No matching Rosales spots found. Try clearing your filter or search query.</p>` +
+            `<p>No matching Villasis spots found. Try clearing your filter or search query.</p>` +
           `</div>`
         );
         return;
       }
 
       placesGrid.innerHTML = filtered.map((p) => {
-        const catInfo = data.categories.find((c) => c.id === p.category) || { icon: 'bi-geo-alt-fill', color: '#0032a0', bg: '#eff6ff' };
+        const catInfo = data.categories.find((c) => c.id === p.category) || { icon: 'bi-geo-alt-fill', color: '#146c43', bg: '#eff6ff' };
         const mediaHtml = p.image
           ? `<img src="${escapeHtml(p.image)}" alt="${escapeHtml(p.name)}" class="tour-place-img" loading="lazy" decoding="async" />`
           : `<div class="tour-place-fallback" style="--tour-accent:${escapeHtml(catInfo.color)};--tour-bg:${escapeHtml(catInfo.bg)};">` +
@@ -170,7 +170,7 @@
         syncState();
       })
       .catch(() => {
-        placesGrid.innerHTML = '<div class="tour-empty-state"><p>Unable to load Rosales tourism directory right now.</p></div>';
+        placesGrid.innerHTML = '<div class="tour-empty-state"><p>Unable to load Villasis tourism directory right now.</p></div>';
       });
   }
 

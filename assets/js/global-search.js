@@ -198,7 +198,7 @@
             cat: 'ordinances',
             title: num || title,
             sub: title.slice(0, 110),
-            keywords: `executive order mayor cezar ${eo.issuedDate || ''}`,
+            keywords: `executive order mayor abrenica ${eo.issuedDate || ''}`,
             url: 'legislative/#executive-orders',
           });
         });

@@ -1,5 +1,5 @@
 /**
- * BetterRosales Top-of-Site Collapsible Civic Advisory Banner
+ * BetterVillasis Top-of-Site Collapsible Civic Advisory Banner
  * Loads verified municipal & provincial advisories from data/advisories.json,
  * renders a high-contrast expandable bar above the hotline bar, and remembers
  * per-advisory dismissal in localStorage.
@@ -23,7 +23,7 @@
 
   function isDismissed(id) {
     try {
-      return localStorage.getItem(`betterrosales_advisory_dismissed:${id}`) === '1';
+      return localStorage.getItem(`bettervillasis_advisory_dismissed:${id}`) === '1';
     } catch {
       return false;
     }
@@ -31,14 +31,14 @@
 
   function markDismissed(id) {
     try {
-      localStorage.setItem(`betterrosales_advisory_dismissed:${id}`, '1');
+      localStorage.setItem(`bettervillasis_advisory_dismissed:${id}`, '1');
     } catch {
       // ignore storage errors
     }
   }
 
   async function init() {
-    if (document.getElementById('rosales-advisory-banner')) return;
+    if (document.getElementById('villasis-advisory-banner')) return;
 
     let item = null;
     try {
@@ -60,7 +60,7 @@
     if (!item) return;
 
     const banner = document.createElement('section');
-    banner.id = 'rosales-advisory-banner';
+    banner.id = 'villasis-advisory-banner';
     banner.className = `adv-banner adv-banner--${item.level || 'warning'}`;
     banner.setAttribute('aria-label', 'Municipal Civic Advisory');
 
@@ -134,7 +134,7 @@
     }
 
     appendBulletGroup('Latest update:', item.updates);
-    appendBulletGroup('Guidance for Rosales residents:', item.guidance);
+    appendBulletGroup('Guidance for Villasis residents:', item.guidance);
 
     const foot = document.createElement('div');
     foot.className = 'adv-foot';
@@ -149,7 +149,7 @@
       a.textContent = item.sourceLabel || item.sourceUrl;
       srcWrap.appendChild(a);
     } else {
-      srcWrap.append(item.sourceLabel || 'LGU Rosales');
+      srcWrap.append(item.sourceLabel || 'LGU Villasis');
     }
     if (item.updatedAt) {
       srcWrap.append(` · Last updated: ${item.updatedAt}`);

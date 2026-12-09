@@ -1,4 +1,4 @@
-/* Better Rosales - Enhanced Search Functionality */
+/* BetterVillasis - Enhanced Search Functionality */
 /* Updated: 2025-12-05 */
 
 (function () {
@@ -10,8 +10,8 @@
   let searchIndex = null;
 
   // Search analytics storage
-  const ANALYTICS_KEY = 'betterrosales_search_analytics';
-  const RECENT_SEARCHES_KEY = 'betterrosales_recent_searches';
+  const ANALYTICS_KEY = 'bettervillasis_search_analytics';
+  const RECENT_SEARCHES_KEY = 'bettervillasis_recent_searches';
   const MAX_RECENT_SEARCHES = 10;
   const MAX_ANALYTICS_ENTRIES = 100;
 
@@ -925,7 +925,7 @@
                 width: 20px;
                 height: 20px;
                 border: 2px solid rgba(0, 50, 160, 0.2);
-                border-top-color: #0032a0;
+                border-top-color: #146c43;
                 border-radius: 50%;
                 animation: searchSpin 0.8s linear infinite;
                 margin-right: 10px;
@@ -964,14 +964,14 @@
             }
             
             .search-filter-btn:hover {
-                border-color: #0032a0;
-                color: #0032a0;
+                border-color: #146c43;
+                color: #146c43;
                 background: rgba(0, 50, 160, 0.04);
             }
             
             .search-filter-btn.active {
-                background: linear-gradient(135deg, #0032a0 0%, #0044cc 100%);
-                border-color: #0032a0;
+                background: linear-gradient(135deg, #146c43 0%, #0044cc 100%);
+                border-color: #146c43;
                 color: #fff;
                 box-shadow: 0 2px 8px rgba(0, 50, 160, 0.3);
             }
@@ -998,13 +998,13 @@
             
             .search-section-header i {
                 margin-right: 5px;
-                color: #0032a0;
+                color: #146c43;
             }
             
             .search-clear-recent {
                 background: none;
                 border: none;
-                color: #0032a0;
+                color: #146c43;
                 font-size: 0.6875rem;
                 font-weight: 500;
                 cursor: pointer;
@@ -1039,14 +1039,14 @@
             .search-suggestion-item:hover,
             .search-suggestion-item.selected {
                 background: linear-gradient(90deg, rgba(0, 50, 160, 0.06) 0%, rgba(0, 50, 160, 0.02) 100%);
-                border-left-color: #0032a0;
+                border-left-color: #146c43;
                 text-decoration: none;
-                color: #0032a0;
+                color: #146c43;
             }
             
             .search-suggestion-item:hover i,
             .search-suggestion-item.selected i {
-                color: #0032a0;
+                color: #146c43;
             }
             
             .search-result-item {
@@ -1067,13 +1067,13 @@
             .search-result-item:hover,
             .search-result-item.selected {
                 background: linear-gradient(90deg, rgba(0, 50, 160, 0.06) 0%, rgba(0, 50, 160, 0.02) 100%);
-                border-left-color: #0032a0;
+                border-left-color: #146c43;
                 text-decoration: none;
             }
             
             .search-result-title {
                 font-weight: 600;
-                color: #0032a0;
+                color: #146c43;
                 margin-bottom: 6px;
                 font-size: 0.9375rem;
                 display: flex;
@@ -1145,7 +1145,7 @@
             .search-result-office i {
                 margin-right: 6px;
                 font-size: 0.6875rem;
-                color: #0032a0;
+                color: #146c43;
             }
             
             .search-result-desc {
@@ -1235,7 +1235,7 @@
             }
             
             .search-footer-powered i {
-                color: #0032a0;
+                color: #146c43;
             }
             
             @media (max-width: 575px) {
@@ -1308,7 +1308,7 @@
   }
 
   if (typeof window !== 'undefined') {
-    window.BetterRosalesSearch = {
+    window.BetterVillasisSearch = {
       searchServices,
       getSuggestions,
       getPopularSearches,

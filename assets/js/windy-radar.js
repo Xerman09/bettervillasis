@@ -1,9 +1,9 @@
 /**
- * BetterRosales Live Weather & Typhoon Radar (Windy.com)
+ * BetterVillasis Live Weather & Typhoon Radar (Windy.com)
  * Supports:
  *   1. Dedicated Windy Radar panel on services/emergency-guide.html (#windy-radar-iframe)
  *   2. Street Map / Live Typhoon Radar switcher inside index.html (.map-card)
- * Centered on Rosales, Pangasinan (15.8942°N, 120.6334°E).
+ * Centered on Villasis, Pangasinan (15.8942°N, 120.6334°E).
  */
 (function () {
   'use strict';
@@ -70,8 +70,8 @@
       }
       if (attrText) {
         attrText.textContent = isWindy
-          ? 'Live Wind & Typhoon Radar (Windy / ECMWF) · Rosales 15.8942°N, 120.6334°E'
-          : 'Rosales Municipal Hall, Pangasinan 2441';
+          ? 'Live Wind & Typhoon Radar (Windy / ECMWF) · Villasis 15.8942°N, 120.6334°E'
+          : 'Villasis Municipal Hall, Pangasinan 2441';
       }
       modeBtns.forEach((b) => {
         const on = b.getAttribute('data-wx-mode') === mode;

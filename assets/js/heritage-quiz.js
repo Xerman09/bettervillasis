@@ -1,17 +1,17 @@
 /**
- * BetterRosales.org — Rosales Heritage Quiz
- * Interactive 10-question civic & historical quiz grounded in verified Rosales,
+ * BetterVillasis.org — Villasis Heritage Quiz
+ * Interactive 10-question civic & historical quiz grounded in verified Villasis,
  * Pangasinan municipal records, PSA 2020 census data, and local landmarks.
  */
 (function () {
   'use strict';
 
-  const STORAGE_BEST_KEY = 'betterrosales_quiz_best';
+  const STORAGE_BEST_KEY = 'bettervillasis_quiz_best';
 
   const QUESTIONS = [
     {
       category: 'Founding & History',
-      question: 'On what date was Rosales founded as an independent municipality by Royal Decree?',
+      question: 'On what date was Villasis founded as an independent municipality by Royal Decree?',
       options: [
         'November 28, 1852',
         'June 13, 1853',
@@ -19,12 +19,12 @@
         'January 15, 1898'
       ],
       correctIndex: 0,
-      explanation: 'Rosales was established as an independent municipality on November 28, 1852 by Royal Decree, named in honor of Don Antonio Rosales.',
-      source: 'Municipality of Rosales Historical Records'
+      explanation: 'Villasis was established as an independent municipality on November 28, 1852 by Royal Decree, named in honor of Don Antonio Villasis.',
+      source: 'Municipality of Villasis Historical Records'
     },
     {
       category: 'Provincial History',
-      question: 'Before being formally annexed to the Province of Pangasinan in 1853, which province did Rosales originally belong to?',
+      question: 'Before being formally annexed to the Province of Pangasinan in 1853, which province did Villasis originally belong to?',
       options: [
         'Tarlac',
         'Nueva Ecija',
@@ -32,12 +32,12 @@
         'Zambales'
       ],
       correctIndex: 1,
-      explanation: 'Originally part of Nueva Ecija, Rosales was transferred and formally annexed to Pangasinan in 1853 due to river trade and geographic proximity.',
+      explanation: 'Originally part of Nueva Ecija, Villasis was transferred and formally annexed to Pangasinan in 1853 due to river trade and geographic proximity.',
       source: 'Provincial Annexation Records (1853)'
     },
     {
       category: 'Literature & Heritage',
-      question: 'Which National Artist for Literature was born in Barrio Cabugawan, Rosales in 1924 and immortalized the town in "The Rosales Saga"?',
+      question: 'Which National Artist for Literature was born in Barrio Cabugawan, Villasis in 1924 and immortalized the town in "The Villasis Saga"?',
       options: [
         'Nick Joaquin',
         'F. Sionil José',
@@ -45,12 +45,12 @@
         'Virgilio S. Almario'
       ],
       correctIndex: 1,
-      explanation: 'Francisco Sionil José (1924–2022), National Artist for Literature, drew on his childhood in Rosales for his five-novel epic "The Rosales Saga" (Po-on, Tree, My Brother My Executioner, The Pretenders, Mass).',
+      explanation: 'Francisco Sionil José (1924–2022), National Artist for Literature, drew on his childhood in Villasis for his five-novel epic "The Villasis Saga" (Po-on, Tree, My Brother My Executioner, The Pretenders, Mass).',
       source: 'NCCA / National Artist Registry'
     },
     {
       category: 'Landmarks & Culture',
-      question: 'Which historic 1939 bridge spans the Agno River in Rosales and is also famous for charcoal-grilled tupig stalls nearby?',
+      question: 'Which historic 1939 bridge spans the Agno River in Villasis and is also famous for charcoal-grilled tupig stalls nearby?',
       options: [
         'San Juanico Bridge',
         'Carmen Bridge',
@@ -58,12 +58,12 @@
         'Buntun Bridge'
       ],
       correctIndex: 1,
-      explanation: 'Built in 1939 across the Agno River, Carmen Bridge connects Rosales to Villasis and Northern Luzon, while Barangay Carmen is widely known for freshly grilled tupig.',
-      source: 'Rosales Cultural & Infrastructure Profile'
+      explanation: 'Built in 1939 across the Agno River, Carmen Bridge connects Villasis to Villasis and Northern Luzon, while Barangay Carmen is widely known for freshly grilled tupig.',
+      source: 'Villasis Cultural & Infrastructure Profile'
     },
     {
       category: 'Demographics & Geography',
-      question: 'According to the 2020 PSA Census, how many barangays make up the 1st Class Municipality of Rosales?',
+      question: 'According to the 2020 PSA Census, how many barangays make up the 1st Class Municipality of Villasis?',
       options: [
         '25 barangays',
         '32 barangays',
@@ -71,25 +71,25 @@
         '44 barangays'
       ],
       correctIndex: 2,
-      explanation: 'Rosales comprises 37 barangays across 66.39 km², with a PSA 2020 Census population of 66,711 residents.',
+      explanation: 'Villasis comprises 37 barangays across 66.39 km², with a PSA 2020 Census population of 66,711 residents.',
       source: 'Philippine Statistics Authority (PSA 2020 Census)'
     },
     {
       category: 'Civic Landmarks',
-      question: 'What is the historic name of the 1924 Rosales Municipal Hall located in Barangay Zone I (Poblacion)?',
+      question: 'What is the historic name of the 1924 Villasis Municipal Hall located in Barangay Zone I (Poblacion)?',
       options: [
         'Casa Real',
         'The Presidencia',
-        'Palacio de Rosales',
+        'Palacio de Villasis',
         'Ayuntamiento'
       ],
       correctIndex: 1,
-      explanation: 'Constructed in 1924, The Presidencia serves as the historic Municipal Hall of Rosales in Poblacion and was restored during the administration of Mayor Ricardo V. Revita (2004–2013).',
-      source: 'Municipality of Rosales Heritage Inventory'
+      explanation: 'Constructed in 1924, The Presidencia serves as the historic Municipal Hall of Villasis in Poblacion and was restored during the administration of Mayor Ricardo V. Revita (2004–2013).',
+      source: 'Municipality of Villasis Heritage Inventory'
     },
     {
       category: 'Feasts & Traditions',
-      question: 'Who is the patron saint of Rosales whose annual town fiesta is celebrated every June 13?',
+      question: 'Who is the patron saint of Villasis whose annual town fiesta is celebrated every June 13?',
       options: [
         'St. Anthony of Padua',
         'San Isidro Labrador',
@@ -97,47 +97,47 @@
         'Our Lady of Manaoag'
       ],
       correctIndex: 0,
-      explanation: 'Rosales celebrates its annual Patronal Fiesta every June 13 in honor of St. Anthony of Padua, the town’s titular patron.',
-      source: 'Rosales Parish & Cultural Calendar'
+      explanation: 'Villasis celebrates its annual Patronal Fiesta every June 13 in honor of St. Anthony of Padua, the town’s titular patron.',
+      source: 'Villasis Parish & Cultural Calendar'
     },
     {
       category: 'Modern Gateway',
       question: 'Which milestone opened in Barangay Carmen in 2008 as the first SM supermall in the Province of Pangasinan?',
       options: [
         'SM City Urdaneta Central',
-        'SM City Rosales',
+        'SM City Villasis',
         'SM Center Dagupan',
         'SM City Tarlac'
       ],
       correctIndex: 1,
-      explanation: 'SM City Rosales opened in Barangay Carmen in 2008 as Pangasinan’s first SM supermall, followed by the TPLEX Rosales/Carmen Interchange in 2013.',
-      source: 'Rosales Economic Development Timeline'
+      explanation: 'SM City Villasis opened in Barangay Carmen in 2008 as Pangasinan’s first SM supermall, followed by the TPLEX Villasis/Carmen Interchange in 2013.',
+      source: 'Villasis Economic Development Timeline'
     },
     {
       category: 'Local Governance',
-      question: 'Who made history as the first female Municipal Mayor of Rosales (serving 2001–2004)?',
+      question: 'Who made history as the first female Municipal Mayor of Villasis (serving 2001–2004)?',
       options: [
         'Hon. Maria Julieta Yu',
         'Hon. Susan Casareno',
-        'Hon. Liam Cezar',
+        'Hon. Liam Abrenica',
         'Hon. Rosario Perez'
       ],
       correctIndex: 0,
-      explanation: 'Hon. Maria Julieta Yu served from 2001 to 2004 as the first female Municipal Mayor of Rosales, Pangasinan.',
-      source: 'Rosales Municipal Mayors Roster'
+      explanation: 'Hon. Maria Julieta Yu served from 2001 to 2004 as the first female Municipal Mayor of Villasis, Pangasinan.',
+      source: 'Villasis Municipal Mayors Roster'
     },
     {
       category: 'Public Healthcare',
-      question: 'Which Level III regional hospital operates in Barangay Carmay East, Rosales?',
+      question: 'Which Level III regional hospital operates in Barangay Carmay East, Villasis?',
       options: [
         'Region 1 Medical Center',
-        'Conrado F. Estrella Regional Medical and Trauma Center (CFERMTC)',
+        'Villasis Civic Regional Medical and Trauma Center (Villasis RHU)',
         'Pangasinan Provincial Hospital',
         'Eastern Pangasinan District Hospital'
       ],
       correctIndex: 1,
-      explanation: 'The Conrado F. Estrella Regional Medical and Trauma Center (CFERMTC) in Barangay Carmay East provides Level III tertiary and trauma care for Eastern Pangasinan and nearby provinces.',
-      source: 'Department of Health / BetterRosales Emergency Directory'
+      explanation: 'The Villasis Civic Regional Medical and Trauma Center (Villasis RHU) in Barangay Carmay East provides Level III tertiary and trauma care for Eastern Pangasinan and nearby provinces.',
+      source: 'Department of Health / BetterVillasis Emergency Directory'
     }
   ];
 
@@ -181,7 +181,7 @@
         badge: 'Rosalian Heritage Master',
         icon: 'bi-award-fill',
         tone: 'gold',
-        summary: 'Outstanding command of Rosales history, civic landmarks, and cultural heritage.'
+        summary: 'Outstanding command of Villasis history, civic landmarks, and cultural heritage.'
       };
     }
     if (ratio >= 0.6) {
@@ -189,19 +189,19 @@
         badge: 'Town Historian',
         icon: 'bi-journal-bookmark-fill',
         tone: 'blue',
-        summary: 'Solid knowledge of Rosales milestones, governance, and local traditions.'
+        summary: 'Solid knowledge of Villasis milestones, governance, and local traditions.'
       };
     }
     return {
-      badge: 'Rosales Explorer',
+      badge: 'Villasis Explorer',
       icon: 'bi-compass-fill',
       tone: 'slate',
-      summary: 'Great start! Explore the About Rosales guide to uncover more municipal history.'
+      summary: 'Great start! Explore the About Villasis guide to uncover more municipal history.'
     };
   }
 
   function initHeritageQuiz() {
-    const root = document.getElementById('rosales-heritage-quiz');
+    const root = document.getElementById('villasis-heritage-quiz');
     if (!root) return;
 
     const state = {
@@ -360,7 +360,7 @@
             `</button>` +
             `<a href="../about/" class="quiz-secondary-link">` +
               `<i class="bi bi-book-half" aria-hidden="true"></i>` +
-              `<span>Read About Rosales</span>` +
+              `<span>Read About Villasis</span>` +
             `</a>` +
           `</div>` +
           `<details class="quiz-review-details">` +

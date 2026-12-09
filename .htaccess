@@ -1,4 +1,4 @@
-# Better Rosales - Apache Configuration for cPanel
+# BetterVillasis - Apache Configuration for cPanel
 # Security Headers & Performance Optimizations
 # Updated: 2025-12-10
 
@@ -291,6 +291,6 @@ ServerSignature Off
 # Uncomment to prevent image hotlinking
 # <IfModule mod_rewrite.c>
 #     RewriteCond %{HTTP_REFERER} !^$
-#     RewriteCond %{HTTP_REFERER} !^https?://(www\.)?betterrosales\.org [NC]
+#     RewriteCond %{HTTP_REFERER} !^https?://(www\.)?bettervillasis\.org [NC]
 #     RewriteRule \.(jpg|jpeg|png|gif|svg|webp)$ - [F,NC,L]
 # </IfModule>

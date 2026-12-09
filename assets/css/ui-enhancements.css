@@ -780,7 +780,7 @@
 }
 
 /* --------------------------------------------------------------------------
-   8. Rosales at a Glance Stat Cards
+   8. Villasis at a Glance Stat Cards
    -------------------------------------------------------------------------- */
 .home-stats-v2 {
   background: #f8fafc !important;
@@ -1249,22 +1249,22 @@
 }
 
 /* --------------------------------------------------------------------------
-   Section 1: About / Introduction (Rosales Split Layout)
+   Section 1: About / Introduction (Villasis Split Layout)
    -------------------------------------------------------------------------- */
-.about-rosales-section {
+.about-villasis-section {
   padding: 56px 0;
   background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
   border-bottom: 1px solid #e2e8f0;
 }
 
-.about-rosales-grid {
+.about-villasis-grid {
   display: grid;
   grid-template-columns: 1.15fr 0.85fr;
   gap: 40px;
   align-items: center;
 }
 
-.about-rosales-eyebrow {
+.about-villasis-eyebrow {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -1279,7 +1279,7 @@
   margin-bottom: 14px;
 }
 
-.about-rosales-content h2 {
+.about-villasis-content h2 {
   font-size: clamp(1.625rem, 2.5vw, 2.125rem);
   font-weight: 800;
   color: #0f172a;
@@ -1287,14 +1287,14 @@
   margin-bottom: 16px;
 }
 
-.about-rosales-content p {
+.about-villasis-content p {
   font-size: 1.025rem;
   line-height: 1.7;
   color: #475569;
   margin: 0;
 }
 
-.about-rosales-highlights {
+.about-villasis-highlights {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 14px;
@@ -1402,18 +1402,18 @@
 }
 
 @media (max-width: 960px) {
-  .about-rosales-grid {
+  .about-villasis-grid {
     grid-template-columns: 1fr;
     gap: 28px;
   }
 }
 
 @media (max-width: 520px) {
-  .about-rosales-section {
+  .about-villasis-section {
     padding: 36px 0;
   }
 
-  .about-rosales-highlights {
+  .about-villasis-highlights {
     grid-template-columns: 1fr;
   }
 
@@ -2271,7 +2271,7 @@
 }
 
 /* --------------------------------------------------------------------------
-   Section 5: Government Leadership (Rosales Officials)
+   Section 5: Government Leadership (Villasis Officials)
    -------------------------------------------------------------------------- */
 .leadership-header {
   display: flex;
@@ -2631,7 +2631,7 @@
 }
 
 /* --------------------------------------------------------------------------
-   Government Directory Department Cards (Rosales Offices)
+   Government Directory Department Cards (Villasis Offices)
    -------------------------------------------------------------------------- */
 .dept-card-head-person {
   display: inline-flex;
@@ -3017,7 +3017,7 @@
 }
 
 /* --------------------------------------------------------------------------
-   37 Barangays Directory Grid (Rosales, Pangasinan)
+   37 Barangays Directory Grid (Villasis, Pangasinan)
    -------------------------------------------------------------------------- */
 .brgy-controls-bar {
   display: flex;
@@ -3548,7 +3548,7 @@
 }
 
 /* --------------------------------------------------------------------------
-   Hero Rosales Architectural Landmark Backdrop
+   Hero Villasis Architectural Landmark Backdrop
    -------------------------------------------------------------------------- */
 .home-hero-v2 {
   position: relative;
@@ -3578,7 +3578,7 @@
 }
 
 /* --------------------------------------------------------------------------
-   Mayors Historical Timeline (Brief History of Rosales)
+   Mayors Historical Timeline (Brief History of Villasis)
    -------------------------------------------------------------------------- */
 .mayors-timeline-block {
   margin-top: 44px;
@@ -3746,7 +3746,7 @@
 }
 
 /* --------------------------------------------------------------------------
-   Rosales Landmarks & Points of Interest Section
+   Villasis Landmarks & Points of Interest Section
    -------------------------------------------------------------------------- */
 .landmarks-section {
   background: #f8fafc;
@@ -5785,7 +5785,7 @@
 }
 
 /* ==========================================================================
-   Rosales Typhoon, Flood & Emergency Preparedness Hub (services/emergency-guide.html)
+   Villasis Typhoon, Flood & Emergency Preparedness Hub (services/emergency-guide.html)
    ========================================================================== */
 .emg-corridor-banner {
   display: flex;
@@ -6215,7 +6215,7 @@ html.a11y-high-contrast *:focus-visible {
 }
 
 /* ==========================================================================
-   Rosales "What Do I Need?" Service Finder Wizard (services/index.html)
+   Villasis "What Do I Need?" Service Finder Wizard (services/index.html)
    ========================================================================== */
 .wiz-box {
   background: #ffffff;
@@ -6345,7 +6345,7 @@ html.a11y-high-contrast *:focus-visible {
 }
 
 /* ==========================================================================
-   Municipal Geospatial Directory ("Explore Rosales, Pangasinan")
+   Municipal Geospatial Directory ("Explore Villasis, Pangasinan")
    ========================================================================== */
 .gis-section {
   background: #f8fafc;
@@ -7597,7 +7597,7 @@ body.gis-fs-lock {
 }
 
 /* ==========================================================================
-   About Rosales Page (about/index.html)
+   About Villasis Page (about/index.html)
    ========================================================================== */
 .about-kpi-grid {
   display: grid;
@@ -8058,7 +8058,7 @@ body.gis-fs-lock {
 }
 
 /* ==========================================================================
-   Top-of-Site Collapsible Rosales Civic Advisory Banner (#rosales-advisory-banner)
+   Top-of-Site Collapsible Villasis Civic Advisory Banner (#villasis-advisory-banner)
    ========================================================================== */
 .adv-banner {
   background: #ea580c;
@@ -8227,7 +8227,7 @@ body.gis-fs-lock {
 }
 
 /* ==========================================================================
-   Google News Rosales Headlines Grid (#rosales-news-section)
+   Google News Villasis Headlines Grid (#villasis-news-section)
    ========================================================================== */
 .gnews-section {
   background: #ffffff;
@@ -8335,7 +8335,7 @@ body.gis-fs-lock {
 }
 
 /* ==========================================================================
-   Built by Volunteers Banner ("Cost to the people of Rosales: ₱0")
+   Built by Volunteers Banner ("Cost to the people of Villasis: ₱0")
    ========================================================================== */
 .vol-zero-section {
   background: #ffffff;
@@ -8797,7 +8797,7 @@ body.gis-fs-lock {
 }
 
 /* ============================================================================
-   ROSALES HERITAGE QUIZ & CTA BUTTON
+   VILLASIS HERITAGE QUIZ & CTA BUTTON
    ============================================================================ */
 .quiz-btn-cta {
   display: inline-flex;

@@ -23,7 +23,7 @@ TRANSLATIONS_JS = 'assets/js/translations.js'
 
 # Words/phrases that should NOT be translated (proper nouns, acronyms, etc.)
 KEEP_AS_IS = {
-    'BLGF Portal', 'CMCI DTI Portal', 'LGU Solano Facebook',
+    'BLGF Portal', 'CMCI DTI Portal', 'LGU Villasis Facebook',
     'Open Data Philippines', 'PhilHealth', 'GSIS', 'SSS', 'Pag-IBIG',
     'BFP', 'PNP', 'DILG', 'MDRRMO', 'MSWDO', 'SEEDO', 'MPDO',
     'TB-DOTS', 'BIR', 'DTI', 'SEC', 'DENR', 'DPWH', 'DSWD',
@@ -32,11 +32,11 @@ KEEP_AS_IS = {
     'DAR', 'DICT', 'DOE', 'DOF', 'DOJ', 'DOST', 'DND', 'NEDA',
     'NAPC', 'PCSO', 'PAGASA', 'PHIVOLCS', 'NDRRMC', 'OCD',
     'R2TMC', 'MTOF', 'BPLS', 'RPT', 'CTC', 'RPTA',
-    'Filipizen', 'BetterSolano.org', 'Better Solano',
-    'Abakada.org', 'volunteer@bettersolano.org',
-    'accounting@solano.gov.ph', 'Facebook', 'Google',
+    'Filipizen', 'BetterVillasis.org', 'BetterVillasis',
+    'Abakada.org', 'volunteer@bettervillasis.org',
+    'accounting@villasis.gov.ph', 'Facebook', 'Google',
     'Sangguniang Bayan', 'Sangguniang Panlalawigan',
-    'Nueva Vizcaya', 'Solano', 'Bayombong',
+    'Pangasinan', 'Villasis', 'Bayombong',
 }
 
 # Patterns that should be kept as-is (regex)
@@ -465,18 +465,18 @@ FIL_SENTENCES = {
     # Common footer/sidebar links
     "BLGF Portal": "BLGF Portal",
     "CMCI DTI Portal": "CMCI DTI Portal",
-    "LGU Solano Facebook": "LGU Solano Facebook",
+    "LGU Villasis Facebook": "LGU Villasis Facebook",
     "Open Data Philippines": "Open Data Philippines",
-    "Better Solano": "Better Solano",
-    "BFP Solano": "BFP Solano",
+    "BetterVillasis": "BetterVillasis",
+    "BFP Villasis": "BFP Villasis",
 
     # Common service phrases
     "Contact us for assistance with this service.": "Makipag-ugnayan sa amin para sa tulong sa serbisyong ito.",
-    "Municipal Hall, Ground Floor Solano, Nueva Vizcaya 3708": "Munisipyo, Unang Palapag, Solano, Nueva Vizcaya 3708",
-    "Municipal Hall, 2nd Floor Solano, Nueva Vizcaya 3708": "Munisipyo, Ikalawang Palapag, Solano, Nueva Vizcaya 3708",
-    "Municipal Hall, Ground Floor, Solano, Nueva Vizcaya 3708": "Munisipyo, Unang Palapag, Solano, Nueva Vizcaya 3708",
-    "2nd Floor, Municipal Hall, Solano, Nueva Vizcaya": "Ikalawang Palapag, Munisipyo, Solano, Nueva Vizcaya",
-    "Ground Floor, Municipal Hall, Solano, Nueva Vizcaya": "Unang Palapag, Munisipyo, Solano, Nueva Vizcaya",
+    "Municipal Hall, Ground Floor Villasis, Pangasinan 3708": "Munisipyo, Unang Palapag, Villasis, Pangasinan 3708",
+    "Municipal Hall, 2nd Floor Villasis, Pangasinan 3708": "Munisipyo, Ikalawang Palapag, Villasis, Pangasinan 3708",
+    "Municipal Hall, Ground Floor, Villasis, Pangasinan 3708": "Munisipyo, Unang Palapag, Villasis, Pangasinan 3708",
+    "2nd Floor, Municipal Hall, Villasis, Pangasinan": "Ikalawang Palapag, Munisipyo, Villasis, Pangasinan",
+    "Ground Floor, Municipal Hall, Villasis, Pangasinan": "Unang Palapag, Munisipyo, Villasis, Pangasinan",
 
     # Time/duration phrases
     "8AM - 5PM": "8AM - 5PM",
@@ -577,7 +577,7 @@ FIL_SENTENCES = {
     "1st Class": "Unang Klase",
 
     # Offline page
-    "Emergency Hotlines - Solano, Nueva Vizcaya": "Mga Emergency Hotline - Solano, Nueva Vizcaya",
+    "Emergency Hotlines - Villasis, Pangasinan": "Mga Emergency Hotline - Villasis, Pangasinan",
     "Fire (BFP)": "Sunog (BFP)",
     "Police (PNP)": "Pulis (PNP)",
 
@@ -618,18 +618,18 @@ ILO_SENTENCES = {
     # Common footer/sidebar links
     "BLGF Portal": "BLGF Portal",
     "CMCI DTI Portal": "CMCI DTI Portal",
-    "LGU Solano Facebook": "LGU Solano Facebook",
+    "LGU Villasis Facebook": "LGU Villasis Facebook",
     "Open Data Philippines": "Open Data Philippines",
-    "Better Solano": "Better Solano",
-    "BFP Solano": "BFP Solano",
+    "BetterVillasis": "BetterVillasis",
+    "BFP Villasis": "BFP Villasis",
 
     # Common service phrases
     "Contact us for assistance with this service.": "Kontakennakami para iti tulong iti daytoy a serbisio.",
-    "Municipal Hall, Ground Floor Solano, Nueva Vizcaya 3708": "Munisipalidad, Umuna a Kadsaaran, Solano, Nueva Vizcaya 3708",
-    "Municipal Hall, 2nd Floor Solano, Nueva Vizcaya 3708": "Munisipalidad, Maikadua a Kadsaaran, Solano, Nueva Vizcaya 3708",
-    "Municipal Hall, Ground Floor, Solano, Nueva Vizcaya 3708": "Munisipalidad, Umuna a Kadsaaran, Solano, Nueva Vizcaya 3708",
-    "2nd Floor, Municipal Hall, Solano, Nueva Vizcaya": "Maikadua a Kadsaaran, Munisipalidad, Solano, Nueva Vizcaya",
-    "Ground Floor, Municipal Hall, Solano, Nueva Vizcaya": "Umuna a Kadsaaran, Munisipalidad, Solano, Nueva Vizcaya",
+    "Municipal Hall, Ground Floor Villasis, Pangasinan 3708": "Munisipalidad, Umuna a Kadsaaran, Villasis, Pangasinan 3708",
+    "Municipal Hall, 2nd Floor Villasis, Pangasinan 3708": "Munisipalidad, Maikadua a Kadsaaran, Villasis, Pangasinan 3708",
+    "Municipal Hall, Ground Floor, Villasis, Pangasinan 3708": "Munisipalidad, Umuna a Kadsaaran, Villasis, Pangasinan 3708",
+    "2nd Floor, Municipal Hall, Villasis, Pangasinan": "Maikadua a Kadsaaran, Munisipalidad, Villasis, Pangasinan",
+    "Ground Floor, Municipal Hall, Villasis, Pangasinan": "Umuna a Kadsaaran, Munisipalidad, Villasis, Pangasinan",
 
     # Time/duration phrases
     "8AM - 5PM": "8AM - 5PM",
@@ -730,7 +730,7 @@ ILO_SENTENCES = {
     "1st Class": "Umuna a Klase",
 
     # Offline page
-    "Emergency Hotlines - Solano, Nueva Vizcaya": "Dagiti Emergency Hotline - Solano, Nueva Vizcaya",
+    "Emergency Hotlines - Villasis, Pangasinan": "Dagiti Emergency Hotline - Villasis, Pangasinan",
     "Fire (BFP)": "Apuy (BFP)",
     "Police (PNP)": "Polis (PNP)",
 

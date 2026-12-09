@@ -1,4 +1,4 @@
-/* Better Rosales - Main JavaScript */
+/* BetterVillasis - Main JavaScript */
 
 // ─── PWA Install Prompt ─────────────────────────────────────────────────────
 var deferredInstallPrompt = null;
@@ -32,10 +32,10 @@ function showInstallBanner() {
   banner.innerHTML =
     '<div class="pwa-install-content">' +
     '<i class="bi bi-download" aria-hidden="true"></i>' +
-    '<span>Install BetterRosales for quick access to services.</span>' +
+    '<span>Install BetterVillasis for quick access to services.</span>' +
     '</div>' +
     '<div class="pwa-install-actions">' +
-    '<button class="pwa-install-btn" aria-label="Install BetterRosales app">Install</button>' +
+    '<button class="pwa-install-btn" aria-label="Install BetterVillasis app">Install</button>' +
     '<button class="pwa-install-dismiss" aria-label="Dismiss install prompt">&times;</button>' +
     '</div>';
 
@@ -636,7 +636,7 @@ document.addEventListener('DOMContentLoaded', () => {
 // correction or addition directly to #feedback-form.
 // ============================================================================
 document.addEventListener('DOMContentLoaded', () => {
-    const STORAGE_KEY = 'betterrosales_pending_report';
+    const STORAGE_KEY = 'bettervillasis_pending_report';
     const MIN_LENGTH = 3;
     const MAX_QUOTE_LENGTH = 500;
 
@@ -870,7 +870,7 @@ document.addEventListener('DOMContentLoaded', () => {
 // PWA Install Prompt Banner (suppresses for 14 days if dismissed)
 // ============================================================================
 (function () {
-    const DISMISS_KEY = 'betterrosales_pwa_dismissed_at';
+    const DISMISS_KEY = 'bettervillasis_pwa_dismissed_at';
     const FOURTEEN_DAYS = 14 * 24 * 60 * 60 * 1000;
     let deferredPrompt = null;
 
@@ -897,10 +897,10 @@ document.addEventListener('DOMContentLoaded', () => {
         banner.id = 'pwa-install-banner';
         banner.className = 'pwa-install-banner';
         banner.setAttribute('role', 'region');
-        banner.setAttribute('aria-label', 'Install BetterRosales App');
+        banner.setAttribute('aria-label', 'Install BetterVillasis App');
         banner.innerHTML =
             '<div class="pwa-install-text">' +
-            '<strong><i class="bi bi-phone-fill" aria-hidden="true"></i> Install BetterRosales</strong>' +
+            '<strong><i class="bi bi-phone-fill" aria-hidden="true"></i> Install BetterVillasis</strong>' +
             '<span>Save offline emergency hotlines &amp; LGU checklists on your home screen.</span>' +
             '</div>' +
             '<div class="pwa-install-actions">' +
@@ -975,7 +975,7 @@ document.addEventListener('DOMContentLoaded', () => {
 })();
 
 // ============================================================================
-// Auto-load Top-of-Site Collapsible Rosales Civic Advisory Banner
+// Auto-load Top-of-Site Collapsible Villasis Civic Advisory Banner
 // ============================================================================
 (function () {
     if (document.querySelector('script[src*="assets/js/advisory-banner.js"]')) return;
