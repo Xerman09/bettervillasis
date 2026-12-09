@@ -1,12 +1,12 @@
 /**
- * BetterRosales Typhoon, Flood & Emergency Preparedness Hub
+ * BetterVillasis Typhoon, Flood & Emergency Preparedness Hub
  * - PAGASA TCWS / Rainfall Warning tabs
  * - Interactive 72-Hour Family Go-Bag Checklist with localStorage persistence & print
  */
 (function () {
   'use strict';
 
-  const STORAGE_KEY = 'betterrosales_gobag_v1';
+  const STORAGE_KEY = 'bettervillasis_gobag_v1';
 
   function loadChecked() {
     try {

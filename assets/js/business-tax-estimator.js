@@ -1,8 +1,8 @@
 /**
- * LGU Rosales Local Business Tax Estimator (RA 7160, Section 143 Statutory Ceilings)
+ * LGU Villasis Local Business Tax Estimator (RA 7160, Section 143 Statutory Ceilings)
  * Computes estimated maximum annual & quarterly Local Business Tax for 1st-class
  * municipalities under the Local Government Code of 1991.
- * Note: Final assessments are issued by the Rosales Municipal Treasurer's Office (MTO).
+ * Note: Final assessments are issued by the Villasis Municipal Treasurer's Office (MTO).
  */
 (function () {
   'use strict';

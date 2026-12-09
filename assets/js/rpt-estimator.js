@@ -1,11 +1,11 @@
 /**
- * BetterRosales Real Property Tax (Amilyar) & Cedula Estimator
+ * BetterVillasis Real Property Tax (Amilyar) & Cedula Estimator
  * Statutory formulas per Republic Act No. 7160 (Local Government Code of 1991):
  *   - Real Property Tax: Sec. 218 (Assessment Levels), Sec. 233(a) (1% Basic RPT max),
  *     Sec. 235 (1% SEF), Sec. 250–251 (Quarterly installments & prompt-payment cap).
  *   - Community Tax Certificate (Cedula): Sec. 157 (Individual), Sec. 158 (Corporation),
  *     Sec. 161 (February deadline).
- * Reference estimate only; official assessments are issued by the Rosales Municipal
+ * Reference estimate only; official assessments are issued by the Villasis Municipal
  * Assessor's Office and Municipal Treasurer's Office (MTO).
  */
 (function () {
@@ -181,7 +181,7 @@
 
         deadlineTitleEl.textContent = 'Cedula Filing Deadline (RA 7160, Sec. 161)';
         deadlineNoteEl.textContent =
-          'Community Tax Certificates are issued at the Rosales Municipal Treasurer’s Office or your Barangay Hall and are payable on or before the last day of February each year without interest penalty.';
+          'Community Tax Certificates are issued at the Villasis Municipal Treasurer’s Office or your Barangay Hall and are payable on or before the last day of February each year without interest penalty.';
       }
     }
 

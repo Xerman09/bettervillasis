@@ -1,5 +1,5 @@
 /**
- * BetterRosales Senior Citizen (RA 9994) & PWD (RA 10754)
+ * BetterVillasis Senior Citizen (RA 9994) & PWD (RA 10754)
  * Statutory 20% Discount + 12% VAT-Exemption Calculator
  * Follows BIR RR 7-2010 / RA 9994 / RA 10754 computation:
  *   - Eligible share = Gross Bill / Number of Diners
