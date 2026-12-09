@@ -40,11 +40,26 @@
     const tooltipEl = document.getElementById('brgy-map-tooltip');
 
     if (data.boundaryPath) {
+      const defs = document.createElementNS(SVG_NS, 'defs');
+      const clipPath = document.createElementNS(SVG_NS, 'clipPath');
+      clipPath.setAttribute('id', 'villasis-boundary-clip');
+      const clipShape = document.createElementNS(SVG_NS, 'path');
+      clipShape.setAttribute('d', data.boundaryPath);
+      clipPath.appendChild(clipShape);
+      defs.appendChild(clipPath);
+      svg.appendChild(defs);
+
       const bgPath = document.createElementNS(SVG_NS, 'path');
       bgPath.setAttribute('d', data.boundaryPath);
       bgPath.setAttribute('class', 'brgy-svg-outline');
       svg.appendChild(bgPath);
     }
+
+    const cellsGroup = document.createElementNS(SVG_NS, 'g');
+    if (data.boundaryPath) {
+      cellsGroup.setAttribute('clip-path', 'url(#villasis-boundary-clip)');
+    }
+    svg.appendChild(cellsGroup);
 
     const cellNodes = new Map();
     const activeBrgy =
@@ -153,9 +168,19 @@
         }
       });
 
-      svg.appendChild(g);
+      cellsGroup.appendChild(g);
       cellNodes.set(b.id, g);
     });
+
+    if (data.boundaryPath) {
+      const borderOverlay = document.createElementNS(SVG_NS, 'path');
+      borderOverlay.setAttribute('d', data.boundaryPath);
+      borderOverlay.setAttribute('fill', 'none');
+      borderOverlay.setAttribute('stroke', '#146c43');
+      borderOverlay.setAttribute('stroke-width', '2');
+      borderOverlay.setAttribute('pointer-events', 'none');
+      svg.appendChild(borderOverlay);
+    }
 
     svg.appendChild(labelsGroup);
     selectBarangay(activeBrgy);
