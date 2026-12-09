@@ -7,11 +7,11 @@
     "url": "https://github.com/Xerman09/bettervillasis.git"
   },
   "scripts": {
-    "dev": "python3 -m http.server 3001",
+    "dev": "python serve.py -p 3001 -d .",
     "build": "bash build.sh",
     "build:major": "bash scripts/version.sh major && bash build.sh --no-bump",
     "build:minor": "bash scripts/version.sh minor && bash build.sh --no-bump",
-    "serve": "python3 -m http.server 3001",
+    "serve": "python serve.py -p 3001 -d .",
     "serve:dist": "cd dist && python3 -m http.server 8080",
     "version:major": "node scripts/bump-version.js major",
     "version:minor": "node scripts/bump-version.js minor",

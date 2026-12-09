@@ -54,6 +54,25 @@ class CleanURLHandler(SimpleHTTPRequestHandler):
         
         # Fall back to default behavior
         return super().do_GET()
+
+    def send_error(self, code, message=None, explain=None):
+        """Serve dedicated 404.html / 403.html / 500.html error pages when present."""
+        if code in (403, 404, 500):
+            err_file = os.path.join(os.getcwd(), f"{code}.html")
+            if os.path.isfile(err_file):
+                try:
+                    with open(err_file, "rb") as f:
+                        body = f.read()
+                    self.send_response(code)
+                    self.send_header("Content-Type", "text/html; charset=utf-8")
+                    self.send_header("Content-Length", str(len(body)))
+                    self.end_headers()
+                    if self.command != "HEAD":
+                        self.wfile.write(body)
+                    return
+                except OSError:
+                    pass
+        return super().send_error(code, message, explain)
     
     def log_message(self, format, *args):
         # Custom logging with color for clean URL rewrites
