@@ -1,11 +1,11 @@
 /**
- * BetterRosales Service Worker
+ * BetterVillasis Service Worker
  * Enterprise-grade PWA with versioned caching, runtime strategies, and offline resilience.
  */
 
-var CACHE_VERSION = 'v40';
-var STATIC_CACHE = 'betterrosales-static-' + CACHE_VERSION;
-var RUNTIME_CACHE = 'betterrosales-runtime-' + CACHE_VERSION;
+var CACHE_VERSION = 'bettervillasis-v1';
+var STATIC_CACHE = 'bettervillasis-static-' + CACHE_VERSION;
+var RUNTIME_CACHE = 'bettervillasis-runtime-' + CACHE_VERSION;
 var OFFLINE_URL = '/offline.html';
 
 // Core shell: precached on install for instant offline load
@@ -19,14 +19,14 @@ var PRECACHE_URLS = [
   '/assets/css/accessibility.css',
   '/assets/js/main.js',
   '/assets/js/global-search.js',
+  '/assets/js/gis-explorer.js',
   '/assets/js/service-checklist.js',
   '/assets/js/accessibility-bar.js',
   '/assets/js/translations.js',
   '/assets/js/info-bar.js',
-  '/assets/images/logo/better-solano-logo.svg',
-  '/assets/images/logo/better-solano-logo-white.svg',
-  '/assets/images/logo/better-rosales-logo.svg',
-  '/assets/images/logo/better-rosales-logo-white.svg',
+  '/data/villasis-gis.json',
+  '/assets/images/logo/better-villasis-logo.svg',
+  '/assets/images/logo/better-villasis-logo-white.svg',
   '/assets/images/logo/favicon.svg',
   '/assets/images/logo/favicon.ico',
   '/manifest.webmanifest',
