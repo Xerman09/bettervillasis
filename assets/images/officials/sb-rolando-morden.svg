@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="obg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#082a19"/>
+      <stop offset="60%" stop-color="#146c43"/>
+      <stop offset="100%" stop-color="#0b3d24"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#obg)"/>
+  <circle cx="480" cy="110" r="140" fill="#f2c91d" opacity="0.09"/>
+  <circle cx="110" cy="490" r="160" fill="#ffffff" opacity="0.05"/>
+  <circle cx="300" cy="230" r="108" fill="#ffffff" fill-opacity="0.12" stroke="#f2c91d" stroke-width="4"/>
+  <text x="300" y="254" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="78" font-weight="800" fill="#ffffff" letter-spacing="2">RM</text>
+  <rect x="130" y="378" width="340" height="36" rx="18" fill="#f2c91d" fill-opacity="0.18"/>
+  <text x="300" y="402" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#f2c91d" letter-spacing="1.5">SB COUNCILOR · SEAT 07</text>
+  <text x="300" y="460" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="24" font-weight="700" fill="#ffffff">Hon. Rolando B. Morden</text>
+  <text x="300" y="492" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="15" font-weight="500" fill="#a7f3d0">Municipality of Villasis, Pangasinan · 2025–2028</text>
+</svg>

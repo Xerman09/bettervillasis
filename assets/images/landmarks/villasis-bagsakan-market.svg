@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#082a19"/>
+      <stop offset="55%" stop-color="#146c43"/>
+      <stop offset="100%" stop-color="#0b3d24"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f2c91d" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#d9a406" stop-opacity="0.75"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="960" cy="170" r="120" fill="url(#sun)" opacity="0.22"/>
+  <circle cx="960" cy="170" r="68" fill="url(#sun)" opacity="0.38"/>
+  <path d="M0,500 Q300,430 600,485 T1200,460 L1200,675 L0,675 Z" fill="#0b3d24" opacity="0.85"/>
+  <path d="M0,560 Q360,510 720,555 T1200,530 L1200,675 L0,675 Z" fill="#082a19" opacity="0.92"/>
+  <g transform="translate(88, 120)">
+    <rect x="0" y="0" width="84" height="84" rx="20" fill="#f2c91d" fill-opacity="0.18" stroke="#f2c91d" stroke-width="2.5"/>
+    <g transform="translate(22, 22) scale(2.5)" fill="#f2c91d"><path d="M2 5h12v9H2V5zm1-3h10l1 2H2l1-2z"/></g>
+  </g>
+  <text x="88" y="290" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="700" letter-spacing="2.5" fill="#f2c91d">VILLASIS, PANGASINAN</text>
+  <text x="88" y="355" font-family="Inter, Segoe UI, sans-serif" font-size="52" font-weight="800" fill="#ffffff">Villasis Bagsakan Market</text>
+  <text x="88" y="408" font-family="Inter, Segoe UI, sans-serif" font-size="26" font-weight="500" fill="#d1fae5">Regional Agricultural Wholesale Trading Hub · MacArthur Highway</text>
+</svg>
