@@ -1,5 +1,5 @@
 /**
- * BetterRosales Municipal Geospatial Directory ("Explore Rosales, Pangasinan")
+ * BetterVillasis Municipal Geospatial Directory ("Explore Villasis, Pangasinan")
  * Interactive Leaflet GIS Explorer with verified OpenStreetMap boundary & POIs,
  * live search, category filters, layer toggles, map legend, and Google Maps directions.
  */
@@ -7,8 +7,8 @@
   'use strict';
 
   const CAT_META = {
-    municipal_gov: { label: 'Municipal Gov', color: '#0032a0', icon: 'bi-bank2' },
-    barangay: { label: 'Barangay', color: '#1d4ed8', icon: 'bi-geo-alt-fill' },
+    municipal_gov: { label: 'Municipal Gov', color: '#146c43', icon: 'bi-bank2' },
+    barangay: { label: 'Barangay', color: '#0e7490', icon: 'bi-geo-alt-fill' },
     health: { label: 'Health / Clinic', color: '#059669', icon: 'bi-hospital-fill' },
     school: { label: 'Schools', color: '#d97706', icon: 'bi-mortarboard-fill' },
     landmark: { label: 'Landmarks', color: '#dc2626', icon: 'bi-pin-map-fill' },
@@ -47,7 +47,7 @@
 
     let data;
     try {
-      const res = await fetch('data/rosales-gis.json');
+      const res = await fetch('data/villasis-gis.json');
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       data = await res.json();
     } catch {
@@ -71,7 +71,7 @@
     const fullBtns = root.querySelectorAll('[data-gis-fullscreen]');
 
     const map = L.map(mapEl, {
-      center: data.center || [15.8845, 120.632],
+      center: data.center || [15.9015, 120.5883],
       zoom: data.zoom || 13,
       zoomControl: false,
       scrollWheelZoom: false,
@@ -94,11 +94,11 @@
     if (data.boundary) {
       boundaryLayer = L.geoJSON(data.boundary, {
         style: {
-          color: '#0032a0',
+          color: '#146c43',
           weight: 2.5,
           opacity: 0.9,
-          fillColor: '#0032a0',
-          fillOpacity: 0.05,
+          fillColor: '#146c43',
+          fillOpacity: 0.06,
         },
       }).addTo(map);
     }
