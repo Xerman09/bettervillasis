@@ -17,6 +17,22 @@ Use this log as a step-by-step replication guide when adapting the BetterGov mun
 
 ---
 
+## 0. BetterVillasis.org Rollout Commits (Phases 0.1–7.4 & Dev Server)
+
+| Commit | Summary | What Was Added / Changed | What to Update for Other Municipalities |
+| :--- | :--- | :--- | :--- |
+| `07eaca1` → `93e8404` | **Phase 0 (0.1–0.3):** Template seed, `CNAME`, `package.json`, `CODEOWNERS`, `verify-pr-gate.js`, `AGENTS.md` | Seeded BetterGov template and configured `bettervillasis.org`, `@Xerman09` code ownership, PR quality gate, and Villasis agent guidelines (`PSGC 0105547000`, `ZIP 2427`). | Update `CNAME`, `package.json`, `CODEOWNERS`, `verify-pr-gate.js` expected domain, and `AGENTS.md` PSGC/ZIP. |
+| `d70a059` → `f812b89` | **Phase 1 (1.1–1.4):** Logo/favicons, green-and-gold theme, `info-bar.js`, global hotline bar | Created `scripts/generate_villasis_logo.js` (8 logo/favicon targets), applied `#146c43` / `#f2c91d` CSS theme, set `15.9015, 120.5883` weather coords, and synced verified `(075) 632-*` hotlines across 62 HTML pages. | Design original emblem, set municipal palette, update lat/lon, and sync verified local hotlines. |
+| `6ea331c` → `3ab752b` | **Phase 2 (2.1–2.5):** Homepage SEO, hero, transparency, weather-map, OSM GIS, landmarks & leadership | Added Wikimedia Villasis Municipal Hall banner, PSA 2024 stats, CY 2026 `₱383.24M` & DPWH 3rd DEO map, OSM boundary (`R16052085`) + 29 POIs in `data/villasis-gis.json`, Villasis landmarks, 2025–2028 Mayor/Vice Mayor cards, and 6-card `tel:` hotlines. | Swap municipal hall photo, census/budget KPIs, DPWH DEO projects, Nominatim GeoJSON boundary, landmarks, and leadership. |
+| `48dee96` → `c7b306c` | **Phase 3 (3.1–3.3):** Government Directory (`government/index.html`) | Updated 2025–2028 Executive Branch (Mayor Abrenica, Vice Mayor Tan, Rep. Guico Jr.), 10 SB councilors, 17 municipal offices, and all 21 Villasis barangays (`6` Poblacion Zones + `15` Rural) with PSA census figures. | Replace officials, department list, and official PSGC barangays. |
+| `f923cd8` → `89bae4f` | **Phase 4 (4.1–4.3):** Services, RHU/BHS, DepEd schools, hospitals, calculators & wizard | Aligned 38 service/detail pages + `data/services.json`, Villasis RHU/BHS, DepEd Villasis I & II schools, referral hospitals, RA 7160 calculators, emergency hub, and service wizard. | Update local offices, BHS, DepEd districts, hospitals, and hazard advisories. |
+| `83cacca` → `aacb45d` | **Phase 5 (5.1–5.4):** Legislative, Budget, Statistics & Contact | Populated verified Villasis ordinances, Pangasinan SP review resolutions, CY 2024–2026 budgets + 2024 BLGF outturn, PSA 2024/voter/poverty stats, and `volunteer@bettervillasis.org` feedback intake. | Populate verified ordinances, SP resolutions, BLGF/PSA stats, and municipal hall contact details. |
+| `904a433` → `0384841` | **Phase 6 (6.1–6.3):** EN/FIL/ILO i18n, `Ctrl+K` search & offline PWA card | Updated `assets/js/translations.js`, `assets/js/global-search.js` (officials, 17 offices, 21 barangays, hotlines), and `offline.html` one-tap emergency cards. | Update EN/FIL/local-language strings, search index, and offline emergency numbers. |
+| `dae523a` → `62ba393` | **Phase 7 (7.1–7.4):** OG banner, IndexNow, sitemaps, CSP headers, `sw.js` & 0-hit release audit | Regenerated `opengraph.png` and IndexNow key, synced 62 HTML pages/`sitemap.xml`/`robots.txt`, updated `_headers`/`vercel.json`, bumped `sw.js` to `bettervillasis-v1`, and passed leftover grep (`0` hits) + `verify-pr-gate.js`. | Regenerate OG banner/IndexNow key, run `sync-seo-domain.js`, bump `sw.js`, and pass leftover + PR gate audit. |
+| `46c522d` / `80abe4d` | **Dev Server & Dedicated 404:** Port `3001` & custom `404.html` handling | Upgraded `404.html` with root-relative paths and Villasis quick links, added `send_error()` custom error page support to `serve.py`, and set `dev`/`serve` in `package.json` to `python serve.py -p 3001 -d .`. | Keep `serve.py` custom error handling and root-relative links in `404.html`. |
+
+---
+
 ## 1. Branding, Favicons & Agent Rules
 
 | Commit | Summary | What Was Added / Changed | What to Update for Other Municipalities |
@@ -197,3 +213,20 @@ Use this log as a step-by-step replication guide when adapting the BetterGov mun
 
 CUTOFF ======================== Better Tarlac ===================
 
+
+
+---
+
+## BetterVillasis.org Rollout Log (`Phase 0.1` – `Phase 7.4` & Local Server Updates)
+
+| Commit | Summary | What Was Added / Changed | What to Update for Other Municipalities |
+| :--- | :--- | :--- | :--- |
+| `07eaca1` → `93e8404` | Phase 0 (`0.1`–`0.3`) Setup, Security Gate & Agent Rules | Seeded template, configured `CNAME` (`bettervillasis.org`), `package.json`, `.github/CODEOWNERS`, `scripts/verify-pr-gate.js`, `AGENTS.md`, and `.agents/skills/civic-ui-ux/SKILL.md`. | Set target domain in `CNAME` & `verify-pr-gate.js`, owner handle in `CODEOWNERS`, and municipality PSGC/ZIP in `AGENTS.md`. |
+| `d70a059` → `f812b89` | Phase 1 (`1.1`–`1.4`) Branding, Green/Gold Theme & Hotlines | Created `scripts/generate_villasis_logo.js` (original civic mark + multi-res `favicon.ico`), applied `#146c43` / `#f2c91d` theme tokens, set `15.9015, 120.5883` in `info-bar.js`, and synced `(075) 632-*` hotlines across all 62 HTML pages. | Customize palette tokens, emblem generator, coordinates, and verified local hotlines. |
+| `6ea331c` → `3ab752b` | Phase 2 (`2.1`–`2.5`) Homepage, Transparency, GIS & Landmarks | Updated `index.html` SEO/stats/mayors timeline, CY 2026 budget KPIs & DPWH 3rd DEO map, Weather/Map card, OSM `data/villasis-gis.json` (`R16052085`), landmarks, 2025–2028 leadership cards, and emergency directory. | Fetch target municipality OSM boundary (`polygon_geojson=1`) and populate verified PSA/BLGF/DPWH data. |
+| `48dee96` → `c7b306c` | Phase 3 (`3.1`–`3.3`) Government Directory | Updated `government/index.html` with 2025–2028 Executive Branch, 10 SB Councilors, 17 municipal offices, and all 21 official Villasis barangays with PSA census counts. | Replace officials, municipal offices, and barangay list from COMELEC/DILG/PSA PSGC. |
+| `f923cd8` → `89bae4f` | Phase 4 (`4.1`–`4.3`) Services, Sector Directories & Calculators | Aligned `services/`, `service-details/`, `data/services.json`, Villasis RHU/BHS, DepEd Villasis I & II schools, referral hospitals, RA 7160 calculators, emergency guide, and `service-wizard.js`. | Update local health stations, DepEd districts, referral hospitals, and municipal office contacts. |
+| `83cacca` → `aacb45d` | Phase 5 (`5.1`–`5.4`) Legislative, Budget, Stats & Contact | Populated verified ordinances/SP resolutions (`data/ordinances.json`, `data/resolutions.json`, `data/executive-orders.json`), CY 2024–2026 budgets & BLGF figures, PSA 2024 stats, and `volunteer@bettervillasis.org` feedback intake. | Populate verified municipal ordinances, provincial budget approvals, PSA census, and feedback email. |
+| `904a433` → `0384841` | Phase 6 (`6.1`–`6.3`) i18n, Global Search & Offline PWA | Updated EN/FIL/ILO `translations.js`, `Ctrl+K` `global-search.js` (officials, 17 offices, 21 barangays, hotlines), and `offline.html` one-tap emergency cards. | Update localized copy, search index arrays, and offline emergency numbers. |
+| `dae523a` → `62ba393` | Phase 7 (`7.1`–`7.4`) SEO, CSP Headers, SW & Release Audit | Regenerated `opengraph.png`, fresh IndexNow key, synced 62 HTML pages & `sitemap.xml`, aligned `_headers`/`vercel.json`, bumped `sw.js` to `bettervillasis-v1`, and passed leftover grep (`0` hits) & `verify-pr-gate.js`. | Run `sync-seo-domain.js`, bump `sw.js` cache version, and verify `0` leftover hits. |
+| `46c522d` → `80abe4d` | Local Dev Server (`3001`) & Dedicated `404.html` | Upgraded `404.html` with root-relative paths and Villasis quick-links, added custom `403`/`404`/`500` handling in `serve.py`, and set `dev`/`serve` in `package.json` to port `3001`. | Keep `serve.py` custom error handling and root-relative links in `404.html`. |
