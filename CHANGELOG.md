@@ -39,6 +39,7 @@ All notable changes to the BetterVillasis.org portal are documented in this file
 - **Real Property Tax (Amilyar) & Cedula Estimator** (`services/rpt-estimator.html`, `assets/js/rpt-estimator.js`): added dual-tab RA 7160 statutory calculator (Sec. 218 assessment levels, Sec. 233(a) 1% Basic RPT + Sec. 235 1% SEF, Sec. 250–251 quarterly & prompt-payment cap; Sec. 157 Individual & Sec. 158 Corporate Cedula) with links from `services/tax-payments.html` and `assets/js/global-search.js`.
 
 ### Changed
+- **Live Google Street Map & Satellite Explorer for All 21 Barangays** (`index.html`, `assets/js/barangay-explorer.js`, `assets/css/ui-enhancements.css`, `_headers`, `vercel.json`, `react-app/vercel.json`): replaced the abstract Voronoi SVG in `#explore-by-barangay` with a live embedded Google Street Map / Satellite switcher (`Street` / `Satellite`) and interactive 21-barangay pill selector that dynamically focuses Google Maps on Villasis or any selected barangay/destination.
 - Bumped `sw.js` `CACHE_VERSION` to `v40` and verified weekly maintenance release (`https://bettervillasis.org`).
 - Refreshed `data/news-headlines.json` via `scripts/sync-villasis-news.js` (`12` verified Google News Villasis, Pangasinan headlines).
 

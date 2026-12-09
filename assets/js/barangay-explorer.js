@@ -1,17 +1,17 @@
 /**
- * BetterVillasis "Explore by Barangay" Interactive 21-Barangay SVG Map
- * Renders clipped Voronoi barangay polygons from data/villasis-barangays-map.json
- * and links each barangay to its verified OSM destinations, schools, clinics & halls.
+ * BetterVillasis "Explore by Barangay" Interactive Google Street Map Explorer
+ * Lets citizens select any of the 21 official Villasis barangays (or the full
+ * municipality) and view its live Google Street Map / Satellite view alongside
+ * verified local destinations, schools, health stations, and directions.
  */
 (function () {
   'use strict';
 
-  const SVG_NS = 'http://www.w3.org/2000/svg';
-
   async function init() {
     const root = document.getElementById('explore-by-barangay');
-    const svg = document.getElementById('brgy-svg-map');
-    if (!root || !svg) return;
+    const pillWrap = document.getElementById('brgy-pill-selector');
+    const iframe = document.getElementById('brgy-gmap-iframe');
+    if (!root || !pillWrap || !iframe) return;
 
     let data;
     try {
@@ -25,9 +25,6 @@
     const barangays = Array.isArray(data.barangays) ? data.barangays : [];
     if (!barangays.length) return;
 
-    svg.setAttribute('viewBox', data.viewBox || '0 0 620 520');
-    svg.textContent = '';
-
     const bannerEl = document.getElementById('brgy-exp-banner');
     const countKickerEl = document.getElementById('brgy-exp-kicker');
     const titleEl = document.getElementById('brgy-exp-name');
@@ -37,34 +34,29 @@
     const destDescEl = document.getElementById('brgy-dest-desc');
     const destLinkEl = document.getElementById('brgy-dest-link');
     const listEl = document.getElementById('brgy-dest-list');
-    const tooltipEl = document.getElementById('brgy-map-tooltip');
+    const modeBtns = root.querySelectorAll('[data-gmap-type]');
 
-    if (data.boundaryPath) {
-      const defs = document.createElementNS(SVG_NS, 'defs');
-      const clipPath = document.createElementNS(SVG_NS, 'clipPath');
-      clipPath.setAttribute('id', 'villasis-boundary-clip');
-      const clipShape = document.createElementNS(SVG_NS, 'path');
-      clipShape.setAttribute('d', data.boundaryPath);
-      clipPath.appendChild(clipShape);
-      defs.appendChild(clipPath);
-      svg.appendChild(defs);
+    let mapType = 'm'; // 'm' = Google Street Map, 'k' = Satellite
+    let currentQuery = 'Villasis, Pangasinan';
+    let currentZoom = 13;
 
-      const bgPath = document.createElementNS(SVG_NS, 'path');
-      bgPath.setAttribute('d', data.boundaryPath);
-      bgPath.setAttribute('class', 'brgy-svg-outline');
-      svg.appendChild(bgPath);
+    function updateGoogleMap(query, zoom) {
+      currentQuery = query;
+      currentZoom = zoom;
+      const q = encodeURIComponent(query);
+      iframe.src = `https://maps.google.com/maps?q=${q}&t=${mapType}&z=${zoom}&ie=UTF8&iwloc=&output=embed`;
+      iframe.title = `Google Street Map — ${query}`;
     }
 
-    const cellsGroup = document.createElementNS(SVG_NS, 'g');
-    if (data.boundaryPath) {
-      cellsGroup.setAttribute('clip-path', 'url(#villasis-boundary-clip)');
-    }
-    svg.appendChild(cellsGroup);
+    modeBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        mapType = btn.dataset.gmapType || 'm';
+        modeBtns.forEach((b) => b.classList.toggle('is-active', b === btn));
+        updateGoogleMap(currentQuery, currentZoom);
+      });
+    });
 
-    const cellNodes = new Map();
-    const activeBrgy =
-      barangays.find((b) => /^Zone I\b/i.test(b.name)) ||
-      barangays[0];
+    const pillNodes = new Map();
 
     function selectDestination(brgy, idx) {
       const list = brgy.destinations || [];
@@ -72,18 +64,24 @@
       if (!dest) return;
 
       catEl.textContent = dest.category || 'Barangay';
-      locEl.textContent = `BRGY. ${brgy.name.toUpperCase()}, VILLASIS · ${Number(dest.lat).toFixed(4)}°N, ${Number(dest.lon).toFixed(4)}°E`;
+      locEl.textContent = `BRGY. ${brgy.name.toUpperCase()}, VILLASIS, PANGASINAN`;
       destTitleEl.textContent = dest.name;
       destDescEl.textContent =
         dest.subtitle || `Verified facility in Barangay ${brgy.name}, Villasis, Pangasinan.`;
-      destLinkEl.href = `https://www.google.com/maps/dir/?api=1&destination=${dest.lat},${dest.lon}`;
+
+      const destQuery = `${dest.name}, Villasis, Pangasinan`;
+      destLinkEl.href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(destQuery)}`;
 
       listEl.querySelectorAll('.brgy-dest-row').forEach((row, i) => {
         row.classList.toggle('is-active', i === idx);
       });
+
+      if (idx > 0) {
+        updateGoogleMap(destQuery, 16);
+      }
     }
 
-    function selectBarangay(brgy) {
+    function selectBarangay(brgy, focusMap) {
       if (!brgy) return;
       const dests = brgy.destinations || [];
 
@@ -111,79 +109,67 @@
         listEl.appendChild(btn);
       });
 
-      cellNodes.forEach((g, id) => {
-        g.classList.toggle('is-active', id === brgy.id);
+      pillNodes.forEach((btn, id) => {
+        const active = id === brgy.id;
+        btn.classList.toggle('is-active', active);
+        btn.setAttribute('aria-selected', active ? 'true' : 'false');
       });
 
       selectDestination(brgy, 0);
+
+      if (focusMap) {
+        const query = /^Zone /i.test(brgy.name)
+          ? `Villasis Municipal Hall, ${brgy.name}, Villasis, Pangasinan`
+          : `Barangay ${brgy.name}, Villasis, Pangasinan`;
+        updateGoogleMap(query, 15);
+      }
     }
 
-    const labelsGroup = document.createElementNS(SVG_NS, 'g');
-    labelsGroup.setAttribute('class', 'brgy-svg-labels');
-
-    barangays.forEach((b) => {
-      if (!b.path) return;
-      const g = document.createElementNS(SVG_NS, 'g');
-      g.setAttribute('class', 'brgy-svg-cell');
-      g.setAttribute('data-brgy-id', b.id);
-      g.setAttribute('tabindex', '0');
-      g.setAttribute('role', 'button');
-      g.setAttribute(
-        'aria-label',
-        `Barangay ${b.name} (${(b.destinations || []).length} destinations)`
-      );
-
-      const pathEl = document.createElementNS(SVG_NS, 'path');
-      pathEl.setAttribute('d', b.path);
-      g.appendChild(pathEl);
-
-      const label = document.createElementNS(SVG_NS, 'text');
-      label.setAttribute('x', String(b.cx));
-      label.setAttribute('y', String(b.cy));
-      label.setAttribute('text-anchor', 'middle');
-      label.setAttribute('dominant-baseline', 'central');
-      label.setAttribute('class', 'brgy-svg-label');
-      if (/^Zone (II|III|IV|V)/i.test(b.name) || /Don Antonio/i.test(b.name)) {
-        label.setAttribute('class', 'brgy-svg-label brgy-svg-label--dense');
-      }
-      label.textContent = b.shortLabel.toUpperCase();
-      labelsGroup.appendChild(label);
-
-      const showTip = () => {
-        if (!tooltipEl) return;
-        tooltipEl.textContent = `${b.name} (${(b.destinations || []).length})`;
-        tooltipEl.hidden = false;
-      };
-      const hideTip = () => {
-        if (tooltipEl) tooltipEl.hidden = true;
-      };
-
-      g.addEventListener('mouseenter', showTip);
-      g.addEventListener('mouseleave', hideTip);
-      g.addEventListener('click', () => selectBarangay(b));
-      g.addEventListener('keydown', (e) => {
-        if (e.key === 'Enter' || e.key === ' ') {
-          e.preventDefault();
-          selectBarangay(b);
-        }
+    // Add "All Villasis" overview pill first
+    pillWrap.textContent = '';
+    const allBtn = document.createElement('button');
+    allBtn.type = 'button';
+    allBtn.className = 'brgy-pill-btn is-active';
+    allBtn.setAttribute('role', 'tab');
+    allBtn.setAttribute('aria-selected', 'true');
+    allBtn.textContent = 'All Villasis';
+    allBtn.addEventListener('click', () => {
+      pillNodes.forEach((b) => {
+        b.classList.remove('is-active');
+        b.setAttribute('aria-selected', 'false');
       });
+      allBtn.classList.add('is-active');
+      allBtn.setAttribute('aria-selected', 'true');
+      updateGoogleMap('Villasis, Pangasinan', 13);
+    });
+    pillWrap.appendChild(allBtn);
 
-      cellsGroup.appendChild(g);
-      cellNodes.set(b.id, g);
+    // Render all 21 official Villasis barangay pills
+    barangays.forEach((b) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'brgy-pill-btn';
+      btn.setAttribute('role', 'tab');
+      btn.setAttribute('aria-selected', 'false');
+      btn.textContent = b.shortLabel || b.name;
+      btn.addEventListener('click', () => {
+        allBtn.classList.remove('is-active');
+        allBtn.setAttribute('aria-selected', 'false');
+        selectBarangay(b, true);
+      });
+      pillWrap.appendChild(btn);
+      pillNodes.set(b.id, btn);
     });
 
-    if (data.boundaryPath) {
-      const borderOverlay = document.createElementNS(SVG_NS, 'path');
-      borderOverlay.setAttribute('d', data.boundaryPath);
-      borderOverlay.setAttribute('fill', 'none');
-      borderOverlay.setAttribute('stroke', '#146c43');
-      borderOverlay.setAttribute('stroke-width', '2');
-      borderOverlay.setAttribute('pointer-events', 'none');
-      svg.appendChild(borderOverlay);
+    // Populate left card with Zone I (Poblacion) while keeping Google Street Map zoomed to full Villasis
+    const defaultBrgy = barangays.find((b) => /^Zone I\b/i.test(b.name)) || barangays[0];
+    selectBarangay(defaultBrgy, false);
+    allBtn.classList.add('is-active');
+    allBtn.setAttribute('aria-selected', 'true');
+    if (pillNodes.get(defaultBrgy.id)) {
+      pillNodes.get(defaultBrgy.id).classList.remove('is-active');
+      pillNodes.get(defaultBrgy.id).setAttribute('aria-selected', 'false');
     }
-
-    svg.appendChild(labelsGroup);
-    selectBarangay(activeBrgy);
   }
 
   if (document.readyState === 'loading') {
