@@ -99,21 +99,21 @@
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Villasis+Bagsakan+Market+Pangasinan"
     },
     {
-      "id": "talong-festival-grounds",
-      "name": "Talong Festival Grounds & Town Plaza",
+      "id": "villasis-park",
+      "name": "Villasis Park & Town Plaza",
       "category": "activities",
-      "categoryLabel": "Festivals & Civic Landmarks",
+      "categoryLabel": "Parks & Civic Landmarks",
       "barangay": "Zone I (Poblacion)",
-      "description": "Venue of the annual January Talong (Eggplant) Festival launched in 2012, featuring street dancing, vegetable floats, and culinary showcases.",
-      "details": "Celebrated every January in conjunction with the January 17 Town Fiesta, the Talong Festival honors Villasis's hardworking vegetable farmers. Launched in January 2012, the festival draws visitors for colorful street-dancing competitions, eggplant-inspired pageants, trade fairs, and culinary contests such as Pinakbet sa Kawa and Talong Bumbong.",
+      "description": "Villasis's landscaped civic park and town plaza fronting Municipal Hall, featuring an illuminated evening fountain, palm-lined walkways, and community gathering spaces.",
+      "details": "Located directly across from Villasis Municipal Hall in Zone I (Poblacion), Villasis Park serves as the town's favorite open-air promenade and evening gathering place. Families and visitors enjoy the illuminated dancing fountain, landscaped gardens, and annual fiesta activities.",
       "highlights": [
-        "Launched in January 2012 to celebrate Villasis's agricultural identity",
-        "Features street dancing, vegetable floats, and Pinakbet sa Kawa cook-offs",
-        "Held every January at the Villasis Town Plaza and Poblacion streets"
+        "Illuminated evening fountain and palm-lined public walkways",
+        "Directly fronting Villasis Municipal Hall in Zone I, Poblacion",
+        "Open daily for families, leisure walks, and community gatherings"
       ],
       "gettingThere": "Located at the Villasis Town Plaza along MacArthur Highway in Zone I, Poblacion.",
-      "source": "Province of Pangasinan / LGU Villasis",
-      "image": "../assets/images/landmarks/talong-festival-grounds.svg",
+      "source": "LGU Villasis / Local Community Photography",
+      "image": "../assets/images/landmarks/villasis-park.png",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Villasis+Town+Plaza+Pangasinan"
     },
     {
@@ -131,7 +131,7 @@
       ],
       "gettingThere": "From MacArthur Highway in Villasis Poblacion, head northeast toward Barangay Lipay.",
       "source": "I Love Pangasinan / Local Tourism Listings",
-      "image": "../assets/images/landmarks/agno-river-viewdeck.svg",
+      "image": "../assets/images/landmarks/villasis-park.png",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Reotutar+Garden+and+Resort+Villasis+Pangasinan"
     },
     {
@@ -149,26 +149,8 @@
       ],
       "gettingThere": "Located inside Reotutar's Garden and Resort in Barangay Lipay, Villasis, Pangasinan.",
       "source": "I Love Pangasinan / Pangasinan Eco-Tourism",
-      "image": "../assets/images/landmarks/agno-river-viewdeck.svg",
+      "image": "../assets/images/landmarks/villasis-park.png",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Minuyungan+Butterfly+Sanctuary+Villasis+Pangasinan"
-    },
-    {
-      "id": "agno-river-viewdeck",
-      "name": "Agno River Bridge & Valley Corridor",
-      "category": "activities",
-      "categoryLabel": "Festivals & Civic Landmarks",
-      "barangay": "Agno River / MacArthur Hwy",
-      "description": "Scenic river crossing and fertile alluvial plains along MacArthur Highway that sustain Villasis's year-round agricultural harvests.",
-      "details": "The Agno River shapes Villasis's geography and agricultural productivity, enriching the municipality's 75.83 km² alluvial plains. Travelers crossing along the MacArthur Highway corridor enjoy open views of the river basin and surrounding vegetable farms.",
-      "highlights": [
-        "Fertile alluvial river basin sustaining Villasis's vegetable and rice farms",
-        "Key north–south highway gateway linking eastern Pangasinan",
-        "Scenic open views of the Agno River valley"
-      ],
-      "gettingThere": "Accessible directly along MacArthur Highway approaching the southern boundary of Villasis.",
-      "source": "Province of Pangasinan / NAMRIA",
-      "image": "../assets/images/landmarks/agno-river-viewdeck.svg",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Agno+River+Villasis+Pangasinan"
     },
     {
       "id": "villasis-talong-pinakbet",
