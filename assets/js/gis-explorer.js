@@ -153,6 +153,52 @@
       }
     }
 
+    function syncMapPins(filtered, fitMap) {
+      const visibleIds = new Set(filtered.map((r) => r.id));
+
+      // Keep layer visibility & checkboxes in sync when a category pill is selected
+      Object.keys(catLayers).forEach((cat) => {
+        const layer = catLayers[cat];
+        const shouldShow = activeCat === 'all' || cat === activeCat;
+        if (shouldShow && !map.hasLayer(layer)) map.addLayer(layer);
+        else if (!shouldShow && map.hasLayer(layer)) map.removeLayer(layer);
+
+        const cb = root.querySelector(`[data-gis-layer="${cat}"]`);
+        if (cb) cb.checked = shouldShow;
+      });
+
+      // Add/remove individual markers inside each category layer to match active filter + search
+      records.forEach((rec) => {
+        const layer = catLayers[rec.category] || catLayers.landmark;
+        const marker = markersById.get(rec.id);
+        if (!marker) return;
+        if (visibleIds.has(rec.id)) {
+          if (!layer.hasLayer(marker)) layer.addLayer(marker);
+        } else {
+          if (layer.hasLayer(marker)) layer.removeLayer(marker);
+        }
+      });
+
+      if (activeId && !visibleIds.has(activeId)) {
+        map.closePopup();
+      }
+
+      if (fitMap) {
+        if (activeCat === 'all' && !(searchEl.value || '').trim()) {
+          if (boundaryLayer) {
+            map.fitBounds(boundaryLayer.getBounds(), { padding: [20, 20] });
+          } else {
+            map.setView(data.center || [15.9015, 120.5883], data.zoom || 13);
+          }
+        } else if (filtered.length === 1) {
+          map.flyTo([filtered[0].lat, filtered[0].lon], 15, { duration: 0.5 });
+        } else if (filtered.length > 1) {
+          const bounds = L.latLngBounds(filtered.map((r) => [r.lat, r.lon]));
+          map.fitBounds(bounds, { padding: [48, 48], maxZoom: 15, animate: true });
+        }
+      }
+    }
+
     function renderPills() {
       const counts = records.reduce((acc, r) => {
         acc[r.category] = (acc[r.category] || 0) + 1;
@@ -177,12 +223,12 @@
         btn.addEventListener('click', () => {
           activeCat = btn.getAttribute('data-gis-cat') || 'all';
           renderPills();
-          renderList();
+          renderList(true);
         });
       });
     }
 
-    function renderList() {
+    function renderList(fitMap) {
       const q = (searchEl.value || '').trim().toLowerCase();
       const filtered = records.filter((r) => {
         const matchCat = activeCat === 'all' || r.category === activeCat;
@@ -193,6 +239,8 @@
           r.categoryLabel.toLowerCase().includes(q);
         return matchCat && matchQ;
       });
+
+      syncMapPins(filtered, Boolean(fitMap));
 
       countEl.textContent = `${filtered.length} record${filtered.length === 1 ? '' : 's'}`;
       listEl.textContent = '';
@@ -268,7 +316,7 @@
       if (boundaryLayer) {
         map.fitBounds(boundaryLayer.getBounds(), { padding: [24, 24] });
       } else {
-        map.setView(data.center || [15.8845, 120.632], data.zoom || 13);
+        map.setView(data.center || [15.9015, 120.5883], data.zoom || 13);
       }
       map.closePopup();
     });
@@ -300,9 +348,9 @@
       }
     });
 
-    searchEl.addEventListener('input', renderList);
+    searchEl.addEventListener('input', () => renderList(false));
     renderPills();
-    renderList();
+    renderList(false);
 
     if (boundaryLayer) {
       map.fitBounds(boundaryLayer.getBounds(), { padding: [20, 20] });
