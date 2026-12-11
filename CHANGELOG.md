@@ -4,6 +4,8 @@ All notable changes to the BetterVillasis.org portal are documented in this file
 
 ## [Unreleased]
 
+- **Complete Filipino (FIL) & Ilocano (ILO) Translations for Villasis Homepage & Navigation** (`assets/js/translations.js`, `index.html`, `sw.js` `bettervillasis-v15`): added `153` Filipino and `150` Ilocano phrase translations in `TranslationEngine.phraseTranslations` covering navbar items (`About`, `Tourism`, dropdown links), the 2001–Present Villasis Mayors Timeline (`2 Consecutive Terms`, all 4 mayor biographies), Villasis intro/stats, Services, Transparency/DPWH, Barangay & GIS Explorer, Landmarks (`Villasis Park`, `Bagsakan`, `St. Anthony Abbot Parish`), News, Leadership, Emergency Hotlines, and Volunteer banner; fixed stale `21 Barangays -> 37 Barangay` translation and minor copy inaccuracies in `index.html` (`21 barangays`, `Clean Light (Esri)`, `PSA/NAMRIA · PSGC 0105547000`); bumped `sw.js` to `bettervillasis-v15`.
+
 - **Vice Mayor Portrait** (`assets/images/officials/vice-mayor-cheryll-tan.jpg`, `index.html`, `government/index.html`, `data/officials.json`, `sw.js` `bettervillasis-v14`): added a cleanly cropped executive portrait of Municipal Vice Mayor Hon. Cheryll Z. Tan across the homepage leadership section, government directory, and officials dataset, and bumped `sw.js` to `bettervillasis-v14`.
 
 - **Municipal Mayor Portrait** (`assets/images/officials/mayor-libradita-abrenica.png`, `index.html`, `government/index.html`, `data/officials.json`): replaced the placeholder SVG with an official portrait of Municipal Mayor Hon. Libradita "Dita" G. Abrenica across the homepage leadership section, government directory, and officials dataset.
