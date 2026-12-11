@@ -34,9 +34,10 @@ Previously, clicking a category filter pill (`Barangay`, `Municipal Gov`, `Healt
 
 ---
 
-## 2. GIS Explorer — Complete Verified POI Population (`data/<municipality>-gis.json`)
+## 2. GIS Explorer — Official Boundary & Verified POI Population (`data/<municipality>-gis.json`)
 
-- **Schools (`category: "school"`)**: Query OpenStreetMap Overpass (`amenity~"school|college|university"`) filtered strictly inside the municipality's OSM boundary polygon, cross-checked against DepEd SDO & CHED masterlists, and mirror the full directory in `services/education.html`.
+- **Municipal Boundary (`boundary`)**: Always use the **official PSA / NAMRIA ADM3 municipal boundary** (`faeldon/philippines-json-maps` → `latest/geojson/provdists/medres/municities-provdist-<PROV_PSGC>.0.01.json`) rather than rough community-drawn OSM municipal relations, which can clip off border barangays and schools. Verify `0` pins fall outside the boundary polygon.
+- **Schools (`category: "school"`)**: Query OpenStreetMap Overpass (`amenity~"school|college|university"`) filtered strictly inside the municipality's official boundary polygon, cross-checked against DepEd SDO & CHED masterlists, and mirror the full directory in `services/education.html`.
 - **Health / Clinics (`category: "health"`)**: Verify the Municipal Health Office / RHU (DOH facility code & PhilHealth packages), local hospitals, and medical/diagnostic clinics via OSM/Nominatim/Mapcarta; audit `services/health.html` to ensure zero leftover template hospitals remain.
 - **Landmarks & Transport (`category: "landmark"`)**: Populate civic plazas, public markets, trading posts, churches, auditoriums, bridges, resorts, and commercial centers with verified OSM/Nominatim/Plus-Code coordinates matching `data/tourism.json`.
 
