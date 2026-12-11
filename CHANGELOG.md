@@ -4,6 +4,8 @@ All notable changes to the BetterVillasis.org portal are documented in this file
 
 ## [Unreleased]
 
+- **Vice Mayor Portrait** (`assets/images/officials/vice-mayor-cheryll-tan.jpg`, `index.html`, `government/index.html`, `data/officials.json`, `sw.js` `bettervillasis-v14`): added a cleanly cropped executive portrait of Municipal Vice Mayor Hon. Cheryll Z. Tan across the homepage leadership section, government directory, and officials dataset, and bumped `sw.js` to `bettervillasis-v14`.
+
 - **Municipal Mayor Portrait** (`assets/images/officials/mayor-libradita-abrenica.png`, `index.html`, `government/index.html`, `data/officials.json`): replaced the placeholder SVG with an official portrait of Municipal Mayor Hon. Libradita "Dita" G. Abrenica across the homepage leadership section, government directory, and officials dataset.
 
 - **Villasis Park Photo & Removal of Legacy Landmark Cards** (`assets/images/landmarks/villasis-park.png`, `index.html`, `data/tourism.json`, `data/villasis-barangays-map.json`, `sw.js` `bettervillasis-v13`): added a real sunset photograph of Villasis Park and its illuminated fountain (`villasis-park.png`), removed `Talong Festival Grounds & Monument` and `Agno River Viewdeck & MacArthur Hwy Waypoints` cards, updated homepage landmark filter pills (`All (4)`, `Historical & Civic (2)`, `Markets & Agriculture (1)`, `Parks & Plazas (1)`), and bumped `sw.js` to `bettervillasis-v13`.
