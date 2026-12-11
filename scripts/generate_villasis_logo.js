@@ -1,13 +1,15 @@
 /**
  * BetterVillasis.org Original Civic Geometric Logo & Favicon Generator
- * Generates original green-and-gold SVG logos (standard & white variants),
+ * Generates original Villasis-aligned SVG logos (standard & white variants),
  * vector favicon.svg, and multi-resolution favicon.ico (16x16, 32x32, 48x48)
  * in both assets/images/logo/ and react-app/public/assets/images/logo/.
  *
- * Civic emblem concept (Villasis — Vegetable Bowl of Pangasinan & Agno River Valley):
- * - 5-ray rising civic sun in Golden Yellow (#f2c91d)
- * - Stylized geometric terraced agricultural rows / leaf curves in Civic Green (#146c43)
- * - Deep forest valley base (#0b3d24)
+ * Civic emblem concept (Villasis, Pangasinan — Vegetable Bowl & Talong Capital):
+ * - Bold geometric "V" monogram formed by twin terraced agricultural leaf wings
+ *   in Civic Emerald (#146c43) and Deep Forest (#0b3d24)
+ * - 7-ray rising civic sun in Harvest Gold (#f2c91d) symbolizing transparency & progress
+ * - Stylized geometric Talong (eggplant) harvest bud in Villasis Plum (#6d285f)
+ *   cradled at the heart of the "V", honoring the iconic Talong Festival
  * Never replicates or traces the official Municipality of Villasis LGU seal.
  */
 'use strict';
@@ -45,7 +47,20 @@ function buildWordPaths(word, size, tracking, startX, baselineY) {
   return paths;
 }
 
-const villasisPaths = buildWordPaths('Villasis', 64, -45, 192.1, 117.2);
+const villasisPaths = buildWordPaths('Villasis', 66, -24, 196.2, 117.5);
+
+// Self-contained vector outlines for "Villasis" (Century Gothic Bold geometry)
+// Ensures crisp, font-independent SVG rendering on every OS/browser when opentype.js is absent.
+const villasisStaticPaths = [
+  'M210.1 117.2L193.8 71.2L202.8 71.2L214.4 103.9L226.1 71.2L235.1 71.2L218.6 117.2Z',
+  'M243.2 69.2Q245.4 69.2 247 70.8Q248.6 72.5 248.6 74.8Q248.6 77 247 78.7Q245.4 80.3 243.2 80.3Q240.9 80.3 239.3 78.6Q237.7 77 237.7 74.6Q237.7 72.4 239.3 70.8Q240.9 69.2 243.2 69.2ZM238.9 117.2L238.9 83.2L247.4 83.2L247.4 117.2Z',
+  'M252.8 117.2L252.8 70.1L261.4 70.1L261.4 117.2Z',
+  'M266.8 117.2L266.8 70.1L275.3 70.1L275.3 117.2Z',
+  'M306.8 87L306.8 83.2L315.3 83.2L315.3 117.2L306.8 117.2L306.8 113.6Q304.3 116 301.7 117Q299.2 118.1 296.3 118.1Q289.7 118.1 284.9 113Q280.1 107.9 280.1 100.3Q280.1 92.4 284.7 87.4Q289.4 82.3 296 82.3Q299.1 82.3 301.8 83.5Q304.5 84.6 306.8 87ZM297.8 90.2Q293.8 90.2 291.2 93Q288.6 95.8 288.6 100.2Q288.6 104.6 291.2 107.4Q293.9 110.3 297.8 110.3Q301.9 110.3 304.5 107.5Q307.2 104.7 307.2 100.1Q307.2 95.7 304.5 93Q301.9 90.2 297.8 90.2Z',
+  'M343.3 88L338 93.2Q334.8 90 332.2 90Q330.7 90 329.9 90.7Q329.1 91.3 329.1 92.2Q329.1 92.9 329.6 93.4Q330.1 94 332.2 95L335.3 96.6Q340.2 99 342.1 101.5Q343.9 104.1 343.9 107.5Q343.9 112 340.6 115Q337.3 118.1 331.7 118.1Q324.2 118.1 319.8 112.3L325 106.5Q326.5 108.3 328.6 109.4Q330.6 110.5 332.1 110.5Q333.8 110.5 334.9 109.6Q335.9 108.8 335.9 107.8Q335.9 105.8 332.2 103.9L329.3 102.5Q321 98.3 321 92.1Q321 88 324.1 85.2Q327.3 82.3 332.1 82.3Q335.4 82.3 338.3 83.8Q341.3 85.2 343.3 88Z',
+  'M352.6 69.2Q354.8 69.2 356.4 70.8Q358 72.5 358 74.8Q358 77 356.4 78.7Q354.9 80.3 352.6 80.3Q350.4 80.3 348.7 78.6Q347.1 77 347.1 74.6Q347.1 72.4 348.7 70.8Q350.3 69.2 352.6 69.2ZM348.3 117.2L348.3 83.2L356.9 83.2L356.9 117.2Z',
+  'M384 88L378.7 93.2Q375.5 90 372.9 90Q371.4 90 370.6 90.7Q369.8 91.3 369.8 92.2Q369.8 92.9 370.3 93.4Q370.8 94 372.9 95L376 96.6Q380.9 99 382.8 101.5Q384.6 104.1 384.6 107.5Q384.6 112 381.3 115Q377.9 118.1 372.4 118.1Q364.9 118.1 360.5 112.3L365.7 106.5Q367.2 108.3 369.2 109.4Q371.3 110.5 372.8 110.5Q374.5 110.5 375.5 109.6Q376.6 108.8 376.6 107.8Q376.6 105.8 372.9 103.9L370 102.5Q361.7 98.3 361.7 92.1Q361.7 88 364.8 85.2Q367.9 82.3 372.8 82.3Q376.1 82.3 379 83.8Q381.9 85.2 384 88Z'
+];
 
 // "Better" vector paths
 const betterPaths = [
@@ -64,16 +79,24 @@ const orgPaths = [
   'M409.7,146.2c-1.1,0-2.1-.1-3.1-.4-.9-.3-1.7-.7-2.5-1.2-.7-.5-1.5-1.5-2.3-2.8l3.3-1.7c.6.9,1,1.5,1.4,1.8.4.3.9.6,1.4.7.5.2,1.1.2,1.6.2,1.5,0,2.6-.4,3.4-1.3.8-.8,1.2-2,1.2-3.5v-1.7h0c-.6.8-1.3,1.4-2.2,1.9-.9.4-1.9.7-3,.7-2.2,0-4-.8-5.4-2.3-1.4-1.5-2.1-3.6-2.1-6.2s.7-4.6,2.2-6.2c1.5-1.6,3.3-2.3,5.5-2.3s2.1.2,3,.7c.9.4,1.7,1.1,2.2,1.9h1l-1,1v-3h4v15.4c0,2.7-.8,4.7-2.3,6.1-1.5,1.4-3.6,2.1-6.3,2.1ZM409.8,135.4c1.3,0,2.3-.5,3.2-1.4.8-.9,1.2-2.1,1.2-3.7s-.4-2.7-1.2-3.6c-.8-.9-1.9-1.4-3.2-1.4s-2.3.5-3.2,1.3c-.8.9-1.3,2.1-1.3,3.6s.4,2.8,1.3,3.7c.8.9,1.9,1.3,3.2,1.3Z'
 ];
 
-// Original BetterVillasis Civic Geometric Mark (centered at cx=82, cy=76)
-// 5-ray rising civic sun (#f2c91d) over stylized geometric terraced leaves/rows (#146c43 & #0b3d24)
+// Original BetterVillasis Civic Geometric Mark (centered at cx=82, cy=74)
+// Geometric "V" monogram formed by terraced agricultural leaf wings (#146c43 & #0b3d24),
+// 7-ray rising civic sun (#f2c91d), and stylized geometric Talong harvest bud (#6d285f).
 const CX = 82;
-const SUN_CY = 70;
-const SUN_R = 22;
+const SUN_CY = 54;
+const SUN_R = 18;
 
-function buildSunRays(cx, cy, innerR, outerR) {
-  const angles = [-150, -120, -90, -60, -30];
-  const halfWidthDeg = 6.5;
-  return angles.map((deg) => {
+function buildSunRays(cx, cy) {
+  const raySpecs = [
+    { deg: -156, innerR: 22.5, outerR: 36, halfWidthDeg: 4.2 },
+    { deg: -134, innerR: 22.5, outerR: 44, halfWidthDeg: 5.2 },
+    { deg: -112, innerR: 22.5, outerR: 37, halfWidthDeg: 4.2 },
+    { deg: -90, innerR: 22.5, outerR: 45, halfWidthDeg: 5.5 },
+    { deg: -68, innerR: 22.5, outerR: 37, halfWidthDeg: 4.2 },
+    { deg: -46, innerR: 22.5, outerR: 44, halfWidthDeg: 5.2 },
+    { deg: -24, innerR: 22.5, outerR: 36, halfWidthDeg: 4.2 }
+  ];
+  return raySpecs.map(({ deg, innerR, outerR, halfWidthDeg }) => {
     const a1 = ((deg - halfWidthDeg) * Math.PI) / 180;
     const a2 = ((deg + halfWidthDeg) * Math.PI) / 180;
     const aMid = (deg * Math.PI) / 180;
@@ -87,24 +110,33 @@ function buildSunRays(cx, cy, innerR, outerR) {
   });
 }
 
-const sunRays = buildSunRays(CX, SUN_CY, 29, 54);
-const sunDome = `M${CX - SUN_R},${SUN_CY} A${SUN_R},${SUN_R} 0 0,1 ${CX + SUN_R},${SUN_CY} C${CX + 12},${SUN_CY - 4} ${CX - 12},${SUN_CY - 4} ${CX - SUN_R},${SUN_CY} Z`;
+const sunRays = buildSunRays(CX, SUN_CY);
 
-// Geometric terraced agricultural leaves / valley rows
-const leftLeafTerrace =
-  'M18,78 C38,68 62,74 82,92 C66,98 42,96 22,87 C18,85 16,81 18,78 Z';
-const rightLeafTerrace =
-  'M146,78 C126,68 102,74 82,92 C98,98 122,96 142,87 C146,85 148,81 146,78 Z';
-const midFieldRow =
-  'M22,98 C46,92 66,98 82,108 C98,98 118,92 142,98 C134,114 110,124 82,124 C54,124 30,114 22,98 Z';
-const valleyBaseRow =
-  'M34,122 C52,118 68,123 82,130 C96,123 112,118 130,122 C118,136 101,142 82,142 C63,142 46,136 34,122 Z';
+// Stylized geometric Talong (eggplant) harvest bud at the heart of the "V"
+const talongBody =
+  'M82,56 C90.5,64 94.5,75.5 91.5,86 C89.5,92.5 85.8,96.5 82,98.5 C78.2,96.5 74.5,92.5 72.5,86 C69.5,75.5 73.5,64 82,56 Z';
+const talongHighlight =
+  'M79.8,62.5 C76.2,68.5 74.8,76.5 76.6,83.5 C77.5,86.8 78.8,89.2 80.4,91 C78.6,84.5 78.5,74.2 79.8,62.5 Z';
+const talongCalyx =
+  'M82,47.5 L85.2,54.2 L91.5,53.2 L86.4,58.6 L82,56.6 L77.6,58.6 L72.5,53.2 L78.8,54.2 Z';
 
-function renderVillasisWord(fill) {
+// Bold geometric "V" agricultural leaf wings (outer Civic Emerald + inner Deep Forest terraces)
+const outerLeftWing =
+  'M16,55 C21,90 45,121 80.2,140 C72,119 57,97 44.5,77.5 C36.5,65 27.5,58 16,55 Z';
+const outerRightWing =
+  'M148,55 C143,90 119,121 83.8,140 C92,119 107,97 119.5,77.5 C127.5,65 136.5,58 148,55 Z';
+const innerLeftTerrace =
+  'M40,68 C46.5,89.5 59.5,108 79.5,126 C73.2,109.5 64.8,94 57.5,80.5 C52.2,72.2 46.8,69 40,68 Z';
+const innerRightTerrace =
+  'M124,68 C117.5,89.5 104.5,108 84.5,126 C90.8,109.5 99.2,94 106.5,80.5 C111.8,72.2 117.2,69 124,68 Z';
+
+function renderVillasisWord() {
   if (villasisPaths) {
     return villasisPaths.map((d) => `<path d="${d}"/>`).join('\n      ');
   }
-  return `<text x="192" y="117" font-family="Century Gothic, Montserrat, Inter, sans-serif" font-weight="700" font-size="60" letter-spacing="-1.5" fill="${fill}">Villasis</text>`;
+  return `<g transform="translate(197.5, 117.2) scale(1.045, 1.03) translate(-193.8, -117.2)">
+        ${villasisStaticPaths.map((d) => `<path d="${d}"/>`).join('\n        ')}
+      </g>`;
 }
 
 function buildSvg(isWhite) {
@@ -117,17 +149,21 @@ function buildSvg(isWhite) {
       ${betterPaths.map((d) => `<path d="${d}"/>`).join('\n      ')}
       ${renderVillasisWord('#fff')}
     </g>
-    <g>
+    <g fill-opacity="0.9">
       ${orgPaths.map((d) => `<path d="${d}"/>`).join('\n      ')}
     </g>
   </g>
   <g id="better-villasis-emblem-white" fill="#fff">
-    ${sunRays.map((d) => `<path fill-opacity="0.92" d="${d}"/>`).join('\n    ')}
-    <path fill-opacity="0.92" d="${sunDome}"/>
-    <path d="${leftLeafTerrace}"/>
-    <path d="${rightLeafTerrace}"/>
-    <path fill-opacity="0.88" d="${midFieldRow}"/>
-    <path fill-opacity="0.72" d="${valleyBaseRow}"/>
+    <g fill-opacity="0.9">
+      ${sunRays.map((d) => `<path d="${d}"/>`).join('\n      ')}
+      <circle cx="${CX}" cy="${SUN_CY}" r="${SUN_R}"/>
+    </g>
+    <path fill-opacity="0.72" d="${innerLeftTerrace}"/>
+    <path fill-opacity="0.72" d="${innerRightTerrace}"/>
+    <path d="${outerLeftWing}"/>
+    <path d="${outerRightWing}"/>
+    <path fill-opacity="0.92" d="${talongBody}"/>
+    <path d="${talongCalyx}"/>
   </g>
 </svg>
 `;
@@ -136,24 +172,29 @@ function buildSvg(isWhite) {
   return `<?xml version="1.0" encoding="UTF-8"?>
 <svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 421.6 151.7">
   <!-- BetterVillasis.org Vector Logo (Standard Variant) -->
-  <g fill="#082a19">
-    <g>
+  <g id="better-villasis-wordmark">
+    <g fill="#082a19">
       ${betterPaths.map((d) => `<path d="${d}"/>`).join('\n      ')}
-      ${renderVillasisWord('#082a19')}
     </g>
-    <g>
+    <g fill="#146c43">
+      ${renderVillasisWord('#146c43')}
+    </g>
+    <g fill="#6d285f">
       ${orgPaths.map((d) => `<path d="${d}"/>`).join('\n      ')}
     </g>
   </g>
   <g id="better-villasis-emblem">
     <g fill="#f2c91d">
       ${sunRays.map((d) => `<path d="${d}"/>`).join('\n      ')}
-      <path d="${sunDome}"/>
+      <circle cx="${CX}" cy="${SUN_CY}" r="${SUN_R}"/>
     </g>
-    <path fill="#146c43" d="${leftLeafTerrace}"/>
-    <path fill="#146c43" d="${rightLeafTerrace}"/>
-    <path fill="#146c43" fill-opacity="0.92" d="${midFieldRow}"/>
-    <path fill="#0b3d24" d="${valleyBaseRow}"/>
+    <path fill="#0b3d24" d="${innerLeftTerrace}"/>
+    <path fill="#0b3d24" d="${innerRightTerrace}"/>
+    <path fill="#146c43" d="${outerLeftWing}"/>
+    <path fill="#146c43" d="${outerRightWing}"/>
+    <path fill="#6d285f" d="${talongBody}"/>
+    <path fill="#9b4d8a" fill-opacity="0.55" d="${talongHighlight}"/>
+    <path fill="#146c43" d="${talongCalyx}"/>
   </g>
 </svg>
 `;
@@ -163,16 +204,19 @@ function buildFaviconSvg() {
   return `<?xml version="1.0" encoding="UTF-8"?>
 <svg id="better-villasis-favicon" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 250 250">
   <!-- BetterVillasis.org Vector Favicon -->
-  <rect fill="#e9f5ee" x="3.9" y="3.9" width="242.3" height="242.3" rx="72.8" ry="72.8"/>
-  <g transform="translate(125, 125) scale(1.42) translate(-82, -79)">
+  <rect fill="#e9f5ee" x="3.9" y="3.9" width="242.3" height="242.3" rx="68" ry="68"/>
+  <g transform="translate(125, 127) scale(1.42) translate(-82, -75)">
     <g fill="#f2c91d">
       ${sunRays.map((d) => `<path d="${d}"/>`).join('\n      ')}
-      <path d="${sunDome}"/>
+      <circle cx="${CX}" cy="${SUN_CY}" r="${SUN_R}"/>
     </g>
-    <path fill="#146c43" d="${leftLeafTerrace}"/>
-    <path fill="#146c43" d="${rightLeafTerrace}"/>
-    <path fill="#146c43" fill-opacity="0.92" d="${midFieldRow}"/>
-    <path fill="#0b3d24" d="${valleyBaseRow}"/>
+    <path fill="#0b3d24" d="${innerLeftTerrace}"/>
+    <path fill="#0b3d24" d="${innerRightTerrace}"/>
+    <path fill="#146c43" d="${outerLeftWing}"/>
+    <path fill="#146c43" d="${outerRightWing}"/>
+    <path fill="#6d285f" d="${talongBody}"/>
+    <path fill="#9b4d8a" fill-opacity="0.55" d="${talongHighlight}"/>
+    <path fill="#146c43" d="${talongCalyx}"/>
   </g>
 </svg>
 `;
@@ -223,25 +267,34 @@ function renderIconBmp(size) {
         A = 255;
 
         // Rising golden sun (#f2c91d) in upper half
-        const sunDist = Math.hypot(nx, ny + 0.12);
-        if (ny < 0.05 && sunDist < 0.42) {
+        const sunDist = Math.hypot(nx, ny + 0.28);
+        if (sunDist < 0.34) {
           R = 242;
           G = 201;
           B = 29;
         }
 
-        // Stylized civic green terraced rows (#146c43) in middle-lower area
-        const curve1 = 0.08 + 0.16 * Math.abs(nx) - 0.12 * nx * nx;
-        const curve2 = 0.42 + 0.1 * nx * nx;
-        if (ny >= curve1 && ny < curve2 && Math.abs(nx) < 0.85) {
+        // Geometric "V" agricultural leaf wings (#146c43 outer, #0b3d24 inner)
+        const ax = Math.abs(nx);
+        const vOuter = 0.78 - 1.05 * ax;
+        const vMid = 0.56 - 0.95 * ax;
+        const vInner = 0.34 - 0.85 * ax;
+        if (ny > -0.25 && ny <= vOuter && ny >= vMid && ax < 0.84) {
           R = 20;
           G = 108;
           B = 67;
-        } else if (ny >= curve2 && ny < 0.78 && Math.abs(nx) < 0.68) {
-          // Deep forest valley base (#0b3d24)
+        } else if (ny > -0.1 && ny < vMid - 0.04 && ny >= vInner && ax < 0.56) {
           R = 11;
           G = 61;
           B = 36;
+        }
+
+        // Villasis Talong Plum harvest bud (#6d285f) centered inside the "V"
+        const budDist = Math.hypot(nx / 0.19, (ny - 0.04) / 0.28);
+        if (budDist < 1.0) {
+          R = 109;
+          G = 40;
+          B = 95;
         }
       }
 
