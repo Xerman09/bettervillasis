@@ -5,9 +5,21 @@ Mimics Apache's mod_rewrite behavior for testing cPanel deployment locally
 """
 
 import os
+import socket
 import sys
-from http.server import HTTPServer, SimpleHTTPRequestHandler
+from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 from urllib.parse import urlparse, unquote
+
+class DualStackServer(ThreadingHTTPServer):
+    """Serve both IPv6 (::1) and IPv4 (127.0.0.1) so Windows localhost avoids 2s IPv6 fallback stalls."""
+    address_family = socket.AF_INET6
+
+    def server_bind(self):
+        try:
+            self.socket.setsockopt(socket.IPPROTO_IPV6, socket.IPV6_V6ONLY, 0)
+        except OSError:
+            pass
+        super().server_bind()
 
 class CleanURLHandler(SimpleHTTPRequestHandler):
     """
@@ -74,6 +86,10 @@ class CleanURLHandler(SimpleHTTPRequestHandler):
                     pass
         return super().send_error(code, message, explain)
     
+    def address_string(self):
+        # Avoid slow reverse-DNS lookups on localhost (socket.getfqdn)
+        return self.client_address[0]
+
     def log_message(self, format, *args):
         # Custom logging with color for clean URL rewrites
         message = format % args
@@ -93,8 +109,10 @@ def run_server(port=8888, directory='dist'):
             sys.exit(1)
         os.chdir(directory)
     
-    server_address = ('', port)
-    httpd = HTTPServer(server_address, CleanURLHandler)
+    try:
+        httpd = DualStackServer(('::', port), CleanURLHandler)
+    except OSError:
+        httpd = ThreadingHTTPServer(('', port), CleanURLHandler)
     
     print("=" * 60)
     print("Clean URL Development Server")
