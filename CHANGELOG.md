@@ -4,6 +4,8 @@ All notable changes to the BetterVillasis.org portal are documented in this file
 
 ## [Unreleased]
 
+- **Villasis Bagsakan Market Photo** (`assets/images/landmarks/villasis-bagsakan-market.png`, `index.html`, `about/index.html`, `data/tourism.json`, `data/villasis-barangays-map.json`): replaced the SVG illustration with a real photograph of the Villasis Bagsakan Market facade across homepage landmarks, About page, Tourism directory, and Barangay Explorer.
+
 - **Restored OpenStreetMap Street Basemap (HTTP/2) in GIS Explorer** (`assets/js/gis-explorer.js`, `docs/rollout/APPLY_TO_OTHERS_V1.md`, `sw.js` `bettervillasis-v12`): restored `https://tile.openstreetmap.org/{z}/{x}/{y}.png` (single-host HTTP/2) as the default Street basemap for detailed Philippine barangay and road labels while keeping keyless Esri `World_Light_Gray_Base` for the Light toggle; bumped `sw.js` to `bettervillasis-v12`.
 
 - **Zero-Key Esri World Street & Light Gray Basemaps in GIS Explorer** (`assets/js/gis-explorer.js`, `docs/rollout/APPLY_TO_OTHERS_V1.md`, `sw.js` `bettervillasis-v11`): replaced `basemaps.cartocdn.com` tiles (which started returning `API KEY REQUIRED` watermarks) with fast, keyless **Esri World Street Map** and **Esri World Light Gray Base** CDN tiles; updated `docs/rollout/APPLY_TO_OTHERS_V1.md` and bumped `sw.js` to `bettervillasis-v11`.
