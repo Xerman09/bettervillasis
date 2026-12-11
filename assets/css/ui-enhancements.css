@@ -2284,12 +2284,12 @@
 .home-leader-card--bg {
   position: relative !important;
   overflow: hidden !important;
-  min-height: 310px !important;
-  padding: 32px !important;
+  min-height: 290px !important;
+  padding: 28px 30px !important;
   border-radius: 18px !important;
-  border: 1px solid rgba(15, 23, 42, 0.12) !important;
-  background: #0f172a !important;
-  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.08) !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  background: linear-gradient(135deg, #0b2419 0%, #0f172a 60%, #10251c 100%) !important;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.14) !important;
   display: flex !important;
   text-align: left !important;
 }
@@ -2306,25 +2306,32 @@
 }
 
 .leader-bg-img--portrait-right {
-  width: 62%;
+  inset: auto;
+  top: 26px;
+  right: 26px;
   left: auto;
-  right: 0;
-  object-position: center 10%;
+  bottom: auto;
+  width: 148px;
+  height: 172px;
+  border-radius: 14px;
+  object-fit: cover;
+  object-position: center 15%;
+  background: #ffffff;
+  border: 2px solid rgba(255, 255, 255, 0.22);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.32);
+  z-index: 3;
 }
 
 .home-leader-card--bg:hover .leader-bg-img {
-  transform: scale(1.04);
+  transform: scale(1.03);
 }
 
 .leader-bg-scrim {
   position: absolute;
   inset: 0;
   z-index: 1;
-  background: linear-gradient(90deg,
-      rgba(15, 23, 42, 0.98) 0%,
-      rgba(15, 23, 42, 0.94) 44%,
-      rgba(15, 23, 42, 0.45) 72%,
-      rgba(15, 23, 42, 0.15) 100%);
+  pointer-events: none;
+  background: radial-gradient(circle at 88% 22%, rgba(20, 108, 67, 0.28) 0%, rgba(15, 23, 42, 0) 60%);
 }
 
 .leader-bg-content {
@@ -2342,6 +2349,21 @@
   flex-direction: column;
   align-items: flex-start;
   min-width: 0;
+  padding-right: 172px;
+}
+
+@media (max-width: 600px) {
+  .leader-bg-img--portrait-right {
+    top: 20px;
+    right: 20px;
+    width: 96px;
+    height: 112px;
+    border-radius: 12px;
+  }
+
+  .leader-meta {
+    padding-right: 114px;
+  }
 }
 
 .leader-bg-badge {
@@ -5285,7 +5307,7 @@
   }
 
   .home-leader-card--bg .leader-meta {
-    max-width: 62%;
+    max-width: 100%;
   }
 }
 
