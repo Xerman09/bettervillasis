@@ -4,6 +4,8 @@ All notable changes to the BetterVillasis.org portal are documented in this file
 
 ## [Unreleased]
 
+- **Modern Searchable Villasis Schools Directory UI** (`services/education.html`, `assets/css/ui-enhancements.css`, `sw.js` `bettervillasis-v29`): replaced the static stacked school accordions with a unified, searchable **38-school Villasis directory** featuring live search (`Search school or barangay...`), category filter pills (`All Schools (38)`, `Villasis I Elem (8)`, `Villasis II Elem (14)`, `Public High Schools (7)`, `Private Schools (8)`, `Colleges & Tech-Voc (2)`), color-coded level icons/badges, clean 3-column hairline cards, and a nearby regional HEI callout; bumped `sw.js` to `bettervillasis-v29`.
+
 - **Removed Unverified Map Links from Individual BHS Cards** (`services/health.html`, `sw.js` `bettervillasis-v28`): removed the `.bhs-card-map` direction links from all 21 individual Barangay Health Station cards so citizens are never routed to inaccurate Google Maps pins; kept the verified **Villasis RHU I** hotline (`(075) 632-2099`) and Zone I Poblacion directions in the featured RHU banner; bumped `sw.js` to `bettervillasis-v28`.
 
 - **Prevent Cross-Barangay Fuzzy Matching on BHS Directions** (`services/health.html`, `sw.js` `bettervillasis-v27`): updated rural BHS Google Maps Directions destinations from `<Barangay> Barangay Health Station, Villasis, Pangasinan` (which Google Maps fuzzy-matched to a neighboring barangay's health center, e.g., Labit when clicking La Paz) to `Barangay <Name>, Villasis, Pangasinan` so routing always lands inside the exact target barangay; bumped `sw.js` to `bettervillasis-v27`.

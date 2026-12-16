@@ -364,131 +364,382 @@
       </section>
 
       <!-- Schools Directory -->
-      <section class="section section-compact">
+      <section class="section section-compact" id="schools-directory">
         <div class="container">
-          <h2 class="section-title"><i class="bi bi-building"></i> Villasis Schools Directory</h2>
-
-          <!-- Villasis I District Public Elementary Schools -->
-          <div class="edu-category">
-            <button type="button" class="edu-category-header" aria-expanded="true">
-              <span
-                ><i class="bi bi-book"></i>
-                <span data-i18n="edu-primary-and-elementary-schools"
-                  >DepEd Villasis I District — Public Elementary Schools</span
-                ></span
-              >
-              <span class="edu-category-count">8 Schools</span>
-            </button>
-            <div class="edu-category-content">
-              <div class="edu-school-grid">
-                <div class="edu-school-item"><span class="edu-school-name">Villasis I Central School SPED Center (Poblacion Zone I)</span></div>
-                <div class="edu-school-item"><span class="edu-school-name">Amamperez Elementary School (Brgy. Amamperez)</span></div>
-                <div class="edu-school-item"><span class="edu-school-name">Barangobong Elementary School (Brgy. Barangobong)</span></div>
-                <div class="edu-school-item"><span class="edu-school-name">Lipay Elementary School (Brgy. Lipay)</span></div>
-                <div class="edu-school-item"><span class="edu-school-name">Maburac Elementary School (Brgy. Maburac)</span></div>
-                <div class="edu-school-item"><span class="edu-school-name">Piaz Elementary School (Brgy. Piaz)</span></div>
-                <div class="edu-school-item"><span class="edu-school-name">Puelay Elementary School (Brgy. Puelay)</span></div>
-                <div class="edu-school-item"><span class="edu-school-name">West Poblacion Elementary School (Poblacion West)</span></div>
-              </div>
+          <div class="edu-dir-header">
+            <div>
+              <h2 class="section-title"><i class="bi bi-building"></i> Villasis Schools Directory</h2>
+              <p class="section-subtitle">
+                Verified DepEd SDO Pangasinan II (Villasis I &amp; II Districts), private basic education schools, and CHED/TESDA institutions in Villasis, Pangasinan.
+              </p>
+            </div>
+            <div class="edu-dir-search">
+              <i class="bi bi-search" aria-hidden="true"></i>
+              <input type="search" id="edu-search-input" placeholder="Search school or barangay..." aria-label="Search school or barangay" />
             </div>
           </div>
 
-          <!-- Villasis II District Public Elementary & Integrated Schools -->
-          <div class="edu-category">
-            <button type="button" class="edu-category-header" aria-expanded="true">
-              <span
-                ><i class="bi bi-book-half"></i>
-                <span>DepEd Villasis II District — Public Elementary &amp; Integrated Schools</span></span
-              >
-              <span class="edu-category-count">14 Schools</span>
-            </button>
-            <div class="edu-category-content">
-              <div class="edu-school-grid">
-                <div class="edu-school-item"><span class="edu-school-name">Bacag Central School (Brgy. Bacag)</span></div>
-                <div class="edu-school-item"><span class="edu-school-name">Bacag East Elementary School (Brgy. Bacag)</span></div>
-                <div class="edu-school-item"><span class="edu-school-name">Bacag West Elementary School (Brgy. Bacag)</span></div>
-                <div class="edu-school-item"><span class="edu-school-name">Barraca Community School (Brgy. Barraca)</span></div>
-                <div class="edu-school-item"><span class="edu-school-name">Capulaan Elementary School (Brgy. Capulaan)</span></div>
-                <div class="edu-school-item"><span class="edu-school-name">Caramutan Elementary School (Brgy. Caramutan)</span></div>
-                <div class="edu-school-item"><span class="edu-school-name">La Paz Elementary School (Brgy. La Paz)</span></div>
-                <div class="edu-school-item"><span class="edu-school-name">Labit Elementary School (Brgy. Labit)</span></div>
-                <div class="edu-school-item"><span class="edu-school-name">Lepanto Elementary School (Sitio Lepanto, Capulaan)</span></div>
-                <div class="edu-school-item"><span class="edu-school-name">Lomboy Elementary School (Brgy. Lomboy)</span></div>
-                <div class="edu-school-item"><span class="edu-school-name">San Blas Elementary School (Brgy. San Blas)</span></div>
-                <div class="edu-school-item"><span class="edu-school-name">San Nicolas Elementary School (Brgy. San Nicolas)</span></div>
-                <div class="edu-school-item"><span class="edu-school-name">Unzad Elementary School (Brgy. Unzad)</span></div>
-                <div class="edu-school-item"><span class="edu-school-name">Tombod Integrated School — Elementary &amp; Secondary (Brgy. Tombod)</span></div>
-              </div>
-            </div>
+          <div class="edu-dir-pills" role="tablist" aria-label="Filter schools by level">
+            <button type="button" class="edu-dir-pill is-active" data-edu-filter="all" role="tab" aria-selected="true">All Schools (38)</button>
+            <button type="button" class="edu-dir-pill" data-edu-filter="elem1" role="tab" aria-selected="false">Villasis I Elem (8)</button>
+            <button type="button" class="edu-dir-pill" data-edu-filter="elem2" role="tab" aria-selected="false">Villasis II Elem (14)</button>
+            <button type="button" class="edu-dir-pill" data-edu-filter="secondary" role="tab" aria-selected="false">Public High Schools (7)</button>
+            <button type="button" class="edu-dir-pill" data-edu-filter="private" role="tab" aria-selected="false">Private Schools (8)</button>
+            <button type="button" class="edu-dir-pill" data-edu-filter="college" role="tab" aria-selected="false">Colleges &amp; Tech-Voc (2)</button>
           </div>
 
-          <!-- Public Secondary Schools -->
-          <div class="edu-category">
-            <button type="button" class="edu-category-header" aria-expanded="false">
-              <span
-                ><i class="bi bi-bank"></i>
-                <span data-i18n="edu-secondary-schools">Public Secondary &amp; National High Schools</span></span
-              >
-              <span class="edu-category-count">7 Schools (DepEd Pangasinan II)</span>
-            </button>
-            <div class="edu-category-content" hidden>
-              <div class="edu-school-grid">
-                <div class="edu-school-item"><span class="edu-school-name">Don Ramon E. Costales Memorial National High School — JHS &amp; SHS (Poblacion)</span></div>
-                <div class="edu-school-item"><span class="edu-school-name">Amamperez Agro-Industrial High School (Brgy. Amamperez)</span></div>
-                <div class="edu-school-item"><span class="edu-school-name">Barangobong National High School (Brgy. Barangobong)</span></div>
-                <div class="edu-school-item"><span class="edu-school-name">Capulaan National High School (Brgy. Capulaan)</span></div>
-                <div class="edu-school-item"><span class="edu-school-name">Piaz National High School (Brgy. Piaz)</span></div>
-                <div class="edu-school-item"><span class="edu-school-name">Unzad National High School (Brgy. Unzad)</span></div>
-                <div class="edu-school-item"><span class="edu-school-name">Tombod Integrated School — Secondary Level (Brgy. Tombod)</span></div>
+          <div class="edu-dir-grid" id="edu-dir-grid">
+            <article class="edu-dir-card" data-edu-cats="elem1" data-edu-search="villasis i central school sped center poblacion zone i villasis i · public elem">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#146c43;background:#e9f5ee;"><i class="bi bi-book-fill" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#146c43;background:#e9f5ee;">Villasis I · Public Elem</span>
               </div>
-            </div>
+              <h3 class="edu-dir-title">Villasis I Central School SPED Center</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> Poblacion Zone I</div>
+            </article>
+            <article class="edu-dir-card" data-edu-cats="elem1" data-edu-search="amamperez elementary school brgy. amamperez villasis i · public elem">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#146c43;background:#e9f5ee;"><i class="bi bi-book-fill" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#146c43;background:#e9f5ee;">Villasis I · Public Elem</span>
+              </div>
+              <h3 class="edu-dir-title">Amamperez Elementary School</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> Brgy. Amamperez</div>
+            </article>
+            <article class="edu-dir-card" data-edu-cats="elem1" data-edu-search="barangobong elementary school brgy. barangobong villasis i · public elem">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#146c43;background:#e9f5ee;"><i class="bi bi-book-fill" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#146c43;background:#e9f5ee;">Villasis I · Public Elem</span>
+              </div>
+              <h3 class="edu-dir-title">Barangobong Elementary School</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> Brgy. Barangobong</div>
+            </article>
+            <article class="edu-dir-card" data-edu-cats="elem1" data-edu-search="lipay elementary school brgy. lipay villasis i · public elem">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#146c43;background:#e9f5ee;"><i class="bi bi-book-fill" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#146c43;background:#e9f5ee;">Villasis I · Public Elem</span>
+              </div>
+              <h3 class="edu-dir-title">Lipay Elementary School</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> Brgy. Lipay</div>
+            </article>
+            <article class="edu-dir-card" data-edu-cats="elem1" data-edu-search="maburac elementary school brgy. maburac villasis i · public elem">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#146c43;background:#e9f5ee;"><i class="bi bi-book-fill" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#146c43;background:#e9f5ee;">Villasis I · Public Elem</span>
+              </div>
+              <h3 class="edu-dir-title">Maburac Elementary School</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> Brgy. Maburac</div>
+            </article>
+            <article class="edu-dir-card" data-edu-cats="elem1" data-edu-search="piaz elementary school brgy. piaz villasis i · public elem">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#146c43;background:#e9f5ee;"><i class="bi bi-book-fill" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#146c43;background:#e9f5ee;">Villasis I · Public Elem</span>
+              </div>
+              <h3 class="edu-dir-title">Piaz Elementary School</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> Brgy. Piaz</div>
+            </article>
+            <article class="edu-dir-card" data-edu-cats="elem1" data-edu-search="puelay elementary school brgy. puelay villasis i · public elem">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#146c43;background:#e9f5ee;"><i class="bi bi-book-fill" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#146c43;background:#e9f5ee;">Villasis I · Public Elem</span>
+              </div>
+              <h3 class="edu-dir-title">Puelay Elementary School</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> Brgy. Puelay</div>
+            </article>
+            <article class="edu-dir-card" data-edu-cats="elem1" data-edu-search="west poblacion elementary school poblacion west villasis i · public elem">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#146c43;background:#e9f5ee;"><i class="bi bi-book-fill" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#146c43;background:#e9f5ee;">Villasis I · Public Elem</span>
+              </div>
+              <h3 class="edu-dir-title">West Poblacion Elementary School</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> Poblacion West</div>
+            </article>
+            <article class="edu-dir-card" data-edu-cats="elem2" data-edu-search="bacag central school brgy. bacag villasis ii · public elem">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#0f766e;background:#f0fdfa;"><i class="bi bi-book-half" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#0f766e;background:#f0fdfa;">Villasis II · Public Elem</span>
+              </div>
+              <h3 class="edu-dir-title">Bacag Central School</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> Brgy. Bacag</div>
+            </article>
+            <article class="edu-dir-card" data-edu-cats="elem2" data-edu-search="bacag east elementary school brgy. bacag villasis ii · public elem">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#0f766e;background:#f0fdfa;"><i class="bi bi-book-half" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#0f766e;background:#f0fdfa;">Villasis II · Public Elem</span>
+              </div>
+              <h3 class="edu-dir-title">Bacag East Elementary School</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> Brgy. Bacag</div>
+            </article>
+            <article class="edu-dir-card" data-edu-cats="elem2" data-edu-search="bacag west elementary school brgy. bacag villasis ii · public elem">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#0f766e;background:#f0fdfa;"><i class="bi bi-book-half" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#0f766e;background:#f0fdfa;">Villasis II · Public Elem</span>
+              </div>
+              <h3 class="edu-dir-title">Bacag West Elementary School</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> Brgy. Bacag</div>
+            </article>
+            <article class="edu-dir-card" data-edu-cats="elem2" data-edu-search="barraca community school brgy. barraca villasis ii · public elem">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#0f766e;background:#f0fdfa;"><i class="bi bi-book-half" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#0f766e;background:#f0fdfa;">Villasis II · Public Elem</span>
+              </div>
+              <h3 class="edu-dir-title">Barraca Community School</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> Brgy. Barraca</div>
+            </article>
+            <article class="edu-dir-card" data-edu-cats="elem2" data-edu-search="capulaan elementary school brgy. capulaan villasis ii · public elem">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#0f766e;background:#f0fdfa;"><i class="bi bi-book-half" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#0f766e;background:#f0fdfa;">Villasis II · Public Elem</span>
+              </div>
+              <h3 class="edu-dir-title">Capulaan Elementary School</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> Brgy. Capulaan</div>
+            </article>
+            <article class="edu-dir-card" data-edu-cats="elem2" data-edu-search="caramutan elementary school brgy. caramutan villasis ii · public elem">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#0f766e;background:#f0fdfa;"><i class="bi bi-book-half" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#0f766e;background:#f0fdfa;">Villasis II · Public Elem</span>
+              </div>
+              <h3 class="edu-dir-title">Caramutan Elementary School</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> Brgy. Caramutan</div>
+            </article>
+            <article class="edu-dir-card" data-edu-cats="elem2" data-edu-search="la paz elementary school brgy. la paz villasis ii · public elem">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#0f766e;background:#f0fdfa;"><i class="bi bi-book-half" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#0f766e;background:#f0fdfa;">Villasis II · Public Elem</span>
+              </div>
+              <h3 class="edu-dir-title">La Paz Elementary School</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> Brgy. La Paz</div>
+            </article>
+            <article class="edu-dir-card" data-edu-cats="elem2" data-edu-search="labit elementary school brgy. labit villasis ii · public elem">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#0f766e;background:#f0fdfa;"><i class="bi bi-book-half" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#0f766e;background:#f0fdfa;">Villasis II · Public Elem</span>
+              </div>
+              <h3 class="edu-dir-title">Labit Elementary School</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> Brgy. Labit</div>
+            </article>
+            <article class="edu-dir-card" data-edu-cats="elem2" data-edu-search="lepanto elementary school sitio lepanto, capulaan villasis ii · public elem">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#0f766e;background:#f0fdfa;"><i class="bi bi-book-half" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#0f766e;background:#f0fdfa;">Villasis II · Public Elem</span>
+              </div>
+              <h3 class="edu-dir-title">Lepanto Elementary School</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> Sitio Lepanto, Capulaan</div>
+            </article>
+            <article class="edu-dir-card" data-edu-cats="elem2" data-edu-search="lomboy elementary school brgy. lomboy villasis ii · public elem">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#0f766e;background:#f0fdfa;"><i class="bi bi-book-half" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#0f766e;background:#f0fdfa;">Villasis II · Public Elem</span>
+              </div>
+              <h3 class="edu-dir-title">Lomboy Elementary School</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> Brgy. Lomboy</div>
+            </article>
+            <article class="edu-dir-card" data-edu-cats="elem2" data-edu-search="san blas elementary school brgy. san blas villasis ii · public elem">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#0f766e;background:#f0fdfa;"><i class="bi bi-book-half" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#0f766e;background:#f0fdfa;">Villasis II · Public Elem</span>
+              </div>
+              <h3 class="edu-dir-title">San Blas Elementary School</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> Brgy. San Blas</div>
+            </article>
+            <article class="edu-dir-card" data-edu-cats="elem2" data-edu-search="san nicolas elementary school brgy. san nicolas villasis ii · public elem">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#0f766e;background:#f0fdfa;"><i class="bi bi-book-half" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#0f766e;background:#f0fdfa;">Villasis II · Public Elem</span>
+              </div>
+              <h3 class="edu-dir-title">San Nicolas Elementary School</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> Brgy. San Nicolas</div>
+            </article>
+            <article class="edu-dir-card" data-edu-cats="elem2" data-edu-search="unzad elementary school brgy. unzad villasis ii · public elem">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#0f766e;background:#f0fdfa;"><i class="bi bi-book-half" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#0f766e;background:#f0fdfa;">Villasis II · Public Elem</span>
+              </div>
+              <h3 class="edu-dir-title">Unzad Elementary School</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> Brgy. Unzad</div>
+            </article>
+            <article class="edu-dir-card" data-edu-cats="elem2 secondary" data-edu-search="tombod integrated school brgy. tombod villasis ii · integrated (elem &amp; hs)">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#0f766e;background:#f0fdfa;"><i class="bi bi-book-half" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#0f766e;background:#f0fdfa;">Villasis II · Integrated (Elem &amp; HS)</span>
+              </div>
+              <h3 class="edu-dir-title">Tombod Integrated School</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> Brgy. Tombod</div>
+            </article>
+            <article class="edu-dir-card" data-edu-cats="secondary" data-edu-search="don ramon e. costales memorial national high school poblacion · jhs &amp; shs public high school">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#0369a1;background:#e0f2fe;"><i class="bi bi-bank2" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#0369a1;background:#e0f2fe;">Public High School</span>
+              </div>
+              <h3 class="edu-dir-title">Don Ramon E. Costales Memorial National High School</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> Poblacion · JHS &amp; SHS</div>
+            </article>
+            <article class="edu-dir-card" data-edu-cats="secondary" data-edu-search="amamperez agro-industrial high school brgy. amamperez public high school">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#0369a1;background:#e0f2fe;"><i class="bi bi-bank2" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#0369a1;background:#e0f2fe;">Public High School</span>
+              </div>
+              <h3 class="edu-dir-title">Amamperez Agro-Industrial High School</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> Brgy. Amamperez</div>
+            </article>
+            <article class="edu-dir-card" data-edu-cats="secondary" data-edu-search="barangobong national high school brgy. barangobong public high school">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#0369a1;background:#e0f2fe;"><i class="bi bi-bank2" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#0369a1;background:#e0f2fe;">Public High School</span>
+              </div>
+              <h3 class="edu-dir-title">Barangobong National High School</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> Brgy. Barangobong</div>
+            </article>
+            <article class="edu-dir-card" data-edu-cats="secondary" data-edu-search="capulaan national high school brgy. capulaan public high school">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#0369a1;background:#e0f2fe;"><i class="bi bi-bank2" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#0369a1;background:#e0f2fe;">Public High School</span>
+              </div>
+              <h3 class="edu-dir-title">Capulaan National High School</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> Brgy. Capulaan</div>
+            </article>
+            <article class="edu-dir-card" data-edu-cats="secondary" data-edu-search="piaz national high school brgy. piaz public high school">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#0369a1;background:#e0f2fe;"><i class="bi bi-bank2" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#0369a1;background:#e0f2fe;">Public High School</span>
+              </div>
+              <h3 class="edu-dir-title">Piaz National High School</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> Brgy. Piaz</div>
+            </article>
+            <article class="edu-dir-card" data-edu-cats="secondary" data-edu-search="unzad national high school brgy. unzad public high school">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#0369a1;background:#e0f2fe;"><i class="bi bi-bank2" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#0369a1;background:#e0f2fe;">Public High School</span>
+              </div>
+              <h3 class="edu-dir-title">Unzad National High School</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> Brgy. Unzad</div>
+            </article>
+            <article class="edu-dir-card" data-edu-cats="private" data-edu-search="saint anthony abbot academy macarthur hwy, poblacion private basic ed">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#6d285f;background:#fdf2f8;"><i class="bi bi-award-fill" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#6d285f;background:#fdf2f8;">Private Basic Ed</span>
+              </div>
+              <h3 class="edu-dir-title">Saint Anthony Abbot Academy</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> MacArthur Hwy, Poblacion</div>
+            </article>
+            <article class="edu-dir-card" data-edu-cats="private" data-edu-search="feliz academy, inc. brgy. san blas · elem to shs private basic ed">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#6d285f;background:#fdf2f8;"><i class="bi bi-award-fill" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#6d285f;background:#fdf2f8;">Private Basic Ed</span>
+              </div>
+              <h3 class="edu-dir-title">Feliz Academy, Inc.</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> Brgy. San Blas · Elem to SHS</div>
+            </article>
+            <article class="edu-dir-card" data-edu-cats="private" data-edu-search="palm springs montessori integrated school, inc. brgy. barraca private basic ed">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#6d285f;background:#fdf2f8;"><i class="bi bi-award-fill" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#6d285f;background:#fdf2f8;">Private Basic Ed</span>
+              </div>
+              <h3 class="edu-dir-title">Palm Springs Montessori Integrated School, Inc.</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> Brgy. Barraca</div>
+            </article>
+            <article class="edu-dir-card" data-edu-cats="private" data-edu-search="king&#x27;s kid christian school brgy. puelay private basic ed">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#6d285f;background:#fdf2f8;"><i class="bi bi-award-fill" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#6d285f;background:#fdf2f8;">Private Basic Ed</span>
+              </div>
+              <h3 class="edu-dir-title">King&#x27;s Kid Christian School</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> Brgy. Puelay</div>
+            </article>
+            <article class="edu-dir-card" data-edu-cats="private" data-edu-search="bible methodist christian academy, inc. brgy. caramutan private basic ed">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#6d285f;background:#fdf2f8;"><i class="bi bi-award-fill" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#6d285f;background:#fdf2f8;">Private Basic Ed</span>
+              </div>
+              <h3 class="edu-dir-title">Bible Methodist Christian Academy, Inc.</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> Brgy. Caramutan</div>
+            </article>
+            <article class="edu-dir-card" data-edu-cats="private" data-edu-search="the united methodist learning center brgy. puelay private basic ed">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#6d285f;background:#fdf2f8;"><i class="bi bi-award-fill" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#6d285f;background:#fdf2f8;">Private Basic Ed</span>
+              </div>
+              <h3 class="edu-dir-title">The United Methodist Learning Center</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> Brgy. Puelay</div>
+            </article>
+            <article class="edu-dir-card" data-edu-cats="private" data-edu-search="excel technical and educational school of villasis, inc. san lorenzo, villasis private tech / secondary">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#6d285f;background:#fdf2f8;"><i class="bi bi-award-fill" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#6d285f;background:#fdf2f8;">Private Tech / Secondary</span>
+              </div>
+              <h3 class="edu-dir-title">Excel Technical and Educational School of Villasis, Inc.</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> San Lorenzo, Villasis</div>
+            </article>
+            <article class="edu-dir-card" data-edu-cats="private" data-edu-search="st. paschal catholic school, inc. villasis, pangasinan private basic ed">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#6d285f;background:#fdf2f8;"><i class="bi bi-award-fill" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#6d285f;background:#fdf2f8;">Private Basic Ed</span>
+              </div>
+              <h3 class="edu-dir-title">St. Paschal Catholic School, Inc.</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> Villasis, Pangasinan</div>
+            </article>
+            <article class="edu-dir-card" data-edu-cats="college" data-edu-search="nj valdez colleges foundation (njvcf) brgy. bacag · ched hei &amp; tech-voc college &amp; tech-voc">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#b45309;background:#fef3c7;"><i class="bi bi-mortarboard-fill" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#b45309;background:#fef3c7;">College &amp; Tech-Voc</span>
+              </div>
+              <h3 class="edu-dir-title">NJ Valdez Colleges Foundation (NJVCF)</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> Brgy. Bacag · CHED HEI &amp; Tech-Voc</div>
+            </article>
+            <article class="edu-dir-card" data-edu-cats="college" data-edu-search="access villasis pangasinan computer &amp; technical colleges, inc. san patricio st., san lorenzo college &amp; tech-voc">
+              <div class="edu-dir-card-top">
+                <span class="edu-dir-ico" style="color:#b45309;background:#fef3c7;"><i class="bi bi-mortarboard-fill" aria-hidden="true"></i></span>
+                <span class="edu-dir-badge" style="color:#b45309;background:#fef3c7;">College &amp; Tech-Voc</span>
+              </div>
+              <h3 class="edu-dir-title">Access Villasis Pangasinan Computer &amp; Technical Colleges, Inc.</h3>
+              <div class="edu-dir-loc"><i class="bi bi-geo-alt" aria-hidden="true"></i> San Patricio St., San Lorenzo</div>
+            </article>
           </div>
+          <p id="edu-dir-empty" class="bhs-empty-msg" hidden>No matching school found in Villasis.</p>
 
-          <!-- Private Basic Education Schools -->
-          <div class="edu-category">
-            <button type="button" class="edu-category-header" aria-expanded="false">
-              <span
-                ><i class="bi bi-award"></i>
-                <span>Private Basic Education Schools</span></span
-              >
-              <span class="edu-category-count">8 Schools</span>
-            </button>
-            <div class="edu-category-content" hidden>
-              <div class="edu-school-grid">
-                <div class="edu-school-item"><span class="edu-school-name">Saint Anthony Abbot Academy (MacArthur Hwy, Poblacion)</span></div>
-                <div class="edu-school-item"><span class="edu-school-name">Feliz Academy, Inc. — Elementary to SHS (Brgy. San Blas)</span></div>
-                <div class="edu-school-item"><span class="edu-school-name">Palm Springs Montessori Integrated School, Inc. (Brgy. Barraca)</span></div>
-                <div class="edu-school-item"><span class="edu-school-name">King&#39;s Kid Christian School (Brgy. Puelay)</span></div>
-                <div class="edu-school-item"><span class="edu-school-name">Bible Methodist Christian Academy, Inc. (Brgy. Caramutan)</span></div>
-                <div class="edu-school-item"><span class="edu-school-name">The United Methodist Learning Center (Brgy. Puelay)</span></div>
-                <div class="edu-school-item"><span class="edu-school-name">Excel Technical and Educational School of Villasis, Inc. (San Lorenzo)</span></div>
-                <div class="edu-school-item"><span class="edu-school-name">St. Paschal Catholic School, Inc. (Villasis)</span></div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Higher Educational & Nearby Institutions -->
-          <div class="edu-category">
-            <button type="button" class="edu-category-header" aria-expanded="false">
-              <span
-                ><i class="bi bi-mortarboard-fill"></i>
-                <span data-i18n="edu-higher-educational-institutions"
-                  >Colleges, Tech-Voc &amp; Regional Higher Education</span
-                ></span
-              >
-              <span class="edu-category-count">Local &amp; Nearby</span>
-            </button>
-            <div class="edu-category-content" hidden>
-              <div class="edu-school-grid">
-                <div class="edu-school-item"><span class="edu-school-name">NJ Valdez Colleges Foundation (NJVCF) — Brgy. Bacag, Villasis (CHED-listed HEI &amp; Tech-Voc)</span></div>
-                <div class="edu-school-item"><span class="edu-school-name">Access Villasis Pangasinan Computer and Technical Colleges, Inc. (San Lorenzo, Villasis)</span></div>
-                <div class="edu-school-item"><span class="edu-school-name">Pangasinan State University (PSU) — Nearby Urdaneta &amp; Asingan Campuses</span></div>
-                <div class="edu-school-item"><span class="edu-school-name">Urdaneta City University — Nearby Regional HEI</span></div>
-                <div class="edu-school-item"><span class="edu-school-name">TESDA Pangasinan Accredited Training Centers</span></div>
-              </div>
+          <div class="edu-regional-note">
+            <i class="bi bi-mortarboard-fill" aria-hidden="true"></i>
+            <div>
+              <strong>Nearby Regional Higher Education &amp; Training:</strong>
+              Villasis students also access <strong>Pangasinan State University (PSU)</strong> (Urdaneta &amp; Asingan campuses), <strong>Urdaneta City University</strong>, and <strong>TESDA Pangasinan Accredited Training Centers</strong>.
             </div>
           </div>
         </div>
+        <script>
+          (function () {
+            var pills = document.querySelectorAll('[data-edu-filter]');
+            var input = document.getElementById('edu-search-input');
+            var cards = document.querySelectorAll('#edu-dir-grid .edu-dir-card');
+            var empty = document.getElementById('edu-dir-empty');
+            var activeCat = 'all';
+
+            function applyEduFilter() {
+              var q = (input && input.value ? input.value : '').trim().toLowerCase();
+              var shown = 0;
+              cards.forEach(function (card) {
+                var cats = (card.getAttribute('data-edu-cats') || '').split(' ');
+                var matchCat = activeCat === 'all' || cats.indexOf(activeCat) !== -1;
+                var matchQ = !q || (card.getAttribute('data-edu-search') || '').indexOf(q) !== -1;
+                var visible = matchCat && matchQ;
+                card.hidden = !visible;
+                if (visible) shown++;
+              });
+              if (empty) empty.hidden = shown > 0;
+            }
+
+            pills.forEach(function (btn) {
+              btn.addEventListener('click', function () {
+                activeCat = btn.getAttribute('data-edu-filter') || 'all';
+                pills.forEach(function (p) {
+                  var on = p === btn;
+                  p.classList.toggle('is-active', on);
+                  p.setAttribute('aria-selected', String(on));
+                });
+                applyEduFilter();
+              });
+            });
+            if (input) input.addEventListener('input', applyEduFilter);
+          })();
+        </script>
       </section>
 
       <!-- Abakada Education Tools CTA -->
