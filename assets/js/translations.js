@@ -264,7 +264,7 @@ const translations = {
     'health-section-hospitals': 'Hospitals in Villasis',
     'health-section-mho': 'Municipal Health Office',
     'health-section-bhs': 'Barangay Health Stations',
-    'health-bhs-subtitle': '22 Barangay Health Stations/Centers serving all barangays of Villasis',
+    'health-bhs-subtitle': 'Villasis Rural Health Unit (RHU I) & Barangay Health Stations serving all 21 barangays of Villasis',
     'health-mho-title': 'Villasis Municipal Health Office',
     'health-mho-desc':
       'The Municipal Health Office provides primary healthcare services including a lying-in facility and laboratory services. It serves as the main public health center for the municipality.',
@@ -6704,7 +6704,7 @@ const translations = {
     'health-section-mho': 'Opisina ng Kalusugan ng Munisipalidad',
     'health-section-bhs': 'Mga Barangay Health Station',
     'health-bhs-subtitle':
-      '22 Barangay Health Stations/Centers na naglilingkod sa lahat ng barangay ng Villasis',
+      'Villasis Rural Health Unit (RHU I) at mga Barangay Health Station na naglilingkod sa lahat ng 21 barangay ng Villasis',
     'health-mho-title': 'Opisina ng Kalusugan ng Munisipalidad ng Villasis',
     'health-mho-desc':
       'Ang Municipal Health Office ay nagbibigay ng pangunahing serbisyo sa kalusugan kabilang ang lying-in facility at laboratory services. Ito ang pangunahing public health center ng munisipalidad.',
@@ -13179,7 +13179,7 @@ const translations = {
     'health-section-mho': 'Opisina ti Salun-at ti Munisipalidad',
     'health-section-bhs': 'Dagiti Barangay Health Station',
     'health-bhs-subtitle':
-      '22 a Barangay Health Stations/Centers a mangserserbisio iti amin a barangay ti Villasis',
+      'Villasis Rural Health Unit (RHU I) ken dagiti Barangay Health Station a mangserserbisio iti amin a 21 a barangay ti Villasis',
     'health-mho-title': 'Opisina ti Salun-at ti Munisipalidad ti Villasis',
     'health-mho-desc':
       'Ti Municipal Health Office ket mangted ti kangrunaan a serbisio ti salun-at a mairaman ti lying-in facility ken serbisio ti laboratorio. Daytoy ti kangrunaan a public health center ti munisipalidad.',

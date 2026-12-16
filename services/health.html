@@ -528,36 +528,298 @@
       </section>
 
       <!-- Barangay Health Stations -->
-      <section class="section section-compact">
+      <section class="section section-compact" id="bhs-directory">
         <div class="container">
           <h2 class="section-title">
             <i class="bi bi-plus-circle"></i>
             <span data-i18n="health-section-bhs">Barangay Health Stations</span>
           </h2>
           <p class="section-subtitle" data-i18n="health-bhs-subtitle">
-            Barangay Health Stations &amp; Rural Health Unit serving all 21 barangays of Villasis
+            Villasis Rural Health Unit (RHU I) &amp; Barangay Health Stations serving all 21 barangays of Villasis
           </p>
-          <div class="health-bhs-grid">
-            <div class="health-bhs-item"><span>Villasis Rural Health Unit (RHU) — (075) 632-2099</span></div>
-            <div class="health-bhs-item"><span>Amamperez BHS</span></div>
-            <div class="health-bhs-item"><span>Bacag BHS</span></div>
-            <div class="health-bhs-item"><span>Barangobong BHS</span></div>
-            <div class="health-bhs-item"><span>Barraca BHS</span></div>
-            <div class="health-bhs-item"><span>Capulaan BHS</span></div>
-            <div class="health-bhs-item"><span>Caramutan BHS</span></div>
-            <div class="health-bhs-item"><span>La Paz BHS</span></div>
-            <div class="health-bhs-item"><span>Labit BHS</span></div>
-            <div class="health-bhs-item"><span>Lipay BHS</span></div>
-            <div class="health-bhs-item"><span>Lomboy BHS</span></div>
-            <div class="health-bhs-item"><span>Piaz (Poblacion) BHS</span></div>
-            <div class="health-bhs-item"><span>Puelay BHS</span></div>
-            <div class="health-bhs-item"><span>San Blas BHS</span></div>
-            <div class="health-bhs-item"><span>San Nicolas BHS</span></div>
-            <div class="health-bhs-item"><span>Tombod BHS</span></div>
-            <div class="health-bhs-item"><span>Unzad BHS</span></div>
-            <div class="health-bhs-item"><span>Poblacion Zones I–V RHU</span></div>
+
+          <!-- Featured RHU I Primary Hub -->
+          <div class="bhs-rhu-banner">
+            <div class="bhs-rhu-info">
+              <div class="bhs-rhu-badge">
+                <i class="bi bi-patch-check-fill" aria-hidden="true"></i>
+                Primary Municipal Hub · DOH000000000002199
+              </div>
+              <h3>Villasis Rural Health Unit (RHU I) &amp; Birthing Facility</h3>
+              <p>Zone I, Poblacion, Villasis · PhilHealth-accredited Outpatient, Maternal Care (MCP), Immunization &amp; TB-DOTS</p>
+            </div>
+            <div class="bhs-rhu-actions">
+              <a href="tel:0756322099" class="bhs-rhu-btn bhs-rhu-btn--primary">
+                <i class="bi bi-telephone-fill" aria-hidden="true"></i> (075) 632-2099
+              </a>
+              <a href="https://www.google.com/maps/dir/?api=1&destination=15.9017,120.5876" target="_blank" rel="noopener noreferrer" class="bhs-rhu-btn bhs-rhu-btn--ghost">
+                <i class="bi bi-sign-turn-right-fill" aria-hidden="true"></i> Directions
+              </a>
+            </div>
           </div>
+
+          <!-- Search & Zone Filter Toolbar -->
+          <div class="bhs-toolbar">
+            <div class="bhs-filter-pills" role="tablist" aria-label="Filter Barangay Health Stations by area">
+              <button type="button" class="bhs-pill is-active" data-bhs-filter="all" role="tab" aria-selected="true">All (21 Barangays)</button>
+              <button type="button" class="bhs-pill" data-bhs-filter="rural" role="tab" aria-selected="false">Rural BHS (15)</button>
+              <button type="button" class="bhs-pill" data-bhs-filter="poblacion" role="tab" aria-selected="false">Poblacion Zones (6)</button>
+            </div>
+            <div class="bhs-search-wrap">
+              <i class="bi bi-search" aria-hidden="true"></i>
+              <input type="search" id="bhs-search-input" placeholder="Search barangay health station..." aria-label="Search barangay health station" />
+            </div>
+          </div>
+
+          <div class="bhs-cards-grid" id="bhs-cards-grid">
+            <div class="bhs-card" data-bhs-zone="rural" data-bhs-name="amamperez">
+              <div class="bhs-card-ico"><i class="bi bi-heart-pulse-fill" aria-hidden="true"></i></div>
+              <div class="bhs-card-body">
+                <h4>Amamperez BHS</h4>
+                <span class="bhs-card-tag">Rural BHS</span>
+              </div>
+              <a href="https://www.google.com/maps/dir/?api=1&destination=15.871885,120.534026" target="_blank" rel="noopener noreferrer" class="bhs-card-map" aria-label="Get directions to Amamperez">
+                <i class="bi bi-geo-alt-fill" aria-hidden="true"></i> Map
+              </a>
+            </div>
+            <div class="bhs-card" data-bhs-zone="rural" data-bhs-name="bacag">
+              <div class="bhs-card-ico"><i class="bi bi-heart-pulse-fill" aria-hidden="true"></i></div>
+              <div class="bhs-card-body">
+                <h4>Bacag BHS</h4>
+                <span class="bhs-card-tag">Rural BHS</span>
+              </div>
+              <a href="https://www.google.com/maps/dir/?api=1&destination=15.927419,120.582411" target="_blank" rel="noopener noreferrer" class="bhs-card-map" aria-label="Get directions to Bacag">
+                <i class="bi bi-geo-alt-fill" aria-hidden="true"></i> Map
+              </a>
+            </div>
+            <div class="bhs-card" data-bhs-zone="rural" data-bhs-name="barangobong">
+              <div class="bhs-card-ico"><i class="bi bi-heart-pulse-fill" aria-hidden="true"></i></div>
+              <div class="bhs-card-body">
+                <h4>Barangobong BHS</h4>
+                <span class="bhs-card-tag">Rural BHS</span>
+              </div>
+              <a href="https://www.google.com/maps/dir/?api=1&destination=15.884573,120.563055" target="_blank" rel="noopener noreferrer" class="bhs-card-map" aria-label="Get directions to Barangobong">
+                <i class="bi bi-geo-alt-fill" aria-hidden="true"></i> Map
+              </a>
+            </div>
+            <div class="bhs-card" data-bhs-zone="rural" data-bhs-name="barraca">
+              <div class="bhs-card-ico"><i class="bi bi-heart-pulse-fill" aria-hidden="true"></i></div>
+              <div class="bhs-card-body">
+                <h4>Barraca BHS</h4>
+                <span class="bhs-card-tag">Rural BHS</span>
+              </div>
+              <a href="https://www.google.com/maps/dir/?api=1&destination=15.906586,120.569998" target="_blank" rel="noopener noreferrer" class="bhs-card-map" aria-label="Get directions to Barraca">
+                <i class="bi bi-geo-alt-fill" aria-hidden="true"></i> Map
+              </a>
+            </div>
+            <div class="bhs-card" data-bhs-zone="rural" data-bhs-name="capulaan">
+              <div class="bhs-card-ico"><i class="bi bi-heart-pulse-fill" aria-hidden="true"></i></div>
+              <div class="bhs-card-body">
+                <h4>Capulaan BHS</h4>
+                <span class="bhs-card-tag">Rural BHS</span>
+              </div>
+              <a href="https://www.google.com/maps/dir/?api=1&destination=15.896226,120.535787" target="_blank" rel="noopener noreferrer" class="bhs-card-map" aria-label="Get directions to Capulaan">
+                <i class="bi bi-geo-alt-fill" aria-hidden="true"></i> Map
+              </a>
+            </div>
+            <div class="bhs-card" data-bhs-zone="rural" data-bhs-name="caramutan">
+              <div class="bhs-card-ico"><i class="bi bi-heart-pulse-fill" aria-hidden="true"></i></div>
+              <div class="bhs-card-body">
+                <h4>Caramutan BHS</h4>
+                <span class="bhs-card-tag">Rural BHS</span>
+              </div>
+              <a href="https://www.google.com/maps/dir/?api=1&destination=15.919744,120.612316" target="_blank" rel="noopener noreferrer" class="bhs-card-map" aria-label="Get directions to Caramutan">
+                <i class="bi bi-geo-alt-fill" aria-hidden="true"></i> Map
+              </a>
+            </div>
+            <div class="bhs-card" data-bhs-zone="rural" data-bhs-name="la paz">
+              <div class="bhs-card-ico"><i class="bi bi-heart-pulse-fill" aria-hidden="true"></i></div>
+              <div class="bhs-card-body">
+                <h4>La Paz BHS</h4>
+                <span class="bhs-card-tag">Rural BHS</span>
+              </div>
+              <a href="https://www.google.com/maps/dir/?api=1&destination=15.928253,120.516708" target="_blank" rel="noopener noreferrer" class="bhs-card-map" aria-label="Get directions to La Paz">
+                <i class="bi bi-geo-alt-fill" aria-hidden="true"></i> Map
+              </a>
+            </div>
+            <div class="bhs-card" data-bhs-zone="rural" data-bhs-name="labit">
+              <div class="bhs-card-ico"><i class="bi bi-heart-pulse-fill" aria-hidden="true"></i></div>
+              <div class="bhs-card-body">
+                <h4>Labit BHS</h4>
+                <span class="bhs-card-tag">Rural BHS</span>
+              </div>
+              <a href="https://www.google.com/maps/dir/?api=1&destination=15.930221,120.54232" target="_blank" rel="noopener noreferrer" class="bhs-card-map" aria-label="Get directions to Labit">
+                <i class="bi bi-geo-alt-fill" aria-hidden="true"></i> Map
+              </a>
+            </div>
+            <div class="bhs-card" data-bhs-zone="rural" data-bhs-name="lipay">
+              <div class="bhs-card-ico"><i class="bi bi-heart-pulse-fill" aria-hidden="true"></i></div>
+              <div class="bhs-card-body">
+                <h4>Lipay BHS</h4>
+                <span class="bhs-card-tag">Rural BHS</span>
+              </div>
+              <a href="https://www.google.com/maps/dir/?api=1&destination=15.899452,120.60505" target="_blank" rel="noopener noreferrer" class="bhs-card-map" aria-label="Get directions to Lipay">
+                <i class="bi bi-geo-alt-fill" aria-hidden="true"></i> Map
+              </a>
+            </div>
+            <div class="bhs-card" data-bhs-zone="rural" data-bhs-name="lomboy">
+              <div class="bhs-card-ico"><i class="bi bi-heart-pulse-fill" aria-hidden="true"></i></div>
+              <div class="bhs-card-body">
+                <h4>Lomboy BHS</h4>
+                <span class="bhs-card-tag">Rural BHS</span>
+              </div>
+              <a href="https://www.google.com/maps/dir/?api=1&destination=15.916577,120.596107" target="_blank" rel="noopener noreferrer" class="bhs-card-map" aria-label="Get directions to Lomboy">
+                <i class="bi bi-geo-alt-fill" aria-hidden="true"></i> Map
+              </a>
+            </div>
+            <div class="bhs-card" data-bhs-zone="rural" data-bhs-name="puelay">
+              <div class="bhs-card-ico"><i class="bi bi-heart-pulse-fill" aria-hidden="true"></i></div>
+              <div class="bhs-card-body">
+                <h4>Puelay BHS</h4>
+                <span class="bhs-card-tag">Rural BHS</span>
+              </div>
+              <a href="https://www.google.com/maps/dir/?api=1&destination=15.889464,120.586449" target="_blank" rel="noopener noreferrer" class="bhs-card-map" aria-label="Get directions to Puelay">
+                <i class="bi bi-geo-alt-fill" aria-hidden="true"></i> Map
+              </a>
+            </div>
+            <div class="bhs-card" data-bhs-zone="rural" data-bhs-name="san blas">
+              <div class="bhs-card-ico"><i class="bi bi-heart-pulse-fill" aria-hidden="true"></i></div>
+              <div class="bhs-card-body">
+                <h4>San Blas BHS</h4>
+                <span class="bhs-card-tag">Rural BHS</span>
+              </div>
+              <a href="https://www.google.com/maps/dir/?api=1&destination=15.907588,120.600261" target="_blank" rel="noopener noreferrer" class="bhs-card-map" aria-label="Get directions to San Blas">
+                <i class="bi bi-geo-alt-fill" aria-hidden="true"></i> Map
+              </a>
+            </div>
+            <div class="bhs-card" data-bhs-zone="rural" data-bhs-name="san nicolas">
+              <div class="bhs-card-ico"><i class="bi bi-heart-pulse-fill" aria-hidden="true"></i></div>
+              <div class="bhs-card-body">
+                <h4>San Nicolas BHS</h4>
+                <span class="bhs-card-tag">Rural BHS</span>
+              </div>
+              <a href="https://www.google.com/maps/dir/?api=1&destination=15.911537,120.586244" target="_blank" rel="noopener noreferrer" class="bhs-card-map" aria-label="Get directions to San Nicolas">
+                <i class="bi bi-geo-alt-fill" aria-hidden="true"></i> Map
+              </a>
+            </div>
+            <div class="bhs-card" data-bhs-zone="rural" data-bhs-name="tombod">
+              <div class="bhs-card-ico"><i class="bi bi-heart-pulse-fill" aria-hidden="true"></i></div>
+              <div class="bhs-card-body">
+                <h4>Tombod BHS</h4>
+                <span class="bhs-card-tag">Rural BHS</span>
+              </div>
+              <a href="https://www.google.com/maps/dir/?api=1&destination=15.92632,120.560792" target="_blank" rel="noopener noreferrer" class="bhs-card-map" aria-label="Get directions to Tombod">
+                <i class="bi bi-geo-alt-fill" aria-hidden="true"></i> Map
+              </a>
+            </div>
+            <div class="bhs-card" data-bhs-zone="rural" data-bhs-name="unzad">
+              <div class="bhs-card-ico"><i class="bi bi-heart-pulse-fill" aria-hidden="true"></i></div>
+              <div class="bhs-card-body">
+                <h4>Unzad BHS</h4>
+                <span class="bhs-card-tag">Rural BHS</span>
+              </div>
+              <a href="https://www.google.com/maps/dir/?api=1&destination=15.914311,120.539948" target="_blank" rel="noopener noreferrer" class="bhs-card-map" aria-label="Get directions to Unzad">
+                <i class="bi bi-geo-alt-fill" aria-hidden="true"></i> Map
+              </a>
+            </div>
+            <div class="bhs-card" data-bhs-zone="poblacion" data-bhs-name="piaz (poblacion)">
+              <div class="bhs-card-ico"><i class="bi bi-building-check" aria-hidden="true"></i></div>
+              <div class="bhs-card-body">
+                <h4>Piaz (Poblacion)</h4>
+                <span class="bhs-card-tag">Poblacion · RHU I Hub</span>
+              </div>
+              <a href="https://www.google.com/maps/dir/?api=1&destination=15.932076,120.61623" target="_blank" rel="noopener noreferrer" class="bhs-card-map" aria-label="Get directions to Piaz (Poblacion)">
+                <i class="bi bi-geo-alt-fill" aria-hidden="true"></i> Map
+              </a>
+            </div>
+            <div class="bhs-card" data-bhs-zone="poblacion" data-bhs-name="zone i (poblacion)">
+              <div class="bhs-card-ico"><i class="bi bi-building-check" aria-hidden="true"></i></div>
+              <div class="bhs-card-body">
+                <h4>Zone I (Poblacion)</h4>
+                <span class="bhs-card-tag">Poblacion · RHU I Hub</span>
+              </div>
+              <a href="https://www.google.com/maps/dir/?api=1&destination=15.901156,120.590792" target="_blank" rel="noopener noreferrer" class="bhs-card-map" aria-label="Get directions to Zone I (Poblacion)">
+                <i class="bi bi-geo-alt-fill" aria-hidden="true"></i> Map
+              </a>
+            </div>
+            <div class="bhs-card" data-bhs-zone="poblacion" data-bhs-name="zone ii (poblacion)">
+              <div class="bhs-card-ico"><i class="bi bi-building-check" aria-hidden="true"></i></div>
+              <div class="bhs-card-body">
+                <h4>Zone II (Poblacion)</h4>
+                <span class="bhs-card-tag">Poblacion · RHU I Hub</span>
+              </div>
+              <a href="https://www.google.com/maps/dir/?api=1&destination=15.895167,120.581436" target="_blank" rel="noopener noreferrer" class="bhs-card-map" aria-label="Get directions to Zone II (Poblacion)">
+                <i class="bi bi-geo-alt-fill" aria-hidden="true"></i> Map
+              </a>
+            </div>
+            <div class="bhs-card" data-bhs-zone="poblacion" data-bhs-name="zone iii (poblacion)">
+              <div class="bhs-card-ico"><i class="bi bi-building-check" aria-hidden="true"></i></div>
+              <div class="bhs-card-body">
+                <h4>Zone III (Poblacion)</h4>
+                <span class="bhs-card-tag">Poblacion · RHU I Hub</span>
+              </div>
+              <a href="https://www.google.com/maps/dir/?api=1&destination=15.898537,120.578737" target="_blank" rel="noopener noreferrer" class="bhs-card-map" aria-label="Get directions to Zone III (Poblacion)">
+                <i class="bi bi-geo-alt-fill" aria-hidden="true"></i> Map
+              </a>
+            </div>
+            <div class="bhs-card" data-bhs-zone="poblacion" data-bhs-name="zone iv (poblacion)">
+              <div class="bhs-card-ico"><i class="bi bi-building-check" aria-hidden="true"></i></div>
+              <div class="bhs-card-body">
+                <h4>Zone IV (Poblacion)</h4>
+                <span class="bhs-card-tag">Poblacion · RHU I Hub</span>
+              </div>
+              <a href="https://www.google.com/maps/dir/?api=1&destination=15.903009,120.583189" target="_blank" rel="noopener noreferrer" class="bhs-card-map" aria-label="Get directions to Zone IV (Poblacion)">
+                <i class="bi bi-geo-alt-fill" aria-hidden="true"></i> Map
+              </a>
+            </div>
+            <div class="bhs-card" data-bhs-zone="poblacion" data-bhs-name="zone v (poblacion)">
+              <div class="bhs-card-ico"><i class="bi bi-building-check" aria-hidden="true"></i></div>
+              <div class="bhs-card-body">
+                <h4>Zone V (Poblacion)</h4>
+                <span class="bhs-card-tag">Poblacion · RHU I Hub</span>
+              </div>
+              <a href="https://www.google.com/maps/dir/?api=1&destination=15.905607,120.589013" target="_blank" rel="noopener noreferrer" class="bhs-card-map" aria-label="Get directions to Zone V (Poblacion)">
+                <i class="bi bi-geo-alt-fill" aria-hidden="true"></i> Map
+              </a>
+            </div>
+          </div>
+          <p id="bhs-empty-msg" class="bhs-empty-msg" hidden>No matching Barangay Health Station found.</p>
         </div>
+        <script>
+          (function () {
+            var pills = document.querySelectorAll('[data-bhs-filter]');
+            var input = document.getElementById('bhs-search-input');
+            var cards = document.querySelectorAll('#bhs-cards-grid .bhs-card');
+            var empty = document.getElementById('bhs-empty-msg');
+            var activeZone = 'all';
+
+            function applyBhsFilter() {
+              var q = (input && input.value ? input.value : '').trim().toLowerCase();
+              var shown = 0;
+              cards.forEach(function (card) {
+                var matchZone = activeZone === 'all' || card.getAttribute('data-bhs-zone') === activeZone;
+                var matchQ = !q || (card.getAttribute('data-bhs-name') || '').indexOf(q) !== -1;
+                var visible = matchZone && matchQ;
+                card.hidden = !visible;
+                if (visible) shown++;
+              });
+              if (empty) empty.hidden = shown > 0;
+            }
+
+            pills.forEach(function (btn) {
+              btn.addEventListener('click', function () {
+                activeZone = btn.getAttribute('data-bhs-filter') || 'all';
+                pills.forEach(function (p) {
+                  var on = p === btn;
+                  p.classList.toggle('is-active', on);
+                  p.setAttribute('aria-selected', String(on));
+                });
+                applyBhsFilter();
+              });
+            });
+            if (input) input.addEventListener('input', applyBhsFilter);
+          })();
+        </script>
       </section>
 
       <!-- HIV Care Philippines CTA -->
