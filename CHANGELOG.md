@@ -4,6 +4,8 @@ All notable changes to the BetterVillasis.org portal are documented in this file
 
 ## [Unreleased]
 
+- **Fixed Business Tax Estimator Card UI on `/services/business`** (`services/business.html`, `sw.js` `bettervillasis-v22`): aligned the **Business Tax Estimator (RA 7160)** `.online-service-card` markup with its sibling cards (`<h4>` heading, `.online-service-office` metadata row, and right-aligned icon-only `.online-service-link` arrow outside `.online-service-content`) to eliminate the oversized title and overlapping `Open Estimator` button box; bumped `sw.js` to `bettervillasis-v22`.
+
 - **About Page 4th Real Landmark Card (`Villasis Park`) & Metadata Cleanup** (`about/index.html`, `tourism/index.html`, `sw.js` `bettervillasis-v21`): added the verified **Villasis Park** photo card (`villasis-park.png`) to complete the 4-card landmarks grid on `/about/`, cleaned up residual meta-tag wording in `about/index.html` and `tourism/index.html` (`Saint Anthony Abbot Parish Church`), and bumped `sw.js` to `bettervillasis-v21` to flush stale browser caches.
 
 - **Detailed Sub-Task Breakdown for Item 9 in `APPLY_TO_OTHERS_V1.md`** (`docs/rollout/APPLY_TO_OTHERS_V1.md`): expanded Item 9 into 4 commit-by-commit sub-tasks (`9.1` DPWH projects + status tagging/teardrop pins/legend, `9.2` scrollable project list + FIL/ILO status translations, `9.3` click highlighting for active card & pin + popup padding, `9.4` `/budget/#dpwh-projects` interactive map & `dpwh-projects.json` sync) with verbatim code blocks, CSS rules, and verification checklist.
