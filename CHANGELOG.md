@@ -4,6 +4,8 @@ All notable changes to the BetterVillasis.org portal are documented in this file
 
 ## [Unreleased]
 
+- **Complete 10-Item BetterGov Replication Plan** (`docs/rollout/APPLY_TO_OTHERS_V1.md`): expanded `APPLY_TO_OTHERS_V1.md` into a full itemized step-by-step playbook covering all 10 v1 revisions (municipality-aligned civic logo, dual-stack `serve.py` & `404.html`, PSA/NAMRIA boundaries, verified GIS POIs & sector audits, live GIS pin filtering & keyless basemaps, real landmark photos, framed leadership portraits, EN/FIL/ILO translation audit, DPWH status-tagged scrollable/highlighted map on `/` & `/budget/`, and release hygiene).
+
 - **Interactive 16-Project DPWH Map & Status Tagging on `/budget/`** (`budget/index.html`, `data/dpwh-projects.json`, `sw.js` `bettervillasis-v20`): upgraded the `#dpwh-projects` section on `budget/index.html` from a static 4-card grid to the full interactive split Leaflet DPWH map with scrollable 16-project status-tagged list, category filters, highlighted teardrop pins, and floating Status Legend; synced `data/dpwh-projects.json` with all 16 verified DPWH Pangasinan 3rd DEO Villasis contracts and bumped `sw.js` to `bettervillasis-v20`.
 
 - **DPWH Active Project Card & Map Pin Highlighting** (`assets/js/transparency-dashboard.js`, `assets/css/ui-enhancements.css`, `sw.js` `bettervillasis-v19`): selecting a DPWH project card or map pin now prominently highlights both the active card (emerald tint `#ecfdf5`, bold `#146c43` border, auto-scroll into view) and its corresponding map pin (`1.32×` scale, halo drop-shadow, `zIndexOffset: 1000`) while softly dimming non-selected pins (`opacity: 0.48`) and adding popup top-padding so popups never clip; bumped `sw.js` to `bettervillasis-v19`.
