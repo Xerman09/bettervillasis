@@ -4,6 +4,8 @@ All notable changes to the BetterVillasis.org portal are documented in this file
 
 ## [Unreleased]
 
+- **Restored Turn-by-Turn Directions on BHS Cards with Named Facility Destinations** (`services/health.html`, `sw.js` `bettervillasis-v26`): switched BHS card links from `maps/search/?api=1&query=` to `maps/dir/?api=1&destination=<Facility Name>` so clicking `Directions` launches live Google Maps turn-by-turn steps directly to the named Barangay Health Station or Villasis RHU I; bumped `sw.js` to `bettervillasis-v26`.
+
 - **Accurate Place-Search Map Links for Barangay Health Stations** (`services/health.html`, `sw.js` `bettervillasis-v25`): replaced approximate barangay polygon-centroid coordinates on the 21 BHS cards with accurate Google Maps place searches (`<Barangay> Barangay Health Station, Villasis, Pangasinan` for rural BHS and `Villasis Rural Health Unit, Poblacion, Villasis, Pangasinan` for Poblacion zones) so links resolve to real facilities instead of field centroids; bumped `sw.js` to `bettervillasis-v25`.
 
 - **Upgraded Barangay Health Stations Hub on `/services/health`** (`services/health.html`, `assets/css/ui-enhancements.css`, `assets/js/translations.js`, `sw.js` `bettervillasis-v24`): replaced the static gray 6-column BHS grid with a featured **Villasis RHU I & Birthing Facility** callout banner (`DOH000000000002199`, one-tap `(075) 632-2099` call & Google Maps directions), live search + zone filter pills (`All (21 Barangays)`, `Rural BHS (15)`, `Poblacion Zones (6)`), and a responsive 3-column card grid covering all 21 official Villasis barangays with verified PSA/NAMRIA map direction links; fixed stale `22 Barangay Health Stations` subtitle in `translations.js` (EN/FIL/ILO) and bumped `sw.js` to `bettervillasis-v24`.
