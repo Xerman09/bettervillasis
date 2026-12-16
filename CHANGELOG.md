@@ -4,6 +4,8 @@ All notable changes to the BetterVillasis.org portal are documented in this file
 
 ## [Unreleased]
 
+- **Balanced 2×2 Online Services Card Grid & Clean Alignment** (`assets/css/style.css`, `assets/js/translations.js`, `sw.js` `bettervillasis-v23`): switched `.online-services-grid` to a clean symmetrical 2-column grid (`repeat(2, minmax(0, 1fr))`, `1fr` on mobile) to eliminate orphan 4th cards on `/services/tax-payments` and `/services/business`; aligned icons, titles, and bottom `.online-service-office` metadata rows cleanly across cards (`align-items: flex-start`, hairline `1px solid #e2e8f0` border, `margin-top: auto`); replaced outdated `Filipizen` subtitle copy in `translations.js` (`tax-online-subtitle`, EN/FIL/ILO) and bumped `sw.js` to `bettervillasis-v23`.
+
 - **Fixed Business Tax Estimator Card UI on `/services/business`** (`services/business.html`, `sw.js` `bettervillasis-v22`): aligned the **Business Tax Estimator (RA 7160)** `.online-service-card` markup with its sibling cards (`<h4>` heading, `.online-service-office` metadata row, and right-aligned icon-only `.online-service-link` arrow outside `.online-service-content`) to eliminate the oversized title and overlapping `Open Estimator` button box; bumped `sw.js` to `bettervillasis-v22`.
 
 - **About Page 4th Real Landmark Card (`Villasis Park`) & Metadata Cleanup** (`about/index.html`, `tourism/index.html`, `sw.js` `bettervillasis-v21`): added the verified **Villasis Park** photo card (`villasis-park.png`) to complete the 4-card landmarks grid on `/about/`, cleaned up residual meta-tag wording in `about/index.html` and `tourism/index.html` (`Saint Anthony Abbot Parish Church`), and bumped `sw.js` to `bettervillasis-v21` to flush stale browser caches.
