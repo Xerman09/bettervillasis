@@ -2119,6 +2119,24 @@
   display: flex;
   flex-direction: column;
   gap: 8px;
+  max-height: 400px;
+  overflow-y: auto;
+  padding-right: 6px;
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
+}
+
+.dpwh-project-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.dpwh-project-list::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 999px;
+}
+
+.dpwh-project-list::-webkit-scrollbar-track {
+  background: transparent;
 }
 
 .dpwh-project-card {
