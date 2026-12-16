@@ -4,28 +4,180 @@
   "municipality": "Villasis, Pangasinan",
   "projects": [
     {
+      "contractId": "25AI0072",
+      "title": "Construction of Road, Villasis, Pangasinan",
+      "category": "Roadways",
+      "status": "Ongoing",
+      "amount": "₱32,818,783.49",
+      "location": "Villasis Corridor · DPWH Pangasinan 3rd DEO",
+      "lat": 15.9065,
+      "lon": 120.581,
+      "url": "https://www.dpwh.gov.ph/dpwh/search/node/25AI0072"
+    },
+    {
+      "contractId": "25AI0074",
+      "title": "Rehabilitation / Improvement of Roads along Villasis, Pangasinan",
+      "category": "Roadways",
+      "status": "Ongoing",
+      "amount": "Verified via DPWH Portal",
+      "location": "Poblacion – MacArthur Hwy · Jojean Construction",
+      "lat": 15.9035,
+      "lon": 120.5872,
+      "url": "https://www.dpwh.gov.ph/dpwh/search/node/25AI0074"
+    },
+    {
+      "contractId": "25AI0122",
+      "title": "Construction of Multi-Purpose Building, Brgy. San Nicolas, Villasis",
+      "category": "Buildings",
+      "status": "Not Yet Started",
+      "amount": "₱7,201,504.72",
+      "location": "Brgy. San Nicolas, Villasis · Z-5 Construction, Inc.",
+      "lat": 15.911537,
+      "lon": 120.586244,
+      "url": "https://www.dpwh.gov.ph/dpwh/search/node/25AI0122"
+    },
+    {
+      "contractId": "25AI0190",
+      "title": "Construction of 2-Storey 6-Classroom School Building, Unzad Elementary School",
+      "category": "Buildings",
+      "status": "Ongoing",
+      "amount": "Verified via DPWH Portal",
+      "location": "Unzad Elementary School, Brgy. Unzad · DPWH 3rd DEO",
+      "lat": 15.91798,
+      "lon": 120.539984,
+      "url": "https://www.dpwh.gov.ph/dpwh/search/node/25AI0190"
+    },
+    {
       "contractId": "24AI0078",
       "title": "Improvement of Road, Villasis, Pangasinan",
       "category": "Roadways",
+      "status": "Completed",
       "amount": "₱19,305,948.43",
+      "location": "Poblacion, Villasis · Z-5 Construction, Inc.",
       "lat": 15.9015,
-      "lon": 120.5883
+      "lon": 120.5883,
+      "url": "https://www.dpwh.gov.ph/dpwh/search/node/24AI0078"
+    },
+    {
+      "contractId": "24AI0051",
+      "title": "Construction of Multi-Purpose Building (Senior Citizen), Poblacion, Villasis",
+      "category": "Buildings",
+      "status": "Ongoing",
+      "amount": "₱14,828,355.00",
+      "location": "Poblacion Zone I, Villasis · Jojean Construction",
+      "lat": 15.9019,
+      "lon": 120.5878,
+      "url": "https://www.dpwh.gov.ph/dpwh/search/node/24AI0051"
+    },
+    {
+      "contractId": "24AI0212",
+      "title": "Construction of Multi-Purpose Building, Lipay Elementary School",
+      "category": "Buildings",
+      "status": "Completed",
+      "amount": "₱4,891,765.23",
+      "location": "Brgy. Lipay, Villasis · R.A. Matias Construction",
+      "lat": 15.900177,
+      "lon": 120.605364,
+      "url": "https://www.dpwh.gov.ph/dpwh/search/node/24AI0212"
+    },
+    {
+      "contractId": "24AI0220",
+      "title": "Construction of Multi-Purpose Building, Amamperez Agro-Industrial High School",
+      "category": "Buildings",
+      "status": "Completed",
+      "amount": "₱4,892,023.20",
+      "location": "Brgy. Amamperez, Villasis · R.A. Matias Construction",
+      "lat": 15.870994,
+      "lon": 120.537678,
+      "url": "https://www.dpwh.gov.ph/dpwh/search/node/24AI0220"
+    },
+    {
+      "contractId": "24AI0163",
+      "title": "Concreting of Brgy. La Paz Farm-to-Market Road, Villasis",
+      "category": "Roadways",
+      "status": "Verify on DPWH",
+      "amount": "Verified via DPWH Portal",
+      "location": "Brgy. La Paz, Villasis · DPWH Pangasinan 3rd DEO",
+      "lat": 15.928253,
+      "lon": 120.516708,
+      "url": "https://www.dpwh.gov.ph/dpwh/search/node/24AI0163"
+    },
+    {
+      "contractId": "24AI0162",
+      "title": "Concreting of Brgy. Labit Farm-to-Market Road, Villasis",
+      "category": "Roadways",
+      "status": "Verify on DPWH",
+      "amount": "Verified via DPWH Portal",
+      "location": "Brgy. Labit, Villasis · DPWH Pangasinan 3rd DEO",
+      "lat": 15.930221,
+      "lon": 120.54232,
+      "url": "https://www.dpwh.gov.ph/dpwh/search/node/24AI0162"
+    },
+    {
+      "contractId": "22AI0017",
+      "title": "Construction of Multi-Purpose Building / Evacuation Center, Brgy. Labit",
+      "category": "Buildings",
+      "status": "Completed",
+      "amount": "₱5,877,649.97",
+      "location": "Brgy. Labit, Villasis · R.F. Flores Construction",
+      "lat": 15.929689,
+      "lon": 120.537674,
+      "url": "https://www.dpwh.gov.ph/dpwh/search/node/22AI0017"
+    },
+    {
+      "contractId": "21AI0023",
+      "title": "Construction of Road, Brgy. La Paz, Villasis",
+      "category": "Roadways",
+      "status": "Completed",
+      "amount": "₱4,873,640.00",
+      "location": "Brgy. La Paz, Villasis · Z-5 Construction, Inc.",
+      "lat": 15.929227,
+      "lon": 120.510353,
+      "url": "https://www.dpwh.gov.ph/dpwh/search/node/21AI0023"
+    },
+    {
+      "contractId": "19AI0339",
+      "title": "Construction of 2-Storey School Building, Puelay Elementary School",
+      "category": "Buildings",
+      "status": "Completed",
+      "amount": "₱22,953,130.55",
+      "location": "Brgy. Puelay, Villasis · AMP 723 Construction Corp.",
+      "lat": 15.891333,
+      "lon": 120.593224,
+      "url": "https://www.dpwh.gov.ph/dpwh/search/node/19AI0339"
     },
     {
       "contractId": "DPWH-3DEO-MPB-BARANGOBONG",
       "title": "Construction of Multi-Purpose Building, Brgy. Barangobong, Villasis",
       "category": "Buildings",
+      "status": "Verify on DPWH",
       "amount": "₱7,500,000.00",
-      "lat": 15.881198,
-      "lon": 120.562118
+      "location": "Brgy. Barangobong, Villasis · DPWH Pangasinan 3rd DEO",
+      "lat": 15.881656,
+      "lon": 120.562026,
+      "url": "https://www.dpwh.gov.ph/dpwh/search/node/Barangobong%20Villasis"
     },
     {
-      "contractId": "DPWH-3DEO-AGNO-FC",
-      "title": "Agno River Flood-Control & Dike Protection Works, Villasis",
+      "contractId": "DPWH-3DEO-AGNO-PUELAY",
+      "title": "Agno River Basin Earthdike & Flood Mitigation Works (Villasis–Alcala Section)",
       "category": "Flood Control",
+      "status": "Verify on DPWH",
       "amount": "Verified via DPWH Portal",
-      "lat": 15.8962,
-      "lon": 120.5945
+      "location": "Brgy. Puelay / Agno River Corridor · DPWH 3rd DEO",
+      "lat": 15.8878,
+      "lon": 120.5885,
+      "url": "https://www.dpwh.gov.ph/dpwh/search/node/Agno%20River%20Villasis"
+    },
+    {
+      "contractId": "DPWH-3DEO-AGNO-CARAMUTAN",
+      "title": "Agno River Basin Flood Control & Revetment Works (Villasis–Asingan Section)",
+      "category": "Flood Control",
+      "status": "Verify on DPWH",
+      "amount": "Verified via DPWH Portal",
+      "location": "Brgy. Caramutan / Lipay Corridor · DPWH 3rd DEO",
+      "lat": 15.9085,
+      "lon": 120.6105,
+      "url": "https://www.dpwh.gov.ph/dpwh/search/node/Villasis%20Flood%20Control"
     }
   ]
 }

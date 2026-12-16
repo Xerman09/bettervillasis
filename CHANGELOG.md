@@ -4,6 +4,8 @@ All notable changes to the BetterVillasis.org portal are documented in this file
 
 ## [Unreleased]
 
+- **Interactive 16-Project DPWH Map & Status Tagging on `/budget/`** (`budget/index.html`, `data/dpwh-projects.json`, `sw.js` `bettervillasis-v20`): upgraded the `#dpwh-projects` section on `budget/index.html` from a static 4-card grid to the full interactive split Leaflet DPWH map with scrollable 16-project status-tagged list, category filters, highlighted teardrop pins, and floating Status Legend; synced `data/dpwh-projects.json` with all 16 verified DPWH Pangasinan 3rd DEO Villasis contracts and bumped `sw.js` to `bettervillasis-v20`.
+
 - **DPWH Active Project Card & Map Pin Highlighting** (`assets/js/transparency-dashboard.js`, `assets/css/ui-enhancements.css`, `sw.js` `bettervillasis-v19`): selecting a DPWH project card or map pin now prominently highlights both the active card (emerald tint `#ecfdf5`, bold `#146c43` border, auto-scroll into view) and its corresponding map pin (`1.32×` scale, halo drop-shadow, `zIndexOffset: 1000`) while softly dimming non-selected pins (`opacity: 0.48`) and adding popup top-padding so popups never clip; bumped `sw.js` to `bettervillasis-v19`.
 
 - **Scrollable DPWH Project List & Status Translations** (`assets/css/ui-enhancements.css`, `assets/js/translations.js`, `sw.js` `bettervillasis-v18`): added `max-height: 400px; overflow-y: auto` with a thin custom scrollbar to `.dpwh-project-list` so the 16-project DPWH panel stays compact and keeps Villasis centered on the map; added FIL/ILO translations for `Not Yet Started` and `Verify on DPWH`; bumped `sw.js` to `bettervillasis-v18`.

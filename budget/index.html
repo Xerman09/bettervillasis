@@ -116,6 +116,9 @@
   <link rel="stylesheet" href="../assets/css/footer.css" />
   <link rel="stylesheet" href="../assets/css/ui-enhancements.css" />
   <link rel="stylesheet" href="../assets/css/transparency-v2.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H"
+    crossorigin="anonymous" />
 </head>
 
 <body>
@@ -567,26 +570,33 @@
           </div>
         </div>
 
-        <div class="budget-dpwh-grid">
-          <div class="budget-dpwh-card">
-            <span class="budget-kv-pill">Roadways · Contract 24AI0078</span>
-            <h3>Improvement of Road, Villasis, Pangasinan (₱19,305,948.43)</h3>
-            <p><i class="bi bi-geo-alt" aria-hidden="true"></i> Villasis, Pangasinan · DPWH Pangasinan 3rd DEO</p>
-          </div>
-          <div class="budget-dpwh-card">
-            <span class="budget-kv-pill">Buildings · ₱7,500,000</span>
-            <h3>Construction of Multi-Purpose Building, Brgy. Barangobong</h3>
-            <p><i class="bi bi-geo-alt" aria-hidden="true"></i> Brgy. Barangobong, Villasis (15.8812°N, 120.5621°E)</p>
-          </div>
-          <div class="budget-dpwh-card">
-            <span class="budget-kv-pill">Flood Control</span>
-            <h3>Agno River Flood-Control &amp; Dike Protection Works</h3>
-            <p><i class="bi bi-geo-alt" aria-hidden="true"></i> Agno River Corridor, Villasis</p>
-          </div>
-          <div class="budget-dpwh-card">
-            <span class="budget-kv-pill">Roadways</span>
-            <h3>MacArthur Highway &amp; Villasis Bagsakan Access Works</h3>
-            <p><i class="bi bi-geo-alt" aria-hidden="true"></i> Poblacion – Puelay Corridor, Villasis</p>
+        <div class="td-pane td-pane--dpwh-split" style="background:#fff;border:1px solid #e2e8f0;border-radius:16px;overflow:hidden;">
+          <div class="dpwh-split-layout">
+            <div class="dpwh-info-col">
+              <div class="dpwh-info-head">
+                <div class="dpwh-eyebrow-row">
+                  <span class="td-eyebrow-pill">5th District · DPWH Pangasinan 3rd DEO</span>
+                </div>
+                <h3>DPWH &bull; Infrastructure</h3>
+                <p style="font-size:0.875rem;color:#475569;margin:0;">
+                  Select a verified Villasis project below or click any teardrop pin on the map to inspect contract details and status.
+                </p>
+              </div>
+              <div class="dpwh-filter-pills" role="group" aria-label="Filter DPWH projects by category">
+                <button type="button" class="dpwh-filter-pill is-active" data-dpwh-filter="all">All Categories</button>
+                <button type="button" class="dpwh-filter-pill" data-dpwh-filter="Flood Control">Flood Control</button>
+                <button type="button" class="dpwh-filter-pill" data-dpwh-filter="Buildings">Buildings</button>
+                <button type="button" class="dpwh-filter-pill" data-dpwh-filter="Roadways">Roadways</button>
+              </div>
+              <div id="dpwh-project-list" class="dpwh-project-list" role="list" aria-label="Villasis DPWH Infrastructure Projects">
+                <!-- Populated dynamically by transparency-dashboard.js -->
+              </div>
+            </div>
+            <div class="dpwh-map-col">
+              <div id="dpwh-project-map" class="dpwh-map-box dpwh-map-box--premium" aria-label="Interactive Map of DPWH Projects in Villasis, Pangasinan">
+                <div class="dpwh-map-placeholder">Loading DPWH Infrastructure Map...</div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -697,6 +707,10 @@
   <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"
     integrity="sha384-9nhczxUqK87bcKHh20fSQcTGD4qq5GhayNYSYWqwBkINBhOfQLg/P5HG5lF1urn4"
     crossorigin="anonymous"></script>
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH"
+    crossorigin="anonymous"></script>
+  <script defer src="../assets/js/transparency-dashboard.js"></script>
   <script defer src="../assets/js/translations.js"></script>
   <script defer src="../assets/js/info-bar.js"></script>
   <script defer src="../assets/js/main.js"></script>
