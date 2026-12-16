@@ -4,6 +4,8 @@ All notable changes to the BetterVillasis.org portal are documented in this file
 
 ## [Unreleased]
 
+- **Detailed Sub-Task Breakdown for Item 9 in `APPLY_TO_OTHERS_V1.md`** (`docs/rollout/APPLY_TO_OTHERS_V1.md`): expanded Item 9 into 4 commit-by-commit sub-tasks (`9.1` DPWH projects + status tagging/teardrop pins/legend, `9.2` scrollable project list + FIL/ILO status translations, `9.3` click highlighting for active card & pin + popup padding, `9.4` `/budget/#dpwh-projects` interactive map & `dpwh-projects.json` sync) with verbatim code blocks, CSS rules, and verification checklist.
+
 - **Complete 10-Item BetterGov Replication Plan** (`docs/rollout/APPLY_TO_OTHERS_V1.md`): expanded `APPLY_TO_OTHERS_V1.md` into a full itemized step-by-step playbook covering all 10 v1 revisions (municipality-aligned civic logo, dual-stack `serve.py` & `404.html`, PSA/NAMRIA boundaries, verified GIS POIs & sector audits, live GIS pin filtering & keyless basemaps, real landmark photos, framed leadership portraits, EN/FIL/ILO translation audit, DPWH status-tagged scrollable/highlighted map on `/` & `/budget/`, and release hygiene).
 
 - **Interactive 16-Project DPWH Map & Status Tagging on `/budget/`** (`budget/index.html`, `data/dpwh-projects.json`, `sw.js` `bettervillasis-v20`): upgraded the `#dpwh-projects` section on `budget/index.html` from a static 4-card grid to the full interactive split Leaflet DPWH map with scrollable 16-project status-tagged list, category filters, highlighted teardrop pins, and floating Status Legend; synced `data/dpwh-projects.json` with all 16 verified DPWH Pangasinan 3rd DEO Villasis contracts and bumped `sw.js` to `bettervillasis-v20`.

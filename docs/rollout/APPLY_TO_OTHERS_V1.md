@@ -126,23 +126,182 @@ A complete, step-by-step **10-item revision plan** compiled from all verified up
 
 ---
 
-## Item 9 — Expanded DPWH Map with Status Tagging, Scrollable List & Click Highlighting (`/` & `/budget/`)
-**Goal:** Upgrade both the homepage and `/budget/` DPWH sections to an interactive split Leaflet map with verified DEO contracts, Better Sto. Tomas–style status tagging, scrollable list, and synchronized card+pin highlighting.
+## Item 9 — Expanded DPWH Infrastructure Map with Status Tagging, Scrollable List, Click Highlighting & `/budget/` Sync
+**Goal:** Upgrade both the homepage (`/`) and `/budget/#dpwh-projects` DPWH sections into a unified, interactive 16+ project split Leaflet map with Better Sto. Tomas–style status tagging, scrollable list, and synchronized card + map pin highlighting.
 
-- **Files to Update:** `assets/js/transparency-dashboard.js`, `assets/css/ui-enhancements.css`, `budget/index.html`, `data/dpwh-projects.json`
-- **Implementation Steps:**
-  1. Gather verified DPWH DEO contracts for the municipality from `dpwh.gov.ph` and `bettergov.ph` (real contract IDs, titles, contract amounts, contractors, barangay/school GPS coordinates, and verified statuses).
-  2. In `assets/js/transparency-dashboard.js`:
-     - Add `STATUS_META` (`Completed` `#16a34a`, `Ongoing` `#eab308`, `Not Yet Started` `#ef4444`, `Verify on DPWH` `#64748b`).
-     - Render status-coded SVG teardrop pins (`makeTeardropIcon(status)`), card status badges (`.dpwh-status-badge`), floating bottom-right `Status` legend (`L.control({ position: 'bottomright' })`), and popups with `Open Project on DPWH →` links and `autoPanPaddingTopLeft: [20, 60]`.
-     - In `selectArea(areaId, panToMap)`: highlight the active pin (`zIndexOffset: 1000`, `opacity: 1`, `.is-highlighted`), dim non-selected pins (`opacity: 0.48`), highlight the active card (`.is-selected`), and auto-scroll the card into view when clicking a map pin.
-  3. In `assets/css/ui-enhancements.css`:
-     - Add `.dpwh-project-list { max-height: 400px; overflow-y: auto; padding-right: 6px; }` with thin scrollbar styling so the map never stretches vertically.
-     - Add `.dpwh-teardrop-pin.is-highlighted svg { transform: scale(1.32); }`, `.dpwh-project-card.is-selected` emerald highlight, `.dpwh-status-badge`, and `.dpwh-status-legend`.
-  4. In `budget/index.html`:
-     - Replace the static DPWH card grid in `#dpwh-projects` with the interactive `.dpwh-split-layout` container (`#dpwh-project-list` + `#dpwh-project-map`), loading Leaflet 1.9.4 (with SRI) and `../assets/js/transparency-dashboard.js`.
-  5. Sync `data/dpwh-projects.json` with the exact same verified contract list.
-- **Verification:** Test both `/` and `/budget/#dpwh-projects` — scroll the project list, filter by category, click cards and pins to confirm `1.32×` pin highlight + dimmed siblings + card auto-scroll + unclipped popups.
+Break this into **4 atomic sub-tasks (1 commit each)** when replicating to another BetterGov municipality:
+
+---
+
+### Sub-Task 9.1 — Populate All Verified DPWH Projects + Status Tagging, Teardrop Pins & Floating Legend
+**Target Commit:** `feat(dpwh): expand <Municipality> DPWH map with verified projects and status tagging`
+**Files:** `assets/js/transparency-dashboard.js`, `assets/css/ui-enhancements.css`, `sw.js`
+
+1. **Gather Verified Contracts (No Fabricated Data):**
+   - Search `dpwh.gov.ph` and `bettergov.ph` for the municipality's **DPWH District Engineering Office (DEO)** contract series (e.g., `25AI*`, `24AI*`, `23AI*`, `22AI*`, `21AI*`, `19AI*` for Pangasinan 3rd DEO).
+   - For each project, record:
+     - `id`: slug (`dpwh-<contractId>`)
+     - `name`: Official contract name + Contract ID + verified award amount (e.g., `Construction of Road, <Town> (Contract 25AI0072 · ₱32,818,783.49)`)
+     - `category`: `'Roadways' | 'Buildings' | 'Flood Control'`
+     - `status`: `'Completed' | 'Ongoing' | 'Not Yet Started' | 'Verify on DPWH'`
+     - `location`: Barangay / School / Corridor + Contractor or DEO
+     - `coords`: `[lat, lon]` (verified barangay/school GPS from OSM or PSA/NAMRIA)
+     - `url`: `https://www.dpwh.gov.ph/dpwh/search/node/<CONTRACT_ID>`
+2. **Add `STATUS_META` and `makeTeardropIcon(status)` in `assets/js/transparency-dashboard.js`:**
+   ```js
+   const STATUS_META = {
+     'Completed': { color: '#16a34a', bg: '#dcfce7', text: '#166534' },
+     'Ongoing': { color: '#eab308', bg: '#fef9c3', text: '#854d0e' },
+     'Not Yet Started': { color: '#ef4444', bg: '#fee2e2', text: '#991b1b' },
+     'Verify on DPWH': { color: '#64748b', bg: '#f1f5f9', text: '#334155' }
+   };
+
+   function makeTeardropIcon(status) {
+     const meta = STATUS_META[status] || STATUS_META['Verify on DPWH'];
+     const svg =
+       '<svg xmlns="http://www.w3.org/2000/svg" width="28" height="36" viewBox="0 0 28 36">' +
+       '<path d="M14 1C6.8 1 1 6.8 1 14c0 9.6 13 21 13 21s13-11.4 13-21C27 6.8 21.2 1 14 1z" fill="' + meta.color + '" stroke="#ffffff" stroke-width="2"/>' +
+       '<circle cx="14" cy="14" r="5" fill="#ffffff"/>' +
+       '</svg>';
+     return L.divIcon({
+       className: 'dpwh-teardrop-pin',
+       html: svg,
+       iconSize: [28, 36],
+       iconAnchor: [14, 35],
+       popupAnchor: [0, -32]
+     });
+   }
+   ```
+3. **Add Floating Bottom-Right Status Legend on the Leaflet Map:**
+   ```js
+   const legend = L.control({ position: 'bottomright' });
+   legend.onAdd = function () {
+     const div = L.DomUtil.create('div', 'dpwh-status-legend');
+     div.innerHTML =
+       '<div class="dpwh-legend-title">Status</div>' +
+       '<div class="dpwh-legend-row"><span class="dpwh-legend-dot" style="background:#16a34a;"></span>Completed</div>' +
+       '<div class="dpwh-legend-row"><span class="dpwh-legend-dot" style="background:#eab308;"></span>Ongoing</div>' +
+       '<div class="dpwh-legend-row"><span class="dpwh-legend-dot" style="background:#ef4444;"></span>Not Yet Started</div>' +
+       '<div class="dpwh-legend-row"><span class="dpwh-legend-dot" style="background:#64748b;"></span>Verify on DPWH</div>';
+     return div;
+   };
+   legend.addTo(map);
+   ```
+4. **Render Status Badge in Each Card & Popup:**
+   - Inside `.dpwh-proj-top`, render `<span class="dpwh-status-badge" style="background:${sm.bg};color:${sm.text};"><span class="dpwh-status-dot" style="background:${sm.color};"></span>${a.status}</span>`.
+   - Replace `L.circleMarker(...)` with `L.marker(a.coords, { icon: makeTeardropIcon(a.status) })`.
+   - Include the status badge + `<a href="${a.url}" target="_blank" rel="noopener noreferrer">Open Project on DPWH &rarr;</a>` in every marker popup.
+5. **Add Status & Legend CSS in `assets/css/ui-enhancements.css`:**
+   - Add `.dpwh-teardrop-pin`, `.dpwh-status-badge`, `.dpwh-status-dot`, `.dpwh-status-legend`, `.dpwh-legend-title`, `.dpwh-legend-row`, `.dpwh-legend-dot`.
+
+---
+
+### Sub-Task 9.2 — Make the DPWH Project List Scrollable & Translate Status Labels
+**Target Commit:** `fix(dpwh): make DPWH project list scrollable and translate remaining status badges`
+**Files:** `assets/css/ui-enhancements.css`, `assets/js/translations.js`, `sw.js`
+
+1. **Constrain `.dpwh-project-list` Height so the Map Never Stretches Vertically:**
+   ```css
+   .dpwh-project-list {
+     display: flex;
+     flex-direction: column;
+     gap: 8px;
+     max-height: 400px;
+     overflow-y: auto;
+     padding-right: 6px;
+     scrollbar-width: thin;
+     scrollbar-color: #cbd5e1 transparent;
+   }
+   .dpwh-project-list::-webkit-scrollbar { width: 6px; }
+   .dpwh-project-list::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 999px; }
+   .dpwh-project-list::-webkit-scrollbar-track { background: transparent; }
+   ```
+2. **Add Missing Status Badge Translations in `assets/js/translations.js`:**
+   - In `TranslationEngine.phraseTranslations.fil`:
+     - `"Not Yet Started": "Hindi Pa Nagsisimula"`
+     - `"Verify on DPWH": "Suriin sa DPWH"`
+   - In `TranslationEngine.phraseTranslations.ilo`:
+     - `"Not Yet Started": "Saan Pay a Nangrugi"`
+     - `"Verify on DPWH": "Kitaen iti DPWH"`
+3. **Verify:** The left project list scrolls smoothly inside a compact ~400px box, keeping the target municipality centered on the right Leaflet map.
+
+---
+
+### Sub-Task 9.3 — Highlight Selected Project Card & Active Map Pin on Click
+**Target Commit:** `feat(dpwh): highlight selected project card and active map pin on click`
+**Files:** `assets/js/transparency-dashboard.js`, `assets/css/ui-enhancements.css`, `sw.js`
+
+1. **Upgrade `selectArea(areaId, panToMap)` in `assets/js/transparency-dashboard.js`:**
+   ```js
+   function selectArea(areaId, panToMap) {
+     activeId = areaId;
+     if (listEl) {
+       listEl.querySelectorAll('.dpwh-project-card').forEach((card) => {
+         const isMatch = card.dataset.projectId === areaId;
+         card.classList.toggle('is-selected', isMatch);
+         if (isMatch && !panToMap) {
+           card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+         }
+       });
+     }
+     Object.entries(markersById).forEach(([id, m]) => {
+       const isSelected = id === areaId;
+       m.setZIndexOffset(isSelected ? 1000 : 0);
+       m.setOpacity(isSelected ? 1 : 0.48);
+       const el = m.getElement();
+       if (el) el.classList.toggle('is-highlighted', isSelected);
+     });
+     const marker = markersById[areaId];
+     if (panToMap && map && marker) {
+       map.setView(marker.getLatLng(), 15, { animate: true });
+       marker.openPopup();
+     }
+   }
+   ```
+2. **Prevent Top-Edge Popup Clipping & Initialize Default Highlight:**
+   - Pass `{ autoPanPaddingTopLeft: [20, 60], autoPanPaddingBottomRight: [20, 20] }` as the second argument to `marker.bindPopup(...)`.
+   - Call `selectArea(activeId, false)` right after creating the markers inside `renderAreas()` so the active pin is immediately highlighted on load and after category filtering.
+3. **Add Highlight Styles in `assets/css/ui-enhancements.css`:**
+   ```css
+   .dpwh-teardrop-pin svg {
+     transition: transform 0.2s ease;
+     transform-origin: center bottom;
+   }
+   .dpwh-teardrop-pin.is-highlighted {
+     filter: drop-shadow(0 0 8px rgba(20, 108, 67, 0.65)) drop-shadow(0 4px 10px rgba(15, 23, 42, 0.35));
+   }
+   .dpwh-teardrop-pin.is-highlighted svg {
+     transform: scale(1.32);
+   }
+   .dpwh-project-card.is-selected {
+     background: #ecfdf5 !important;
+     border-color: #146c43 !important;
+     border-left: 4px solid #146c43 !important;
+     box-shadow: 0 4px 14px rgba(20, 108, 67, 0.14) !important;
+   }
+   ```
+   *(Swap `#146c43` / `#ecfdf5` / `rgba(20, 108, 67, ...)` to the target municipality's primary civic color.)*
+
+---
+
+### Sub-Task 9.4 — Sync the Interactive DPWH Map & Dataset to `/budget/#dpwh-projects`
+**Target Commit:** `feat(budget): upgrade DPWH section to interactive 16-project map with status tagging`
+**Files:** `budget/index.html`, `data/dpwh-projects.json`, `sw.js`
+
+1. **Load Leaflet 1.9.4 (with SRI hashes) in `budget/index.html`:**
+   - In `<head>`: `<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="anonymous" />`
+   - Before `</body>`: `<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH" crossorigin="anonymous"></script>` and `<script defer src="../assets/js/transparency-dashboard.js"></script>`.
+2. **Replace the Static DPWH Grid in `budget/index.html` (`#dpwh-projects`):**
+   - Replace `.budget-dpwh-grid` with the exact `.td-pane--dpwh-split` / `.dpwh-split-layout` markup containing `[data-dpwh-filter]` category buttons, `<div id="dpwh-project-list" class="dpwh-project-list">`, and `<div id="dpwh-project-map" class="dpwh-map-box dpwh-map-box--premium">`.
+   - Because `transparency-dashboard.js` binds to `#dpwh-project-map` and `#dpwh-project-list`, both `/` and `/budget/` stay 100% in sync from one JS module.
+3. **Sync `data/dpwh-projects.json`:**
+   - Mirror every verified contract (`contractId`, `title`, `category`, `status`, `amount`, `location`, `lat`, `lon`, `url`) in `data/dpwh-projects.json`.
+4. **Verification Checklist for Item 9:**
+   - [ ] Both `/` and `/budget/#dpwh-projects` render all verified projects with status badges and teardrop pins.
+   - [ ] `.dpwh-project-list` scrolls cleanly without elongating the map.
+   - [ ] Clicking a card pans/zooms to its pin, scales the pin `1.32×`, dims sibling pins, highlights the card, and opens an unclipped popup with a working `dpwh.gov.ph` link.
+   - [ ] Clicking a map pin highlights and auto-scrolls the matching card into view.
+   - [ ] Switching **EN / FIL / ILO** translates all status badges (`Completed`, `Ongoing`, `Not Yet Started`, `Verify on DPWH`).
 
 ---
 
