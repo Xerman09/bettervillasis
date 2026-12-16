@@ -10107,6 +10107,27 @@ body.gis-fs-lock {
   background: transparent !important;
   border: none !important;
   filter: drop-shadow(0 2px 4px rgba(15, 23, 42, 0.28));
+  transition: opacity 0.2s ease, filter 0.2s ease;
+}
+
+.dpwh-teardrop-pin svg {
+  transition: transform 0.2s ease;
+  transform-origin: center bottom;
+}
+
+.dpwh-teardrop-pin.is-highlighted {
+  filter: drop-shadow(0 0 8px rgba(20, 108, 67, 0.65)) drop-shadow(0 4px 10px rgba(15, 23, 42, 0.35));
+}
+
+.dpwh-teardrop-pin.is-highlighted svg {
+  transform: scale(1.32);
+}
+
+.dpwh-project-card.is-selected {
+  background: #ecfdf5 !important;
+  border-color: #146c43 !important;
+  border-left: 4px solid #146c43 !important;
+  box-shadow: 0 4px 14px rgba(20, 108, 67, 0.14) !important;
 }
 
 .dpwh-status-badge {

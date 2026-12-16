@@ -221,9 +221,23 @@
       activeId = areaId;
       if (listEl) {
         listEl.querySelectorAll('.dpwh-project-card').forEach((card) => {
-          card.classList.toggle('is-selected', card.dataset.projectId === areaId);
+          const isMatch = card.dataset.projectId === areaId;
+          card.classList.toggle('is-selected', isMatch);
+          if (isMatch && !panToMap) {
+            card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          }
         });
       }
+
+      // Highlight the active pin on the map & softly dim non-selected pins
+      Object.entries(markersById).forEach(([id, m]) => {
+        const isSelected = id === areaId;
+        m.setZIndexOffset(isSelected ? 1000 : 0);
+        m.setOpacity(isSelected ? 1 : 0.48);
+        const el = m.getElement();
+        if (el) el.classList.toggle('is-highlighted', isSelected);
+      });
+
       const marker = markersById[areaId];
       if (panToMap && map && marker) {
         map.setView(marker.getLatLng(), 15, { animate: true });
@@ -288,12 +302,15 @@
               <strong style="display:block;margin-bottom:4px;color:#0f172a;">${a.name}</strong>
               <div style="font-size:12px;color:#475569;margin-bottom:6px;">${a.category} · ${a.location}</div>
               <a href="${a.url}" target="_blank" rel="noopener noreferrer" style="font-size:11.5px;font-weight:700;color:#146c43;text-decoration:none;">Open Project on DPWH &rarr;</a>
-            </div>`
+            </div>`,
+            { autoPanPaddingTopLeft: [20, 60], autoPanPaddingBottomRight: [20, 20] }
           );
 
           marker.on('click', () => selectArea(a.id, false));
           markersById[a.id] = marker;
         });
+
+        selectArea(activeId, false);
 
         if (filtered.length > 1) {
           const bounds = L.latLngBounds(filtered.map((a) => a.coords));
