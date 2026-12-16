@@ -4,6 +4,8 @@ All notable changes to the BetterVillasis.org portal are documented in this file
 
 ## [Unreleased]
 
+- **Removed Unverified Map Links from Individual BHS Cards** (`services/health.html`, `sw.js` `bettervillasis-v28`): removed the `.bhs-card-map` direction links from all 21 individual Barangay Health Station cards so citizens are never routed to inaccurate Google Maps pins; kept the verified **Villasis RHU I** hotline (`(075) 632-2099`) and Zone I Poblacion directions in the featured RHU banner; bumped `sw.js` to `bettervillasis-v28`.
+
 - **Prevent Cross-Barangay Fuzzy Matching on BHS Directions** (`services/health.html`, `sw.js` `bettervillasis-v27`): updated rural BHS Google Maps Directions destinations from `<Barangay> Barangay Health Station, Villasis, Pangasinan` (which Google Maps fuzzy-matched to a neighboring barangay's health center, e.g., Labit when clicking La Paz) to `Barangay <Name>, Villasis, Pangasinan` so routing always lands inside the exact target barangay; bumped `sw.js` to `bettervillasis-v27`.
 
 - **Restored Turn-by-Turn Directions on BHS Cards with Named Facility Destinations** (`services/health.html`, `sw.js` `bettervillasis-v26`): switched BHS card links from `maps/search/?api=1&query=` to `maps/dir/?api=1&destination=<Facility Name>` so clicking `Directions` launches live Google Maps turn-by-turn steps directly to the named Barangay Health Station or Villasis RHU I; bumped `sw.js` to `bettervillasis-v26`.
